@@ -198,8 +198,9 @@ details p{color:var(--muted);margin-top:.8rem;max-width:40rem}
 .contact-lines dt{min-width:6.5rem;opacity:.65;font-size:.95rem}
 .contact-lines dd{margin:0;font-weight:600;user-select:all;overflow-wrap:anywhere}
 .contact-lines dd a{text-decoration-color:color-mix(in srgb,var(--bg) 40%,transparent);text-underline-offset:.2em}
-.form-card{background:var(--surface);color:var(--ink);border-radius:1.5rem;padding:clamp(1.5rem,3.5vw,2.25rem);display:grid;gap:1.1rem;min-width:0}
-.form-card h3{font-size:1.5rem}
+.form-card{background:#1A1B1D;color:#F3F4F6;border-radius:1.5rem;padding:clamp(1.5rem,3.5vw,2.25rem);display:grid;gap:1.1rem;min-width:0}
+.form-card h3{font-size:1.5rem;color:#F3F4F6}
+.form-card .form-fallback p{color:#B4BAC3}
 #gg-form{min-width:0}
 .form-fallback{display:grid;gap:1rem}
 .form-fallback p{color:var(--muted)}
@@ -519,7 +520,7 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:1rem 2rem;justify-content:spac
 
   // If the GymGrow form hasn't loaded after a few seconds, offer call or WhatsApp instead
   setTimeout(function(){
-    if(!document.getElementById('gg-form').children.length)document.getElementById('gg-fallback').hidden=false;
+    if(!document.querySelector('.form-card iframe')&&!document.getElementById('gg-form').children.length)document.getElementById('gg-fallback').hidden=false;
   },6000);
 
 })();
