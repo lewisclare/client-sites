@@ -2,7 +2,10 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta property="og:title" content="Mindful Personal Training">
+<meta property="og:description" content="Small group strength training in Taunton, specialising in training women over 40. Coached by Helen.">
+<meta property="og:image" content="images/healk2.webp">
 <title>Mindful Personal Training</title>
 <meta name="description" content="Small group strength training in Taunton, Somerset, specialising in training women over 40. Coached by Helen, max 8 per session.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -198,12 +201,11 @@ details p{color:var(--muted);margin-top:.8rem;max-width:40rem}
 .contact-lines dt{min-width:6.5rem;opacity:.65;font-size:.95rem}
 .contact-lines dd{margin:0;font-weight:600;user-select:all;overflow-wrap:anywhere}
 .contact-lines dd a{text-decoration-color:color-mix(in srgb,var(--bg) 40%,transparent);text-underline-offset:.2em}
-.form-card{background:#1A1B1D;color:#F3F4F6;border-radius:1.5rem;padding:clamp(1.5rem,3.5vw,2.25rem);display:grid;gap:1.1rem;min-width:0}
-.form-card h3{font-size:1.5rem;color:#F3F4F6}
-.form-card .form-fallback p{color:#B4BAC3}
+.form-card{background:#19191B;color:#FFFFFF;border-radius:1.5rem;padding:clamp(1.5rem,3.5vw,2.25rem);display:grid;gap:1.1rem;min-width:0}
+.form-card h3{font-size:1.5rem}
 #gg-form{min-width:0}
 .form-fallback{display:grid;gap:1rem}
-.form-fallback p{color:var(--muted)}
+.form-fallback p{color:#B8BDBA}
 label{display:grid;gap:.4rem;font-weight:600;font-size:.95rem}
 input,select,textarea{font:inherit;font-weight:400;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:.85rem;padding:.85rem 1rem;width:100%}
 input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent)}
@@ -255,9 +257,7 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:1rem 2rem;justify-content:spac
 
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.breath-cue .out{display:none}}
 </style>
-<meta property="og:title" content="Mindful Personal Training, Taunton">
-<meta property="og:description" content="Small group strength training in Taunton, specialising in training women over 40. Coached by Helen.">
-<meta property="og:image" content="images/healk2.webp">
+
 </head>
 <body>
 <header id="top">
@@ -520,10 +520,11 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:1rem 2rem;justify-content:spac
 
   // If the GymGrow form hasn't loaded after a few seconds, offer call or WhatsApp instead
   setTimeout(function(){
-    if(!document.querySelector('.form-card iframe')&&!document.getElementById('gg-form').children.length)document.getElementById('gg-fallback').hidden=false;
+    var card=document.querySelector('.form-card');if(!document.getElementById('gg-form').children.length&&!card.querySelector('iframe,input,form'))document.getElementById('gg-fallback').hidden=false;
   },6000);
 
 })();
 </script>
+
 </body>
 </html>
