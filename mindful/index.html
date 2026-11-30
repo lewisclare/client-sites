@@ -14,7 +14,7 @@
 <style>
 /* Layout: calm single column story, split hero with a breathing photo, one sticky photo section, reviews, offer, booking. */
 :root{
-  --bg:#EEF1EC; --surface:#F8FAF6; --ink:#1D2422; --muted:#56625D; --line:#D3DBD5;
+  --bg:#EEF1EC; --surface:#F8FAF6; --ink:#1D2422; --muted:#3F4A46; --line:#D3DBD5;
   --accent:#1B6B67; --accent-ink:#FFFFFF; --accent-soft:#D7E8E5; --lilac:#9B86D1; --star:#C58A1B;
   --display:"Fraunces",Georgia,"Times New Roman",serif;
   --body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
@@ -29,7 +29,7 @@
 
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:1.0625rem;line-height:1.6;-webkit-font-smoothing:antialiased}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:1.1875rem;line-height:1.6;-webkit-font-smoothing:antialiased}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--bg)}
 img{display:block;max-width:100%}
 a{color:inherit}
@@ -116,7 +116,7 @@ header.scrolled{border-color:var(--line)}
 .mindful-steps{display:grid;gap:0}
 .step{min-height:44vh;display:grid;align-content:center;gap:1rem;padding-block:2rem;border-top:1px solid var(--line);transition:opacity .5s}
 .step:first-child{border-top:0;min-height:auto;padding-top:0;align-content:start;padding-block-end:6rem}
-.step .num{font-family:var(--display);font-style:italic;color:var(--lilac);font-size:1.1rem}
+.step .num{font-family:var(--display);font-style:italic;color:var(--accent);font-size:1.1rem}
 .step p{color:var(--muted);max-width:30rem}
 .step-img{display:none;border-radius:1.25rem;overflow:hidden;aspect-ratio:4/3}
 .step-img img{width:100%;height:100%;object-fit:cover}
