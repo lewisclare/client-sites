@@ -114,7 +114,7 @@ header.scrolled{border-color:var(--line)}
 .mindful-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.04);transition:opacity .9s ease,transform 1.4s ease}
 .mindful-media img.on{opacity:1;transform:scale(1)}
 .mindful-steps{display:grid;gap:0}
-.step{min-height:62vh;display:grid;align-content:center;gap:1rem;padding-block:2rem;border-top:1px solid var(--line);transition:opacity .5s}
+.step{min-height:44vh;display:grid;align-content:center;gap:1rem;padding-block:2rem;border-top:1px solid var(--line);transition:opacity .5s}
 .step:first-child{border-top:0;min-height:auto;padding-top:0;align-content:start;padding-block-end:6rem}
 .step .num{font-family:var(--display);font-style:italic;color:var(--lilac);font-size:1.1rem}
 .step p{color:var(--muted);max-width:30rem}
@@ -179,7 +179,8 @@ header.scrolled{border-color:var(--line)}
 @media (max-width:860px){.helen-grid{grid-template-columns:1fr}}
 
 /* FAQ */
-.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(2rem,6vw,5rem)}
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(2rem,6vw,5rem);align-items:start}
+.faq-grid .stack{align-content:start}
 .faq-list{display:grid}
 details{border-top:1px solid var(--line);padding-block:1.25rem}
 details:last-child{border-bottom:1px solid var(--line)}
@@ -192,14 +193,14 @@ details p{color:var(--muted);margin-top:.8rem;max-width:40rem}
 
 /* Book */
 .book{background:var(--ink);color:var(--bg)}
-.book .lede{color:color-mix(in srgb,var(--bg) 75%,transparent)}
-.book h2 em{color:var(--accent)}
+.book .lede{color:#E4ECE7;font-size:clamp(1.15rem,1.6vw,1.3rem)}
+.book h2 em{color:#8FD3CB}
 .book-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,5rem);align-items:start}
 .book-copy{display:grid;gap:1.4rem;min-width:0}
 .contact-lines{display:grid;gap:.9rem;margin-top:.6rem}
 .contact-lines div{display:flex;flex-wrap:wrap;gap:.3rem 1rem;align-items:baseline}
-.contact-lines dt{min-width:6.5rem;opacity:.65;font-size:.95rem}
-.contact-lines dd{margin:0;font-weight:600;user-select:all;overflow-wrap:anywhere}
+.contact-lines dt{min-width:6.5rem;color:#B4C4BE;font-size:1rem}
+.contact-lines dd{margin:0;font-weight:600;font-size:1.1rem;color:#FFFFFF;user-select:all;overflow-wrap:anywhere}
 .contact-lines dd a{text-decoration-color:color-mix(in srgb,var(--bg) 40%,transparent);text-underline-offset:.2em}
 .form-card{background:#19191B;color:#FFFFFF;border-radius:1.5rem;padding:clamp(1.5rem,3.5vw,2.25rem);display:grid;gap:1.1rem;min-width:0}
 .form-card h3{font-size:1.5rem}
@@ -447,12 +448,11 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:1rem 2rem;justify-content:spac
         <p class="lede">Book a meeting with Helen. You'll talk through your goals and find the right sessions for you. Spaces in each group are limited to eight.</p>
         <dl class="contact-lines">
           <div><dt>Phone</dt><dd><a href="tel:+447782215610">07782 215610</a></dd></div>
-          <div><dt>Email</dt><dd>helen@mindfulpersonaltraining.com</dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:helen@mindfulpersonaltraining.com">helen@mindfulpersonaltraining.com</a></dd></div>
           <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/mindfulpersonaltraining/" target="_blank" rel="noopener">@mindfulpersonaltraining</a></dd></div>
         </dl>
       </div>
       <div class="form-card">
-        <h3>Book a meeting with Helen</h3>
         <!-- GymGrow discovery meeting form -->
         <div data-gymgrow-form="mindful-personal-training-discovery-meeting" id="gg-form"></div>
         <script src="https://revenueos.gymgrow.ai/embed.js" async></script>
@@ -520,8 +520,10 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:1rem 2rem;justify-content:spac
 
   // If the GymGrow form hasn't loaded after a few seconds, offer call or WhatsApp instead
   setTimeout(function(){
-    var card=document.querySelector('.form-card');if(!document.getElementById('gg-form').children.length&&!card.querySelector('iframe,input,form'))document.getElementById('gg-fallback').hidden=false;
-  },6000);
+    var card=document.querySelector('.form-card'),fb=document.getElementById('gg-fallback'),h=0;
+    Array.prototype.forEach.call(card.children,function(el){if(el!==fb&&el.tagName!=='SCRIPT')h+=el.offsetHeight});
+    if(h<120)fb.hidden=false;
+  },10000);
 
 })();
 </script>
