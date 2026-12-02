@@ -48,11 +48,6 @@ p{margin:0 0 14px}
 .cap{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;opacity:0;pointer-events:none}
 .cap b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(40px,5vw,76px);line-height:.92;color:var(--ink);max-width:24ch;margin:0 auto}
 .cap small,.cap i{display:none}
-.scue{position:absolute;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:4;display:flex;flex-direction:column;align-items:center;gap:8px;color:#e7ecff;font:600 12px/1 Inter;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;transition:opacity .3s}
-.scue span{position:relative;width:2px;height:38px;background:rgba(255,255,255,.3);border-radius:2px;overflow:hidden}
-.scue span::after{content:"";position:absolute;left:0;top:-14px;width:2px;height:14px;background:var(--yellow);border-radius:2px;animation:cue 1.6s cubic-bezier(.5,0,.3,1) infinite}
-@keyframes cue{to{top:38px}}
-@media(prefers-reduced-motion:reduce){.scue span::after{animation:none;top:12px}}
 .stage svg{width:100vw;height:min(36svh,340px);display:block;margin-top:clamp(4px,1svh,12px);overflow:visible}
 @media(max-width:900px){.stage svg{width:118vw;height:auto;max-width:none;flex:none}.intro h1{max-width:12ch}.cap b{max-width:15ch}}
 
@@ -214,7 +209,6 @@ p{margin:0 0 14px}
 </g>
 </g>
 </svg>
-<a class="scue" id="scue" href="#why">Scroll to climb<span></span></a>
 <div class="hbot pad" id="intro2"><p>Coaching for busy adults in Bude, wherever you're starting from.</p><a class="btn" href="#book">Book a meeting with a coach</a></div>
 </div>
 </section>
@@ -309,7 +303,7 @@ const TL=trail.getTotalLength();
 const steps=[[.08,'Step 1','We find where you are now','How you move, your history, what you want'],[.26,'Step 2','We fix what holds you back','Stiffness, niggles, energy, habits'],[.44,'Step 3','We build your path up','Strength, fitness, movement and nutrition'],[.7,'Step 4','You reach your peak','And we help you stay there']];
 let lastStep=-2;
 const renderClimb=p=>{
- const io=1-seg(p,.02,.08);const sc=$('scue');if(sc){sc.style.opacity=1-seg(p,.84,.92);sc.style.pointerEvents=p>.88?'none':'auto';sc.firstChild.textContent=p<.06?'Scroll to climb':'Keep climbing';}intro.style.opacity=io;intro.style.transform='translateY('+(-(1-io)*30)+'px)';intro.style.pointerEvents=io>.5?'auto':'none';
+ const io=1-seg(p,.02,.08);intro.style.opacity=io;intro.style.transform='translateY('+(-(1-io)*30)+'px)';intro.style.pointerEvents=io>.5?'auto':'none';
  
  swr.style.transform='translateX('+(seg(p,.1,.4)*520)+'px)';
  const t=seg(p,.44,.7);trail.style.strokeDasharray=(TL*t)+' '+TL;trail.style.opacity=t>0?1:0;
