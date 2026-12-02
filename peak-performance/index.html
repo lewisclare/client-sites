@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Peak Performance | Coaching in Bude</title>
+<meta name="description" content="Feel strong, fit and capable again. Coaching for busy adults in Bude, Cornwall. Book a meeting with a coach.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#3f6ff2;--blue2:#8fb0ff;--yellow:#f2cb07;--ink:#f3f1ec;--bg:#0f1114;--bg2:#171a1f;--chalk:#f3f1ec;--chalkink:#121417;--mute:#a9afb8;--form:#131418}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:.92;letter-spacing:.005em;margin:0}
+h2{font-size:clamp(52px,9vw,128px)}
+p{margin:0 0 14px}
+.pad{padding-left:max(6vw,20px,env(safe-area-inset-left));padding-right:max(6vw,20px,env(safe-area-inset-right))}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-block;background:var(--yellow);color:#121417;font:700 14px/1 Inter;letter-spacing:.08em;text-transform:uppercase;padding:18px 24px;border-radius:16px;text-decoration:none;transition:transform .2s cubic-bezier(.3,1.6,.5,1)}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:scale(.97)}
+.btn.blue{background:var(--blue);color:#fff}
+
+/* nav */
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:calc(env(safe-area-inset-top) + 14px) max(4vw,16px) 14px;transition:background .3s}
+.nav.solid{background:rgba(15,17,20,.92);backdrop-filter:blur(8px)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 15px/1 Inter;letter-spacing:.02em;color:#fff}
+.logo svg{width:38px;height:auto}
+.links{display:flex;gap:26px;font:600 13px/1 Inter;letter-spacing:.08em;text-transform:uppercase;color:#fff}
+.links a{text-decoration:none;opacity:.85}
+.links a:hover{opacity:1}
+.nav .btn{padding:13px 16px;font-size:12px}
+
+/* hero */
+.hero{background:var(--blue);color:var(--yellow);position:relative;overflow:hidden;padding-top:calc(env(safe-area-inset-top) + 92px)}
+.big{font-family:Anton,Impact,sans-serif;text-transform:uppercase;line-height:.82;white-space:nowrap;font-size:clamp(130px,25vw,380px);will-change:transform}
+.big span{display:inline-block;padding-right:.22em}
+.mtn{position:relative;z-index:2;width:min(820px,108vw);margin:clamp(-300px,-19vw,-120px) auto 0;will-change:transform}
+.mtn svg{width:100%;height:auto;display:block}
+.hfoot{position:relative;z-index:3;background:var(--bg);color:var(--ink);margin-top:-11%;padding-top:clamp(28px,4vw,52px);padding-bottom:clamp(40px,6vw,80px)}
+.hfoot .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px 48px;align-items:end}
+.hfoot h1{font-size:clamp(40px,5.6vw,80px);color:var(--ink)}
+.hfoot p{font-size:clamp(17px,1.6vw,20px);color:#d4d8de;max-width:44ch;margin-top:16px}
+.hfoot .meta{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.hfoot .meta small{color:var(--mute);font-size:14px}
+
+/* climb */
+.climb{height:440vh;position:relative;background:#0b0d10}
+.stage{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;place-items:center}
+.stage svg{width:min(1100px,100vw);height:auto;overflow:visible}
+.cap{position:absolute;left:max(6vw,20px);right:max(6vw,20px);bottom:calc(env(safe-area-inset-bottom) + 9svh);text-align:center;font-size:clamp(18px,2vw,24px);font-weight:600;color:#fff;min-height:2.6em;transition:opacity .25s}
+.cap small{display:block;font-weight:500;font-size:15px;color:var(--mute);margin-top:6px}
+.pbg{position:absolute;inset:0;background:url(img/mountain.jpg) center 30%/cover;opacity:0}
+.pbg::after{content:'';position:absolute;inset:0;background:rgba(8,9,11,.5)}
+.pcta{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center;opacity:0;pointer-events:none;width:min(760px,90vw);z-index:3}
+.pcta h2{margin-bottom:22px}
+
+/* swap */
+.swap{background:var(--yellow);color:#121417;padding-block:clamp(56px,9vw,130px);overflow:hidden}
+.swap h2{font-size:clamp(56px,11vw,170px)}
+.swap .w{display:inline-block;color:var(--blue);transition:transform .38s cubic-bezier(.3,1.6,.5,1),opacity .2s}
+.swap .w.out{transform:translateY(55%) rotate(4deg);opacity:0}
+.swap p{font-size:clamp(17px,1.6vw,20px);max-width:52ch;margin-top:26px}
+
+/* why */
+.whyhead{padding-block:clamp(70px,9vw,130px) clamp(30px,4vw,50px)}
+.whyhead p{font-size:clamp(17px,1.6vw,20px);color:#d4d8de;max-width:52ch;margin-top:18px}
+.stack{padding-bottom:16svh}
+.card{position:sticky;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);min-height:min(74svh,640px);border-radius:28px;overflow:hidden;margin-bottom:16svh;transform-origin:50% 0}
+.card .ph{position:relative;min-height:280px}
+.card .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card .tx{padding:clamp(26px,4vw,60px);display:flex;flex-direction:column;justify-content:center}
+.card h3{font-size:clamp(48px,6.4vw,96px);margin-bottom:20px}
+.card p{font-size:clamp(17px,1.5vw,20px);max-width:40ch}
+.card .go{font-weight:700;text-decoration:underline;text-underline-offset:4px;margin-top:6px}
+.card .shade{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none;z-index:2}
+.c1{background:var(--blue);color:#fff}.c2{background:var(--chalk);color:var(--chalkink)}.c3{background:#1c2129;color:var(--ink)}.c4{background:var(--yellow);color:#121417}.c5{background:#8fb0ff;color:#0f1114}
+
+/* train */
+.train{background:var(--chalk);color:var(--chalkink);padding-block:clamp(70px,9vw,130px)}
+.train .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,80px);align-items:start}
+.rows{border-top:2px solid #121417}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:20px;padding:24px 0;border-bottom:1px solid #c9c5bb}
+.row h3{font-size:clamp(30px,3.2vw,44px)}
+.row p{margin:0;color:#3b4049}
+
+/* crew */
+.crew{padding-block:clamp(70px,9vw,130px)}
+.crewtop{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:34px}
+.arrows{display:flex;gap:10px}
+.arrows button{width:52px;height:52px;border-radius:16px;border:1px solid #2e333a;background:var(--bg2);color:#fff;font-size:20px;cursor:pointer}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:none;padding-left:max(6vw,20px);padding-right:max(6vw,20px);scroll-padding-left:max(6vw,20px)}
+.rail::-webkit-scrollbar{display:none}
+.coach{flex:0 0 min(78vw,360px);scroll-snap-align:start;border-radius:24px;overflow:hidden;background:var(--bg2);position:relative;cursor:pointer}
+.coach img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .6s}
+.coach:hover img{transform:scale(1.04)}
+.coach .info{padding:20px 22px 24px}
+.coach h3{font-size:40px}
+.coach .sp{color:var(--blue2);font-weight:600;margin-top:6px}
+.coach .more{position:absolute;inset:0;background:var(--blue);color:#fff;padding:28px;display:flex;flex-direction:column;justify-content:flex-end;transform:translateY(101%);transition:transform .45s cubic-bezier(.3,1.2,.5,1)}
+.coach.open .more{transform:none}
+.coach .more h3{font-size:46px;margin-bottom:14px}
+.coach .more dt{font-size:13px;opacity:.75;text-transform:uppercase;letter-spacing:.08em;margin-top:12px}
+.coach .more dd{margin:2px 0 0;font-weight:600;font-size:17px}
+.tap{font-size:13px;color:var(--mute);margin-top:6px}
+
+/* stories */
+.stories{background:linear-gradient(var(--bg) 0 50%,var(--chalk) 50% 100%);padding-block:clamp(30px,4vw,60px) clamp(70px,9vw,120px)}
+.qs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.q{border-radius:24px;overflow:hidden;background:#1c2129;position:relative;min-height:440px;display:flex;flex-direction:column;justify-content:flex-end;color:#fff}
+.q{min-height:560px}.q img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%}.q:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 35%,rgba(10,12,16,.92) 88%)}.q blockquote,.q .who{z-index:1}.q .who{position:relative;padding:0 clamp(24px,3vw,40px) clamp(22px,3vw,34px);margin-top:-14px;color:#f2cb07;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:14px}
+.q blockquote{position:relative;margin:0;padding:clamp(24px,3vw,40px);font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-size:clamp(34px,3.6vw,54px);line-height:.98}
+.q blockquote .wd{opacity:.18;transition:opacity .35s}
+.q blockquote .wd.on{opacity:1}
+.q2{background:var(--blue);margin-top:60px}
+.storyhead{margin-bottom:28px}
+
+/* inside */
+.inside{background:var(--chalk);color:var(--chalkink);padding-bottom:clamp(70px,9vw,120px)}
+.pano{position:relative;border-radius:28px;overflow:hidden;height:min(70svh,620px);background:#222;cursor:grab;touch-action:pan-y}
+.pano .strip{position:absolute;top:0;bottom:0;left:0;width:260%;background:url(img/gym360.jpg) center/cover;will-change:transform}
+.pano .dot{position:absolute;width:22px;height:22px;border-radius:50%;background:var(--yellow);box-shadow:0 0 0 0 rgba(242,203,7,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 16px rgba(242,203,7,0)}100%{box-shadow:0 0 0 0 rgba(242,203,7,0)}}
+.pano .lab{position:absolute;left:20px;bottom:20px;right:20px;display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap}
+.pano .lab span{background:rgba(15,17,20,.75);color:#fff;border-radius:14px;padding:10px 14px;font-weight:600;font-size:14px}
+.insidetop{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:end;padding-block:clamp(70px,9vw,120px) 34px}
+.insidetop p{font-size:clamp(17px,1.5vw,19px);color:#3b4049}
+
+/* book */
+.book{background:linear-gradient(var(--chalk) 0 40%,var(--bg) 40% 100%);color:var(--chalkink);padding-bottom:clamp(60px,8vw,110px)}
+.booktop{text-align:center;padding-block:clamp(40px,6vw,80px) 30px}
+.booktop p{color:#3b4049;font-size:clamp(17px,1.5vw,19px);max-width:46ch;margin:16px auto 0}
+.shape{max-width:820px;margin:0 auto}
+.shape svg{display:block;width:100%;height:auto;margin-bottom:-1px}
+.panel{background:var(--form);border-radius:0 0 28px 28px;padding:6px clamp(6px,2vw,24px) clamp(18px,3vw,30px);color:var(--ink);min-height:480px}
+.alt{color:var(--mute);text-align:center;font-size:15px;margin-top:20px}
+.alt a{color:#fff}
+
+/* footer */
+.foot{background:var(--bg);padding-block:20px calc(env(safe-area-inset-bottom) + 120px);overflow:hidden}
+.ticker{white-space:nowrap;font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-size:clamp(22px,2.6vw,34px);color:var(--blue2);border-block:1px solid #2e333a;padding-block:14px;overflow:hidden}
+.ticker div{display:inline-block;animation:tick 30s linear infinite}
+@keyframes tick{to{transform:translateX(-50%)}}
+.bude{position:relative;margin-top:30px}
+.bude b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(130px,30vw,440px);line-height:.8;text-align:center;color:var(--ink)}
+.bude svg{position:absolute;left:0;width:200%;top:52%;height:40px;animation:wave 9s linear infinite}
+@keyframes wave{to{transform:translateX(-50%)}}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:40px;color:#d4d8de;font-size:15px}
+.cols h4{font:700 13px/1 Inter;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:0 0 12px}
+
+/* sticky bar, altimeter */
+.sbar{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translate(-50%,160%);transition:transform .45s cubic-bezier(.3,1.4,.5,1);z-index:40;display:flex;align-items:center;gap:14px;background:var(--chalk);color:#121417;border-radius:20px;padding:8px 8px 8px 20px;box-shadow:0 12px 34px rgba(0,0,0,.4);font-weight:700;font-size:14px;white-space:nowrap}
+.sbar.on{transform:translate(-50%,0)}
+.sbar .btn{padding:14px 18px;font-size:12px;background:var(--blue);color:#fff}
+.alti{position:fixed;right:max(16px,env(safe-area-inset-right));top:calc(env(safe-area-inset-top) + 84px);z-index:39;background:rgba(15,17,20,.85);border:1px solid #2e333a;border-radius:14px;padding:8px 12px;font:600 11px/1.2 Inter;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);text-align:right;opacity:0;transition:opacity .3s}
+.alti.on{opacity:1}
+.alti strong{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:22px;letter-spacing:0;color:var(--yellow);font-variant-numeric:tabular-nums}
+
+@media(max-width:900px){
+.links{display:none}
+.hfoot .in,.train .in,.insidetop{grid-template-columns:minmax(0,1fr)}
+.card{grid-template-columns:minmax(0,1fr);min-height:auto}
+.card .ph{min-height:36svh}
+.qs{grid-template-columns:minmax(0,1fr)}
+.q2{margin-top:0}
+.q{min-height:460px}
+.cols{grid-template-columns:minmax(0,1fr)}
+.sbar span{display:none}
+.sbar{padding:8px}
+.row{grid-template-columns:minmax(0,1fr);gap:8px}
+.crewtop .arrows{display:none}
+.mtn{margin-top:-12vw}
+.hfoot{margin-top:-14%}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+<a class="logo" href="#top" aria-label="Peak Performance home"><svg viewBox="0 0 60 34" aria-hidden="true"><path d="M2 32 L24 4 L34 17 L40 10 L58 32 L46 32 L40 24 L34 32 Z" fill="#8fb0ff"/><path d="M2 32 L24 4 L38 24 L30 32Z" fill="#3f6ff2"/></svg>Peak Performance</a>
+<nav class="links"><a href="#why">Why Peak</a><a href="#train">Coaching</a><a href="#crew">Coaches</a><a href="#inside">The gym</a></nav>
+<a class="btn" href="#book">Book a meeting</a>
+</header>
+
+<main id="top">
+<section class="hero" id="hero">
+<div class="big" id="big" aria-hidden="true"><span>Peak Performance</span><span>Peak Performance</span><span>Peak Performance</span></div>
+<div class="mtn" id="mtn"><svg viewBox="0 190 1000 560" role="img" aria-label="A mountain peak"><defs><clipPath id="hclip"><polygon points="120,725 200,490 240,450 245,430 265,400 270,345 300,320 330,300 332,268 345,240 378,212 420,235 460,265 500,290 540,340 560,390 575,420 590,470 620,500 680,520 705,520 760,570 830,610 870,625 900,725"/></clipPath></defs><image href="img/mountain.jpg" x="0" y="0" width="1000" height="1000" clip-path="url(#hclip)"/></svg></div>
+<div class="hfoot pad"><div class="wrap in">
+<div><h1>Feel strong, fit and capable again</h1><p>Coaching for busy adults in Bude. You don't need to be the athlete you were at 25. You want a body that moves well, feels good and lets you do the things you love.</p></div>
+<div class="meta"><a class="btn" href="#book">Book a meeting with a coach</a><small>A relaxed chat about where you are and what you want.</small></div>
+</div></div>
+</section>
+
+<section class="climb" id="climb" aria-label="The Peak climb">
+<div class="stage">
+<svg viewBox="0 0 1000 520" aria-hidden="true">
+<defs>
+<clipPath id="fillclip"><rect id="fillrect" x="0" y="520" width="1000" height="520"/></clipPath>
+<clipPath id="mclip"><polygon points="469.4,430 511,307.8 531.8,287 534.4,276.6 544.8,261 547.4,232.4 563,219.4 578.6,209 579.6,192.4 586.4,177.8 603.6,163.2 625.4,175.2 646.2,190.8 667,203.8 687.8,229.8 698.2,255.8 706,271.4 713.8,297.4 739.8,430"/></clipPath>
+<linearGradient id="sweep" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<g id="world">
+<path id="r1" d="M-300 470 L80 330 L200 390 L360 280 L470 350 L600 240 L760 330 L880 270 L1300 420 L1300 2600 L-300 2600Z" fill="#13171d"/>
+<path id="r2" d="M-300 500 L40 400 L180 440 L300 380 L420 430 L560 360 L700 420 L860 360 L1300 470 L1300 2600 L-300 2600Z" fill="#181d25"/>
+<g font-family="Anton,Impact,sans-serif" font-size="300" text-anchor="middle">
+<g fill="#262b33"><text id="tP" x="200" y="430">P</text><text id="tE" x="360" y="430">E</text><text id="tK" x="815" y="430">K</text></g>
+<g fill="#f3f1ec" clip-path="url(#fillclip)"><text id="fP" x="200" y="430">P</text><text id="fE" x="360" y="430">E</text><text id="fK" x="815" y="430">K</text></g>
+</g>
+<g id="pm">
+<g clip-path="url(#mclip)"><image id="mimg" href="img/mountain.jpg" x="407" y="53" width="520" height="520"/><rect id="sw" x="300" y="140" width="120" height="300" fill="url(#sweep)" transform="skewX(-20)"/></g>
+<path id="trail" d="M520 428 L640 380 L560 330 L625 285 L585 240 L603 168" fill="none" stroke="#f2cb07" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle id="dot" r="8" fill="#f2cb07"/>
+<g id="flag"><path d="M603 166 v-60" stroke="#f3f1ec" stroke-width="4" stroke-linecap="round"/><path d="M605 108 l46 14 l-46 16z" fill="#f2cb07"/></g>
+<g id="burst" stroke="#f2cb07" stroke-width="4" stroke-linecap="round"><path d="M603 90 v-26"/><path d="M638 102 l18 -18"/><path d="M568 102 l-18 -18"/><path d="M658 134 h24"/><path d="M548 134 h-24"/></g>
+</g>
+</g>
+</svg>
+<div class="cap" id="cap">Every climb starts somewhere<small>Scroll to climb</small></div>
+<div class="pbg" id="pbg"></div>
+<div class="pcta" id="pcta"><h2>Your peak starts here</h2><a class="btn" href="#book">Book a meeting with a coach</a></div>
+</div>
+</section>
+
+<section class="swap pad" aria-label="What you get back">
+<div class="wrap"><h2>Get back to<br><span class="w" id="w">surfing</span></h2>
+<p>Run. Jump. Sprint. Throw. Play. Hike. Ski. Surf. Whatever being capable means to you, that's what we train for.</p></div>
+</section>
+
+<section id="why">
+<div class="whyhead pad"><div class="wrap"><h2>Why people join<br>and stay</h2><p>It's not the kit. It's the people, the coaching and the feeling of getting better every week.</p></div></div>
+<div class="stack pad"><div class="wrap">
+<article class="card c1" style="top:calc(env(safe-area-inset-top) + 86px)"><div class="ph"><img src="img/member-wallball.jpg" alt="A member throwing a wall ball with her coach"></div><div class="tx"><h3>You won't train alone</h3><p>The early crew who know your name. Strangers on day one, the people you plan your week around a few months in.</p><a class="go" href="#book">Book a meeting with a coach</a></div><div class="shade"></div></article>
+<article class="card c2" style="top:calc(env(safe-area-inset-top) + 102px)"><div class="ph"><img src="img/assess.jpg" alt="A coach assessing a member's movement"></div><div class="tx"><h3>Coaches who've seen it all</h3><p>We start by assessing how you move, find what's holding you back, then build the plan around your body, your history and your week.</p><a class="go" href="#crew">Meet the coaches</a></div><div class="shade"></div></article>
+<article class="card c3" style="top:calc(env(safe-area-inset-top) + 118px)"><div class="ph"><img src="img/johnny.jpg" alt="Johnny, a Peak member, smiling in the gym"></div><div class="tx"><h3>You'll feel it working</h3><p>Waking up without the stiffness. Stairs without the puff. Keeping up with the kids. Progress you notice in real life, not just on a scale.</p><a class="go" href="#book">Book a meeting with a coach</a></div><div class="shade"></div></article>
+<article class="card c4" style="top:calc(env(safe-area-inset-top) + 134px)"><div class="ph"><img src="img/coach-rory.jpg" alt="Coach Rory smiling in the gym"></div><div class="tx"><h3>Someone's in your corner</h3><p>Your coach checks in, your plan has your name on it, and nutrition support keeps you on track. It's a lot harder to skip when people are expecting you.</p><a class="go" href="#book">Book a meeting with a coach</a></div><div class="shade"></div></article>
+<article class="card c5" style="top:calc(env(safe-area-inset-top) + 150px)"><div class="ph"><img src="img/coach-holly.jpg" alt="Coach Holly smiling in the gym"></div><div class="tx"><h3>And it's fun</h3><p>Music up, people laughing between rounds and a room that cheers you through the last rep. You'll leave smiling and wanting to come back.</p><a class="go" href="#book">Book a meeting with a coach</a></div><div class="shade"></div></article>
+</div></div>
+</section>
+
+<section class="train pad" id="train"><div class="wrap in">
+<div><h2>How you'll train</h2><p style="font-size:clamp(17px,1.5vw,19px);color:#3b4049;margin-top:18px;max-width:36ch">Every plan starts with the Peak Method: we assess where you are, then build the right path forward. You choose how much coaching you want.</p></div>
+<div class="rows">
+<div class="row"><h3>Private coaching</h3><p>One to one personal training each week, personalised monthly programming, nutrition coaching and full use of the gym and classes.</p></div>
+<div class="row"><h3>Small group</h3><p>Semi private sessions with up to four people, your own programme and nutrition support. Coaching that feels personal, with mates.</p></div>
+<div class="row"><h3>The Peak app</h3><p>Your programme, check ins and progress in the Peak Progress Portal, so you always know what's next.</p></div>
+</div>
+</div></section>
+
+<section class="crew" id="crew">
+<div class="pad"><div class="wrap crewtop"><h2>The coaches</h2><div class="arrows"><button type="button" id="prev" aria-label="Previous coach">&larr;</button><button type="button" id="next" aria-label="Next coach">&rarr;</button></div></div></div>
+<div class="rail" id="rail">
+<article class="coach" tabindex="0"><img src="img/coach-angus.jpg" alt="Angus Hodges"><div class="info"><h3>Angus</h3><div class="sp">Movement and corrective exercise</div><div class="tap">Tap to get to know him</div></div><div class="more"><h3>Angus Hodges</h3><p>Played rugby for England under 20s, then coached surfers and rugby players. Lives for getting people moving without pain.</p><dl><dt>Personality</dt><dd>Meticulous, driven, knowledgeable</dd><dt>Favourite lift</dt><dd>Split stance RDL</dd></dl></div></article>
+<article class="coach" tabindex="0"><img src="img/coach-rory.jpg" alt="Rory Hodges"><div class="info"><h3>Rory</h3><div class="sp">Body transformation</div><div class="tap">Tap to get to know him</div></div><div class="more"><h3>Rory Hodges</h3><dl><dt>Personality</dt><dd>Supportive, patient, encouraging</dd><dt>Favourite lift</dt><dd>Weighted dip</dd></dl></div></article>
+<article class="coach" tabindex="0"><img src="img/coach-warren.jpg" alt="Warren Rumble"><div class="info"><h3>Warren</h3><div class="sp">Fat loss, muscle and confidence</div><div class="tap">Tap to get to know him</div></div><div class="more"><h3>Warren Rumble</h3><p>Big on helping people feel confident in their own ability and at home in the gym.</p><dl><dt>Personality</dt><dd>Compassionate, relaxed, devoted</dd><dt>Favourite lift</dt><dd>Barbell step ups</dd></dl></div></article>
+<article class="coach" tabindex="0"><img src="img/coach-holly.jpg" alt="Holly Shute"><div class="info"><h3>Holly</h3><div class="sp">Movement and injury prevention</div><div class="tap">Tap to get to know her</div></div><div class="more"><h3>Holly Shute</h3><p>Sport and exercise science grad who loves the mechanics of moving well and lowering the risk of injury.</p><dl><dt>Personality</dt><dd>Approachable, positive, ambitious</dd><dt>Favourite lift</dt><dd>Barbell back squat</dd></dl></div></article>
+</div>
+</section>
+
+<section class="stories pad" aria-label="Member stories"><div class="wrap">
+<h2 class="storyhead">In their words</h2>
+<div class="qs">
+<div class="q"><img src="img/ezmay.jpg" alt="Ezmay, a Peak member"><blockquote class="hl">I get comments from people saying I'm looking healthier and more confident</blockquote><div class="who">Ezmay, member</div></div>
+<div class="q q2"><img src="img/johnny.jpg" alt="Johnny, a Peak member"><blockquote class="hl">I now get out of bed every morning with no pain</blockquote><div class="who">Johnny, member</div></div>
+</div>
+</div></section>
+
+<section class="inside pad" id="inside"><div class="wrap">
+<div class="insidetop"><h2>Step inside</h2><p>Lifting platforms, a full rig, sleds, rowers, bikes and a mezzanine full of kit, in a big bright unit on the Bude Stratton Business Park. Drag to look around.</p></div>
+<div class="pano" id="pano"><div class="strip" id="strip"><i class="dot" style="left:18%;top:58%"></i><i class="dot" style="left:46%;top:40%"></i><i class="dot" style="left:71%;top:62%"></i></div>
+<div class="lab"><span>Drag to look around</span><a class="btn" href="https://www.google.com/maps/place/Peak+Performance/@50.8226701,-4.5275523,3a,75y,80h,90t/data=!3m8!1e1!3m6!1sCIHM0ogKEICAgICnx4C8uQE!2e10!3e11!7i8000!8i4000!4m9!3m8!1s0x486c7706b03c9e79:0xf09e3bb0904b3eea!8m2!3d50.8226291!4d-4.5274862!10e5" target="_blank" rel="noopener">Full 360 tour</a></div></div>
+</div></section>
+
+<section class="book" id="book">
+<div class="pad booktop"><h2>Book a meeting<br>with a coach</h2><p>A relaxed chat about what you want to achieve and whether we're the right fit. No pressure, no hard sell.</p></div>
+<div class="pad"><div class="shape">
+<svg viewBox="0 0 820 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 L0 92 L96 70 L180 88 L290 40 L352 62 L430 6 L506 58 L580 36 L690 80 L752 66 L820 86 L820 120Z" fill="#131418"/></svg>
+<div class="panel"><div data-gymgrow-form="peak-performance-discovery-meeting"></div></div>
+</div>
+<p class="alt">Rather talk first? Call <a href="tel:07713954800">07713 954800</a> or email <a href="mailto:peakperformancegymbude@gmail.com">peakperformancegymbude@gmail.com</a></p></div>
+</section>
+</main>
+
+<footer class="foot">
+<div class="ticker" aria-hidden="true"><div>Run. Jump. Sprint. Throw. Play. Hike. Ski. Surf. Run. Jump. Sprint. Throw. Play. Hike. Ski. Surf. Run. Jump. Sprint. Throw. Play. Hike. Ski. Surf. Run. Jump. Sprint. Throw. Play. Hike. Ski. Surf.&nbsp;</div></div>
+<div class="bude" aria-hidden="true"><b>BUDE</b><svg viewBox="0 0 1200 40" preserveAspectRatio="none"><path d="M0 20 Q50 0 100 20 T200 20 T300 20 T400 20 T500 20 T600 20 T700 20 T800 20 T900 20 T1000 20 T1100 20 T1200 20" fill="none" stroke="#3f6ff2" stroke-width="6"/></svg></div>
+<div class="pad"><div class="wrap cols">
+<div><h4>Find us</h4>Peak Performance<br>Bude Stratton Business Park<br>Bude EX23 8LY</div>
+<div><h4>Gym hours</h4>Monday to Saturday 6am to 10pm<br>Sunday 7am to 9pm</div>
+<div><h4>Say hi</h4><a href="tel:07713954800">07713 954800</a><br><a href="mailto:peakperformancegymbude@gmail.com">peakperformancegymbude@gmail.com</a><br><a href="https://www.instagram.com/peakperformancesandc/">Instagram</a> · <a href="https://www.facebook.com/peakperformancesandc">Facebook</a></div>
+</div></div>
+</footer>
+
+<div class="sbar" id="sbar"><span>Ready for your climb?</span><a class="btn" href="#book">Book a meeting with a coach</a></div>
+<div class="alti" id="alti">Altitude<strong id="alt">0m</strong></div>
+
+<script src="https://revenueos.gymgrow.ai/embed.js" async></script>
+<script>
+{
+const $=id=>document.getElementById(id);
+const cl=x=>Math.max(0,Math.min(1,x));const seg=(p,a,b)=>cl((p-a)/(b-a));const ease=t=>1-Math.pow(1-t,3);
+const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const hero=$('hero'),big=$('big'),mtn=$('mtn'),nav=$('nav');
+const climb=$('climb'),trail=$('trail'),dot=$('dot'),flag=$('flag'),burst=$('burst'),pm=$('pm'),world=$('world'),mimg=$('mimg'),swr=$('sw'),fr=$('fillrect'),cap=$('cap');
+const TL=trail.getTotalLength();
+const steps=[[0,'Every climb starts somewhere','Scroll to climb'],[.06,'We assess where you are now','How you move, your history, your goals'],[.22,'We find what’s holding you back','Stiffness, niggles, energy, habits'],[.45,'We build your path up','Strength, fitness, movement and nutrition'],[.7,'You reach your peak','And we help you keep it'],[.84,'','']];
+let lastStep=-1;
+const renderClimb=p=>{
+ const a=ease(seg(p,.04,.32));fr.setAttribute('y',String(520-470*a));
+ const m=ease(seg(p,.2,.42));pm.style.transform='translateY('+((1-m)*330)+'px)';mimg.style.transform='translateY('+((1-m)*-90)+'px)';
+ $('r1').style.transform='translateY('+(-p*60)+'px)';$('r2').style.transform='translateY('+(-p*25)+'px)';
+ swr.style.transform='translateX('+(seg(p,.3,.6)*520)+'px)';
+ const t=seg(p,.45,.7);trail.style.strokeDasharray=(TL*t)+' '+TL;trail.style.opacity=t>0?1:0;
+ const pt=trail.getPointAtLength(TL*t);dot.setAttribute('cx',pt.x);dot.setAttribute('cy',pt.y);dot.style.opacity=t>0&&t<1?1:0;
+ const f=seg(p,.7,.76);flag.style.transform='translate(603px,166px) scale('+ease(f)+') translate(-603px,-166px)';flag.style.opacity=f>0?1:0;
+ const b=seg(p,.72,.8);burst.style.opacity=b>0&&b<1?1-b:0;burst.style.transform='translate(603px,118px) scale('+(1+b*.6)+') translate(-603px,-118px)';
+ const z=seg(p,.84,.97);const zs=1+Math.pow(z,2.2)*14;
+ world.style.transform='translate(603px,200px) scale('+zs+') translate(-603px,-200px)';world.style.opacity=1-seg(p,.9,.97);
+ ['P','E'].forEach((L,i)=>{$('t'+L).style.transform=$('f'+L).style.transform='translateX('+(-z*(300-i*100))+'px)'});
+ $('tK').style.transform=$('fK').style.transform='translateX('+(z*300)+'px)';
+ $('pbg').style.opacity=seg(p,.88,.97);const c=seg(p,.93,1);const pc=$('pcta');pc.style.opacity=c;pc.style.pointerEvents=c>.5?'auto':'none';
+ let si=0;steps.forEach((s,i)=>{if(p>=s[0])si=i});
+ if(si!==lastStep){lastStep=si;cap.innerHTML=steps[si][1]?steps[si][1]+'<small>'+steps[si][2]+'</small>':'';}
+ cap.style.opacity=1-seg(p,.8,.86);
+};
+const cards=[...document.querySelectorAll('.card')];
+const sbar=$('sbar'),alti=$('alti'),altEl=$('alt'),book=$('book');
+const onScroll=()=>{
+ const y=scrollY,H=innerHeight;
+ nav.classList.toggle('solid',y>40);
+ if(!rm){const r=hero.getBoundingClientRect();const q=cl(-r.top/r.height);big.style.transform='translateX('+(-q*40)+'%)';mtn.style.transform='translateY('+(-q*70)+'px) scale('+(1+q*.08)+')';}
+ const cr=climb.getBoundingClientRect();renderClimb(rm?.8:cl(-cr.top/(cr.height-H)));
+ cards.forEach((c,i)=>{const n=cards[i+1];let k=0;if(n){const a=c.getBoundingClientRect(),b2=n.getBoundingClientRect();k=cl(1-(b2.top-a.top)/Math.max(1,a.height));}c.style.transform='scale('+(1-k*.06)+')';c.querySelector('.shade').style.opacity=k*.45;});
+ const bk=book.getBoundingClientRect();const inBook=bk.top<H*.8&&bk.bottom>0;const inEnd=cr.top<0&&-cr.top/(cr.height-H)>.9&&cr.bottom>H*.5;
+ sbar.classList.toggle('on',y>H*.9&&!inBook&&!inEnd);
+ const doc=document.documentElement.scrollHeight-H;const bp=cl((y)/Math.max(1,book.offsetTop-H*.3));
+ alti.classList.toggle('on',y>H*.9);altEl.textContent=bp<.02?'Sea level':bp>=1?'Your peak':Math.round(bp*1000)+'m';
+ document.querySelectorAll('.hl').forEach(q=>{const r=q.getBoundingClientRect();const pr=cl((H*.9-r.top)/(H*.5));const ws=q.querySelectorAll('.wd');const n=Math.round(pr*ws.length);ws.forEach((w,i)=>w.classList.toggle('on',i<n||rm));});
+};
+document.querySelectorAll('.hl').forEach(q=>{q.innerHTML=q.textContent.split(' ').map(w=>'<span class="wd">'+w+'</span>').join(' ')});
+addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
+/* word swap */
+const words=['surfing','skiing','sprinting','hiking','chasing the kids','playing','feeling good'];let wi=0;const w=$('w');
+if(!rm)setInterval(()=>{w.classList.add('out');setTimeout(()=>{wi=(wi+1)%words.length;w.textContent=words[wi];w.classList.remove('out')},220)},1900);
+/* coaches */
+const rail=$('rail');const step=()=>rail.querySelector('.coach').getBoundingClientRect().width+18;
+$('prev').onclick=()=>rail.scrollBy({left:-step(),behavior:'smooth'});$('next').onclick=()=>rail.scrollBy({left:step(),behavior:'smooth'});
+rail.querySelectorAll('.coach').forEach(c=>{c.addEventListener('click',()=>c.classList.toggle('open'));c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();c.classList.toggle('open')}})});
+/* pano drag */
+const pano=$('pano'),strip=$('strip');let px=0,drag=false,sx=0,ox=0,auto=!rm;
+const maxX=()=>strip.offsetWidth-pano.offsetWidth;
+const setX=x=>{px=Math.max(-maxX(),Math.min(0,x));strip.style.transform='translateX('+px+'px)'};
+pano.addEventListener('pointerdown',e=>{drag=true;auto=false;sx=e.clientX;ox=px;pano.setPointerCapture(e.pointerId)});
+pano.addEventListener('pointermove',e=>{if(drag)setX(ox+(e.clientX-sx))});
+pano.addEventListener('pointerup',()=>drag=false);pano.addEventListener('pointercancel',()=>drag=false);
+let dir=-1;const drift=()=>{if(auto){setX(px+dir*.4);if(px<=-maxX()||px>=0)dir*=-1;}requestAnimationFrame(drift)};setX(0);requestAnimationFrame(drift);
+}
+</script>
+</body>
+</html>
