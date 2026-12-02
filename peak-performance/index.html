@@ -63,8 +63,9 @@ p{margin:0 0 14px}
 /* swap */
 .swap{background:var(--yellow);color:#121417;padding-block:clamp(56px,9vw,130px);overflow:hidden}
 .swap h2{font-size:clamp(56px,11vw,170px)}
-.swap .w{display:inline-block;color:var(--blue);transition:transform .38s cubic-bezier(.3,1.6,.5,1),opacity .2s}
+.swap .w{display:block;min-height:1.85em;color:var(--blue);transition:transform .38s cubic-bezier(.3,1.6,.5,1),opacity .2s}
 .swap .w.out{transform:translateY(55%) rotate(4deg);opacity:0}
+@media(max-width:900px){.swap .w{min-height:2.75em}}
 .swap p{font-size:clamp(17px,1.6vw,20px);max-width:52ch;margin-top:26px}
 
 /* why */
@@ -229,8 +230,8 @@ p{margin:0 0 14px}
 </section>
 
 <section class="swap pad" aria-label="What you get back">
-<div class="wrap"><h2>Get back to<br><span class="w" id="w">surfing</span></h2>
-<p>Run. Jump. Sprint. Throw. Play. Hike. Ski. Surf. Whatever being capable means to you, that's what we train for.</p></div>
+<div class="wrap"><h2>Get back to<br><span class="w" id="w">getting outside</span></h2>
+<p>Walks with the dog. Stairs without the puff. Saturdays with the kids. Whatever feeling capable means to you, that's what we train for.</p></div>
 </section>
 
 <section id="why">
@@ -288,7 +289,7 @@ p{margin:0 0 14px}
 </main>
 
 <footer class="foot">
-<div class="ticker" aria-hidden="true"><div>Run. Jump. Sprint. Throw. Play. Hike. Ski. Surf. Run. Jump. Sprint. Throw. Play. Hike. Ski. Surf. Run. Jump. Sprint. Throw. Play. Hike. Ski. Surf. Run. Jump. Sprint. Throw. Play. Hike. Ski. Surf.&nbsp;</div></div>
+<div class="ticker" aria-hidden="true"><div>Get outside. Chase the kids. Feel good. Dance at weddings. Cartwheel on the beach. Get outside. Chase the kids. Feel good. Dance at weddings. Cartwheel on the beach. Get outside. Chase the kids. Feel good. Dance at weddings. Cartwheel on the beach. Get outside. Chase the kids. Feel good. Dance at weddings. Cartwheel on the beach.&nbsp;</div></div>
 <div class="bude" aria-hidden="true"><b>BUDE</b><svg viewBox="0 0 1200 40" preserveAspectRatio="none"><path d="M0 20 Q50 0 100 20 T200 20 T300 20 T400 20 T500 20 T600 20 T700 20 T800 20 T900 20 T1000 20 T1100 20 T1200 20" fill="none" stroke="#3f6ff2" stroke-width="6"/></svg></div>
 <div class="pad"><div class="wrap cols">
 <div><h4>Find us</h4>Peak Performance<br>Bude Stratton Business Park<br>Bude EX23 8LY</div>
@@ -346,7 +347,7 @@ const onScroll=()=>{
 document.querySelectorAll('.hl').forEach(q=>{q.innerHTML=q.textContent.split(' ').map(w=>'<span class="wd">'+w+'</span>').join(' ')});
 addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
 /* word swap */
-const words=['surfing','skiing','sprinting','hiking','chasing the kids','playing','feeling good'];let wi=0;const w=$('w');
+const words=['getting outside','chasing the kids','long weekend walks','feeling good','living well','dancing at weddings','winning the parents\' race','piggyback rides','cartwheels on the beach'];let wi=0;const w=$('w');
 if(!rm)setInterval(()=>{w.classList.add('out');setTimeout(()=>{wi=(wi+1)%words.length;w.textContent=words[wi];w.classList.remove('out')},220)},1900);
 /* coaches */
 const rail=$('rail');const step=()=>rail.querySelector('.coach').getBoundingClientRect().width+18;
