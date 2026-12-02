@@ -37,13 +37,13 @@ p{margin:0 0 14px}
 .nav .btn{padding:13px 16px;font-size:12px}
 
 /* opening: one scene */
-.climb{height:210vh;position:relative;background:var(--blue)}
+.climb{height:280vh;position:relative;background:var(--blue)}
 .stage{position:sticky;top:0;height:100svh;overflow:hidden;display:flex;flex-direction:column;justify-content:center;align-items:center;padding-top:calc(env(safe-area-inset-top) + 70px)}
 .htop{position:relative;width:100%;text-align:center;z-index:3;margin-bottom:clamp(22px,5svh,56px)}
 .intro h1{font-size:clamp(40px,5vw,76px);color:var(--ink);max-width:24ch;margin:0 auto}
 .intro h1 em{font-style:normal;color:var(--yellow)}
 .hbot{text-align:center;position:relative;z-index:3}
-.hbot p{font-size:clamp(17px,1.6vw,20px);color:#e7ecff;max-width:40ch;margin:clamp(14px,2.4svh,26px) auto 20px}
+.hbot p{font-size:clamp(17px,1.6vw,20px);color:#fff;max-width:40ch;margin:clamp(14px,2.4svh,26px) auto 20px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .cap{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;opacity:0;pointer-events:none}
 .cap b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(40px,5vw,76px);line-height:.92;color:var(--ink);max-width:24ch;margin:0 auto}
@@ -123,6 +123,17 @@ p{margin:0 0 14px}
 .q blockquote .wd.on{opacity:1}
 .q2{background:var(--blue)}
 
+/* vault */
+.vault{background:var(--chalk);color:#121417;padding-block:clamp(60px,8vw,100px)}
+.vault h2{font-size:clamp(44px,6vw,84px)}
+.vsub{color:#3b4049;font-size:clamp(16px,1.4vw,18px);max-width:52ch;margin:14px 0 26px}
+.vlist{border-top:2px solid #121417}
+.vlist a{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:baseline;padding:22px 0;border-bottom:1px solid #c9c5bb;color:inherit;text-decoration:none;transition:padding .25s}
+.vlist a:hover{padding-left:10px}
+.vlist b{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(22px,2.2vw,30px);line-height:1}
+.vlist span{color:#3b4049;font-size:15px}
+.btn.ghost.vall{margin-top:26px;color:#121417;box-shadow:inset 0 0 0 2px #121417}
+@media(max-width:700px){.vlist a{grid-template-columns:1fr;gap:6px}}
 /* find us */
 .find{background:var(--bg);padding-block:clamp(70px,9vw,120px)}
 .fin{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,70px);align-items:center}
@@ -135,6 +146,10 @@ p{margin:0 0 14px}
 /* book */
 .book{position:relative;overflow:hidden;background:linear-gradient(var(--chalk) 0 40%,var(--bg) 40% 100%);color:var(--chalkink);padding-bottom:clamp(60px,8vw,110px)}
 .booktop{text-align:center;padding-block:clamp(40px,6vw,80px) 30px}
+.next{list-style:none;padding:0;margin:28px auto 0;display:grid;grid-template-columns:repeat(3,minmax(0,170px));justify-content:center;gap:clamp(12px,4vw,48px);counter-reset:n;color:#3b4049;font-size:15px}
+.next li{counter-increment:n;display:flex;flex-direction:column;align-items:center;line-height:1.35}
+.next li:before{content:counter(n);font-family:Anton,Impact,sans-serif;font-size:30px;color:var(--blue);line-height:1;margin-bottom:6px}
+.next b{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:20px;color:#121417;letter-spacing:.01em}
 .booktop p{color:#3b4049;font-size:clamp(17px,1.5vw,19px);max-width:46ch;margin:16px auto 0}
 .shape{max-width:820px;margin:0 auto}
 .shape svg{display:block;width:100%;height:auto;margin-bottom:-1px}
@@ -146,8 +161,9 @@ p{margin:0 0 14px}
 
 /* footer */
 .foot{background:var(--bg);padding-block:20px calc(env(safe-area-inset-bottom) + 120px);overflow:hidden}
-.behind{position:absolute;left:0;right:0;top:40%;bottom:0;font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-size:clamp(22px,2.6vw,34px);line-height:1.35;color:var(--blue2);opacity:.28;text-align:justify;overflow:hidden;padding:24px max(2vw,10px) 0;pointer-events:none}
+.behind{position:absolute;left:0;right:0;top:40%;bottom:0;font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-size:clamp(22px,2.6vw,34px);line-height:1.35;color:var(--blue2);opacity:.16;text-align:justify;overflow:hidden;padding:24px max(2vw,10px) 0;pointer-events:none}
 .book>.pad{position:relative;z-index:1}
+@media(max-width:600px){.next{font-size:13px}.next b{font-size:17px}}
 @media(max-width:760px){.behind{display:none}}
 @media(max-width:600px){.intro h1,.cap b{font-size:clamp(46px,13vw,58px)}.hbot p{font-size:18px}}
 .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:40px;color:#d4d8de;font-size:15px}
@@ -204,7 +220,7 @@ p{margin:0 0 14px}
 </g>
 </g>
 </svg>
-<div class="hbot pad" id="intro2"><p>Coaching for busy adults in Bude, wherever you're starting from.</p><a class="btn" href="#book">Book a meeting with a coach</a></div>
+<div class="hbot pad" id="intro2"><p>Personal and small group coaching for busy adults in Bude, wherever you're starting from.</p><a class="btn" href="#book">Book a meeting with a coach</a></div>
 </div>
 </section>
 
@@ -231,9 +247,9 @@ p{margin:0 0 14px}
 <div class="pad"><div class="wrap crewtop"><h2>The coaches</h2><div class="arrows"><button type="button" id="prev" aria-label="Previous coach">&larr;</button><button type="button" id="next" aria-label="Next coach">&rarr;</button></div></div></div>
 <div class="rail" id="rail">
 <article class="coach" tabindex="0"><img src="img/coach-angus.jpg" alt="Angus Hodges"><div class="info"><h3>Angus</h3><div class="sp">Movement and corrective exercise</div><div class="tap">Tap to get to know him</div></div><div class="more"><h3>Angus Hodges</h3><p>Played rugby for England under 20s, then coached surfers and rugby players. Lives for getting people moving without pain.</p><dl><dt>Personality</dt><dd>Meticulous, driven, knowledgeable</dd><dt>Favourite lift</dt><dd>Split stance RDL</dd></dl></div></article>
+<article class="coach" tabindex="0"><img src="img/coach-holly.jpg" alt="Holly Shute"><div class="info"><h3>Holly</h3><div class="sp">Movement and injury prevention</div><div class="tap">Tap to get to know her</div></div><div class="more"><h3>Holly Shute</h3><p>Sport and exercise science grad who loves the mechanics of moving well and lowering the risk of injury.</p><dl><dt>Personality</dt><dd>Approachable, positive, ambitious</dd><dt>Favourite lift</dt><dd>Barbell back squat</dd></dl></div></article>
 <article class="coach" tabindex="0"><img src="img/coach-rory.jpg" alt="Rory Hodges"><div class="info"><h3>Rory</h3><div class="sp">Body transformation</div><div class="tap">Tap to get to know him</div></div><div class="more"><h3>Rory Hodges</h3><dl><dt>Personality</dt><dd>Supportive, patient, encouraging</dd><dt>Favourite lift</dt><dd>Weighted dip</dd></dl></div></article>
 <article class="coach" tabindex="0"><img src="img/coach-warren.jpg" alt="Warren Rumble"><div class="info"><h3>Warren</h3><div class="sp">Fat loss, muscle and confidence</div><div class="tap">Tap to get to know him</div></div><div class="more"><h3>Warren Rumble</h3><p>Big on helping people feel confident in their own ability and at home in the gym.</p><dl><dt>Personality</dt><dd>Compassionate, relaxed, devoted</dd><dt>Favourite lift</dt><dd>Barbell step ups</dd></dl></div></article>
-<article class="coach" tabindex="0"><img src="img/coach-holly.jpg" alt="Holly Shute"><div class="info"><h3>Holly</h3><div class="sp">Movement and injury prevention</div><div class="tap">Tap to get to know her</div></div><div class="more"><h3>Holly Shute</h3><p>Sport and exercise science grad who loves the mechanics of moving well and lowering the risk of injury.</p><dl><dt>Personality</dt><dd>Approachable, positive, ambitious</dd><dt>Favourite lift</dt><dd>Barbell back squat</dd></dl></div></article>
 </div>
 <div class="pad"><div class="wrap crewcta"><a class="btn" href="#book">Book a meeting with a coach</a></div></div>
 </section>
@@ -253,6 +269,16 @@ p{margin:0 0 14px}
 <div class="revcta"><a class="btn" href="#book">Book a meeting with a coach</a></div>
 </div></section>
 
+<section class="vault pad" id="vault"><div class="wrap">
+<h2>Read the Peak Vault</h2>
+<p class="vsub">Short reads from the coaches on moving well, feeling younger and fitting training into real life.</p>
+<div class="vlist">
+<a href="https://peakperformance-gym.com/post/feel-younger-rewrite-your-aging-story"><b>Feel younger: rewrite your ageing story</b><span>How better movement and strength help you age well</span></a>
+<a href="https://peakperformance-gym.com/post/reignite-athletic-dreams-parents"><b>Reignite your athletic dreams as a parent</b><span>Sustainable movement and nutrition when life is busy</span></a>
+<a href="https://peakperformance-gym.com/post/transform-aging-stronger-clearer-more-alive"><b>Is it ageing?</b><span>Why getting older can make you stronger and clearer</span></a>
+</div>
+<a class="btn ghost vall" href="https://peakperformance-gym.com/library">See all articles</a>
+</div></section>
 <section class="find pad" id="find"><div class="wrap fin">
 <div><h2>How to find us</h2>
 <p class="addr">Peak Performance<br>Bude Stratton Business Park<br>Bude EX23 8LY</p>
@@ -263,7 +289,7 @@ p{margin:0 0 14px}
 
 <section class="book" id="book">
 <div class="behind" aria-hidden="true">Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach.</div>
-<div class="pad booktop"><h2>Book a meeting<br>with a coach</h2><p>A relaxed chat about what you want to achieve and whether we're the right fit. No pressure, no hard sell.</p></div>
+<div class="pad booktop"><h2>Book a meeting<br>with a coach</h2><p>A relaxed chat about what you want to achieve and whether we're the right fit. No pressure, no hard sell.</p><ol class="next"><li><b>Pick a time</b>that suits you below</li><li><b>Meet a coach</b>and talk about what you want</li><li><b>Get your plan</b>and start when you're ready</li></ol></div>
 <div class="pad"><div class="shape">
 <svg viewBox="0 0 820 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 L0 92 L96 70 L180 88 L290 40 L352 62 L430 6 L506 58 L580 36 L690 80 L752 66 L820 86 L820 120Z" fill="#131418"/></svg>
 <div class="panel"><div data-gymgrow-form="peak-performance-discovery-meeting"></div></div>
@@ -293,16 +319,16 @@ const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const nav=$('nav'),intro=$('intro'),intro2=$('intro2');
 const climb=$('climb'),trail=$('trail'),dot=$('dot'),flag=$('flag'),burst=$('burst'),pm=$('pm'),world=$('world'),mimg=$('mimg'),swr=$('sw'),cap=$('cap');
 const TL=trail.getTotalLength();
-const steps=[[.08,'Step 1','We find where you are now','How you move, your history, what you want'],[.26,'Step 2','We fix what holds you back','Stiffness, niggles, energy, habits'],[.44,'Step 3','We build your path up','Strength, fitness, movement and nutrition'],[.7,'Step 4','You reach your peak','And we help you stay there']];
+const steps=[[.06,'Step 1','We find where you are now','How you move, your history, what you want'],[.28,'Step 2','We fix what holds you back','Stiffness, niggles, energy, habits'],[.5,'Step 3','We build your path up','Strength, fitness, movement and nutrition'],[.74,'Step 4','You reach your peak','And we help you stay there']];
 let lastStep=-2;
 const renderClimb=p=>{
  const io=1-seg(p,.02,.08);intro.style.opacity=io;intro.style.transform='translateY('+(-(1-io)*30)+'px)';intro.style.pointerEvents=io>.5?'auto':'none';
  
  swr.style.transform='translateX('+(seg(p,.1,.4)*520)+'px)';
- const t=seg(p,.44,.7);trail.style.strokeDasharray=(TL*t)+' '+TL;trail.style.opacity=t>0?1:0;
+ const t=seg(p,.5,.74);trail.style.strokeDasharray=(TL*t)+' '+TL;trail.style.opacity=t>0?1:0;
  const pt=trail.getPointAtLength(TL*t);dot.setAttribute('cx',pt.x);dot.setAttribute('cy',pt.y);dot.style.opacity=t>0&&t<1?1:0;
- const f=seg(p,.7,.76);flag.style.transform='translate(603px,166px) scale('+ease(f)+') translate(-603px,-166px)';flag.style.opacity=f>0?1:0;
- const b=seg(p,.72,.82);burst.style.opacity=b>0&&b<1?1-b:0;burst.style.transform='translate(603px,118px) scale('+(1+b*.6)+') translate(-603px,-118px)';
+ const f=seg(p,.74,.8);flag.style.transform='translate(603px,166px) scale('+ease(f)+') translate(-603px,-166px)';flag.style.opacity=f>0?1:0;
+ const b=seg(p,.76,.86);burst.style.opacity=b>0&&b<1?1-b:0;burst.style.transform='translate(603px,118px) scale('+(1+b*.6)+') translate(-603px,-118px)';
  let si=-1;steps.forEach((st,i)=>{if(p>=st[0])si=i});
  if(si!==lastStep){lastStep=si;cap.innerHTML=si<0?'':'<i>'+steps[si][1]+'</i><b>'+steps[si][2]+'</b><small>'+steps[si][3]+'</small>';cap.animate&&si>=0&&!rm&&cap.animate([{transform:'translateY(18px)',opacity:0},{transform:'none',opacity:1}],{duration:380,easing:'cubic-bezier(.3,1.4,.5,1)'});}
  cap.style.opacity=si<0?0:1;
@@ -311,12 +337,12 @@ const cards=[...document.querySelectorAll('.card')];
 const book=$('book');
 const onScroll=()=>{
  const y=scrollY,H=innerHeight;
- nav.classList.toggle('solid',climb.getBoundingClientRect().bottom<80);
+ nav.classList.toggle('solid',climb.getBoundingClientRect().bottom<H+2);
  const cr=climb.getBoundingClientRect();renderClimb(cl(-cr.top/(cr.height-H)));
  cards.forEach((c,i)=>{const n=cards[i+1];let k=0;if(n){const a=c.getBoundingClientRect(),b2=n.getBoundingClientRect();k=cl(1-(b2.top-a.top)/Math.max(1,a.height));}c.style.transform='scale('+(1-k*.06)+')';c.querySelector('.shade').style.opacity=k*.45;});
  const bk=book.getBoundingClientRect();const inBook=bk.top<H*.8&&bk.bottom>0;
  const doc=document.documentElement.scrollHeight-H;const bp=cl((y)/Math.max(1,book.offsetTop-H*.3));
- document.querySelectorAll('.hl').forEach(q=>{const r=q.getBoundingClientRect();const pr=cl((H*.9-r.top)/(H*.5));const ws=q.querySelectorAll('.wd');const n=Math.round(pr*ws.length);ws.forEach((w,i)=>w.classList.toggle('on',i<n||rm));});
+ document.querySelectorAll('.hl').forEach(q=>{const r=q.getBoundingClientRect();const pr=cl((H*.98-r.top)/(H*.22));const ws=q.querySelectorAll('.wd');const n=Math.round(pr*ws.length);ws.forEach((w,i)=>w.classList.toggle('on',i<n||rm));});
 };
 document.querySelectorAll('.hl').forEach(q=>{q.innerHTML=q.textContent.split(' ').map(w=>'<span class="wd">'+w+'</span>').join(' ')});
 addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
