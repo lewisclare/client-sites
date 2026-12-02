@@ -39,18 +39,17 @@ p{margin:0 0 14px}
 /* opening: one scene */
 .climb{height:210vh;position:relative;background:var(--blue)}
 .stage{position:sticky;top:0;height:100svh;overflow:hidden;display:flex;flex-direction:column;justify-content:center;align-items:center;padding-top:calc(env(safe-area-inset-top) + 70px)}
-.htop{position:relative;width:100%;text-align:center;z-index:3}
+.htop{position:relative;width:100%;text-align:center;z-index:3;margin-bottom:clamp(22px,5svh,56px)}
 .intro h1{font-size:clamp(40px,5vw,76px);color:var(--ink);max-width:24ch;margin:0 auto}
 .intro h1 em{font-style:normal;color:var(--yellow)}
 .hbot{text-align:center;position:relative;z-index:3}
 .hbot p{font-size:clamp(17px,1.6vw,20px);color:#e7ecff;max-width:40ch;margin:clamp(14px,2.4svh,26px) auto 20px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .cap{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;opacity:0;pointer-events:none}
-.cap b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(40px,6vw,88px);line-height:.95;color:var(--ink);max-width:16ch;margin:0 auto}
-.cap small{display:block;font-size:clamp(16px,1.5vw,19px);color:#e7ecff;margin-top:12px}
-.cap i{font-style:normal;display:block;font:700 13px/1 Inter;letter-spacing:.12em;color:var(--yellow);margin-bottom:14px}
+.cap b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(40px,5vw,76px);line-height:.92;color:var(--ink);max-width:24ch;margin:0 auto}
+.cap small,.cap i{display:none}
 .stage svg{width:100vw;height:min(36svh,340px);display:block;margin-top:clamp(4px,1svh,12px);overflow:visible}
-@media(max-width:900px){.stage svg{width:118vw;height:auto;max-width:none;flex:none}.intro h1{max-width:12ch}}
+@media(max-width:900px){.stage svg{width:118vw;height:auto;max-width:none;flex:none}.intro h1{max-width:12ch}.cap b{max-width:15ch}}
 
 /* swap */
 .why{background:var(--yellow);color:#121417}
@@ -304,7 +303,7 @@ const TL=trail.getTotalLength();
 const steps=[[.08,'Step 1','We find where you are now','How you move, your history, what you want'],[.26,'Step 2','We fix what holds you back','Stiffness, niggles, energy, habits'],[.44,'Step 3','We build your path up','Strength, fitness, movement and nutrition'],[.7,'Step 4','You reach your peak','And we help you stay there']];
 let lastStep=-2;
 const renderClimb=p=>{
- const io=1-seg(p,.02,.08);intro.style.opacity=io;intro.style.transform='translateY('+(-(1-io)*30)+'px)';intro.style.pointerEvents=io>.5?'auto':'none';intro2.style.opacity=io;intro2.style.pointerEvents=io>.5?'auto':'none';
+ const io=1-seg(p,.02,.08);intro.style.opacity=io;intro.style.transform='translateY('+(-(1-io)*30)+'px)';intro.style.pointerEvents=io>.5?'auto':'none';
  
  swr.style.transform='translateX('+(seg(p,.1,.4)*520)+'px)';
  const t=seg(p,.44,.7);trail.style.strokeDasharray=(TL*t)+' '+TL;trail.style.opacity=t>0?1:0;
@@ -323,7 +322,7 @@ const onScroll=()=>{
  const cr=climb.getBoundingClientRect();renderClimb(cl(-cr.top/(cr.height-H)));
  cards.forEach((c,i)=>{const n=cards[i+1];let k=0;if(n){const a=c.getBoundingClientRect(),b2=n.getBoundingClientRect();k=cl(1-(b2.top-a.top)/Math.max(1,a.height));}c.style.transform='scale('+(1-k*.06)+')';c.querySelector('.shade').style.opacity=k*.45;});
  const bk=book.getBoundingClientRect();const inBook=bk.top<H*.8&&bk.bottom>0;
- sbar.classList.toggle('on',y>H*.9&&!inBook);
+ sbar.classList.toggle('on',climb.getBoundingClientRect().bottom<H*.6&&!inBook);
  const doc=document.documentElement.scrollHeight-H;const bp=cl((y)/Math.max(1,book.offsetTop-H*.3));
  alti.classList.toggle('on',cr.bottom<H*.6);altEl.textContent=bp<.02?'Sea level':bp>=1?'Your peak':Math.round(bp*1000)+'m';
  document.querySelectorAll('.hl').forEach(q=>{const r=q.getBoundingClientRect();const pr=cl((H*.9-r.top)/(H*.5));const ws=q.querySelectorAll('.wd');const n=Math.round(pr*ws.length);ws.forEach((w,i)=>w.classList.toggle('on',i<n||rm));});
