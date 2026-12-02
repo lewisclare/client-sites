@@ -40,14 +40,16 @@ p{margin:0 0 14px}
 .climb{height:210vh;position:relative;background:var(--blue)}
 .stage{position:sticky;top:0;height:100svh;overflow:hidden;display:flex;flex-direction:column;justify-content:center;align-items:center;padding-top:calc(env(safe-area-inset-top) + 70px)}
 .htop{position:relative;width:100%;text-align:center;z-index:3}
-.intro h1{font-size:clamp(44px,5.6vw,84px);color:var(--ink);max-width:18ch;margin:0 auto}
+.intro h1{font-size:clamp(40px,5vw,76px);color:var(--ink);max-width:24ch;margin:0 auto}
 .intro h1 em{font-style:normal;color:var(--yellow)}
-.intro p{font-size:clamp(17px,1.6vw,20px);color:#e7ecff;max-width:40ch;margin:14px auto 20px}
+.hbot{text-align:center;position:relative;z-index:3}
+.hbot p{font-size:clamp(17px,1.6vw,20px);color:#e7ecff;max-width:40ch;margin:clamp(14px,2.4svh,26px) auto 20px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .cap{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;opacity:0;pointer-events:none}
 .cap b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(40px,6vw,88px);line-height:.95;color:var(--ink);max-width:16ch;margin:0 auto}
 .cap small{display:block;font-size:clamp(16px,1.5vw,19px);color:#e7ecff;margin-top:12px}
 .cap i{font-style:normal;display:block;font:700 13px/1 Inter;letter-spacing:.12em;color:var(--yellow);margin-bottom:14px}
-.stage svg{width:100vw;height:min(40svh,400px);display:block;margin-top:clamp(8px,2svh,24px);overflow:visible}
+.stage svg{width:100vw;height:min(36svh,340px);display:block;margin-top:clamp(4px,1svh,12px);overflow:visible}
 @media(max-width:900px){.stage svg{width:118vw;height:auto;max-width:none;flex:none}.intro h1{max-width:12ch}}
 
 /* swap */
@@ -191,10 +193,10 @@ p{margin:0 0 14px}
 <section class="climb" id="climb" aria-label="Get stronger, fitter and more capable">
 <div class="stage">
 <div class="htop pad">
-<div class="intro" id="intro"><h1>Get stronger, fitter and more <em>capable</em></h1><p>Coaching for busy adults in Bude, wherever you're starting from.</p><a class="btn" href="#book">Book a meeting with a coach</a></div>
+<div class="intro" id="intro"><h1>We help you reach your<span class="sr"> peak</span></h1></div>
 <div class="cap" id="cap" aria-live="polite"></div>
 </div>
-<svg viewBox="0 80 1000 360" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+<svg viewBox="0 150 1000 290" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
 <defs>
 <clipPath id="mclip"><polygon points="469.4,430 511,307.8 531.8,287 534.4,276.6 544.8,261 547.4,232.4 563,219.4 578.6,209 579.6,192.4 586.4,177.8 603.6,163.2 625.4,175.2 646.2,190.8 667,203.8 687.8,229.8 698.2,255.8 706,271.4 713.8,297.4 739.8,430"/></clipPath>
 <linearGradient id="sweep" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
@@ -212,6 +214,7 @@ p{margin:0 0 14px}
 </g>
 </g>
 </svg>
+<div class="hbot pad" id="intro2"><p>Coaching for busy adults in Bude, wherever you're starting from.</p><a class="btn" href="#book">Book a meeting with a coach</a></div>
 </div>
 </section>
 
@@ -299,13 +302,13 @@ p{margin:0 0 14px}
 const $=id=>document.getElementById(id);
 const cl=x=>Math.max(0,Math.min(1,x));const seg=(p,a,b)=>cl((p-a)/(b-a));const ease=t=>1-Math.pow(1-t,3);
 const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const nav=$('nav'),intro=$('intro');
+const nav=$('nav'),intro=$('intro'),intro2=$('intro2');
 const climb=$('climb'),trail=$('trail'),dot=$('dot'),flag=$('flag'),burst=$('burst'),pm=$('pm'),world=$('world'),mimg=$('mimg'),swr=$('sw'),cap=$('cap');
 const TL=trail.getTotalLength();
 const steps=[[.08,'Step 1','We find where you are now','How you move, your history, what you want'],[.26,'Step 2','We fix what holds you back','Stiffness, niggles, energy, habits'],[.44,'Step 3','We build your path up','Strength, fitness, movement and nutrition'],[.7,'Step 4','You reach your peak','And we help you stay there']];
 let lastStep=-2;
 const renderClimb=p=>{
- const io=1-seg(p,.02,.08);intro.style.opacity=io;intro.style.transform='translateY('+(-(1-io)*30)+'px)';intro.style.pointerEvents=io>.5?'auto':'none';
+ const io=1-seg(p,.02,.08);intro.style.opacity=io;intro.style.transform='translateY('+(-(1-io)*30)+'px)';intro.style.pointerEvents=io>.5?'auto':'none';intro2.style.opacity=io;intro2.style.pointerEvents=io>.5?'auto':'none';
  
  swr.style.transform='translateX('+(seg(p,.1,.4)*520)+'px)';
  const t=seg(p,.44,.7);trail.style.strokeDasharray=(TL*t)+' '+TL;trail.style.opacity=t>0?1:0;
@@ -333,7 +336,7 @@ document.querySelectorAll('.hl').forEach(q=>{q.innerHTML=q.textContent.split(' '
 addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
 /* word swap */
 const words=['chase the kids','enjoy long walks','feel good','live well','dance at weddings','win the parents\' race','give piggyback rides','cartwheel on the beach'];let wi=0;const w=$('w');
-if(!rm)setInterval(()=>{w.classList.add('out');setTimeout(()=>{wi=(wi+1)%words.length;w.textContent=words[wi];w.classList.remove('out')},220)},1900);
+if(!rm)setInterval(()=>{w.classList.add('out');setTimeout(()=>{wi=(wi+1)%words.length;w.textContent=words[wi];w.classList.remove('out')},160)},1100);
 /* coaches */
 const rail=$('rail');const step=()=>rail.querySelector('.coach').getBoundingClientRect().width+18;
 $('prev').onclick=()=>rail.scrollBy({left:-step(),behavior:'smooth'});$('next').onclick=()=>rail.scrollBy({left:step(),behavior:'smooth'});
