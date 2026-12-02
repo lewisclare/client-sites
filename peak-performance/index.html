@@ -27,38 +27,28 @@ p{margin:0 0 14px}
 .btn.blue{background:var(--blue);color:#fff}
 
 /* nav */
-.nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:calc(env(safe-area-inset-top) + 14px) max(4vw,16px) 14px;transition:background .3s}
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:calc(env(safe-area-inset-top) + 12px) max(4vw,16px) 12px;background:rgba(15,17,20,.94);backdrop-filter:blur(8px)}
 .nav.solid{background:rgba(15,17,20,.92);backdrop-filter:blur(8px)}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 15px/1 Inter;letter-spacing:.02em;color:#fff}
-.logo svg{width:38px;height:auto}
+.logo img{height:46px;width:auto}
 .links{display:flex;gap:26px;font:600 13px/1 Inter;letter-spacing:.08em;text-transform:uppercase;color:#fff}
 .links a{text-decoration:none;opacity:.85}
 .links a:hover{opacity:1}
 .nav .btn{padding:13px 16px;font-size:12px}
 
-/* hero */
-.hero{background:var(--blue);color:var(--yellow);position:relative;overflow:hidden;padding-top:calc(env(safe-area-inset-top) + 92px)}
-.big{font-family:Anton,Impact,sans-serif;text-transform:uppercase;line-height:.82;white-space:nowrap;font-size:clamp(130px,25vw,380px);will-change:transform}
-.big span{display:inline-block;padding-right:.22em}
-.mtn{position:relative;z-index:2;width:min(820px,108vw);margin:clamp(-300px,-19vw,-120px) auto 0;will-change:transform}
-.mtn svg{width:100%;height:auto;display:block}
-.hfoot{position:relative;z-index:3;background:var(--bg);color:var(--ink);margin-top:-11%;padding-top:clamp(28px,4vw,52px);padding-bottom:clamp(40px,6vw,80px)}
-.hfoot .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px 48px;align-items:end}
-.hfoot h1{font-size:clamp(40px,5.6vw,80px);color:var(--ink)}
-.hfoot p{font-size:clamp(17px,1.6vw,20px);color:#d4d8de;max-width:44ch;margin-top:16px}
-.hfoot .meta{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
-.hfoot .meta small{color:var(--mute);font-size:14px}
-
-/* climb */
-.climb{height:440vh;position:relative;background:#0b0d10}
-.stage{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;place-items:center}
-.stage svg{width:min(1100px,100vw);height:auto;overflow:visible}
-.cap{position:absolute;left:max(6vw,20px);right:max(6vw,20px);bottom:calc(env(safe-area-inset-bottom) + 9svh);text-align:center;font-size:clamp(18px,2vw,24px);font-weight:600;color:#fff;min-height:2.6em;transition:opacity .25s}
-.cap small{display:block;font-weight:500;font-size:15px;color:var(--mute);margin-top:6px}
-.pbg{position:absolute;inset:0;background:url(img/mountain.jpg) center 30%/cover;opacity:0}
-.pbg::after{content:'';position:absolute;inset:0;background:rgba(8,9,11,.5)}
-.pcta{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center;opacity:0;pointer-events:none;width:min(760px,90vw);z-index:3}
-.pcta h2{margin-bottom:22px}
+/* opening: one scene */
+.climb{height:320vh;position:relative;background:var(--blue)}
+.stage{position:sticky;top:0;height:100svh;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
+.htop{position:absolute;left:0;right:0;top:calc(env(safe-area-inset-top) + 96px);text-align:center;z-index:3}
+.intro h1{font-size:clamp(44px,5.6vw,84px);color:var(--ink);max-width:18ch;margin:0 auto}
+.intro h1 em{font-style:normal;color:var(--yellow)}
+.intro p{font-size:clamp(17px,1.6vw,20px);color:#e7ecff;max-width:40ch;margin:16px auto 22px}
+.cap{position:absolute;left:0;right:0;top:0;opacity:0;pointer-events:none}
+.cap b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(40px,6vw,88px);line-height:.95;color:var(--ink);max-width:16ch;margin:0 auto}
+.cap small{display:block;font-size:clamp(16px,1.5vw,19px);color:#e7ecff;margin-top:12px}
+.cap i{font-style:normal;display:block;font:700 13px/1 Inter;letter-spacing:.12em;color:var(--yellow);margin-bottom:14px}
+.stage svg{width:100vw;height:max(240px,calc(100svh - 400px));display:block;margin-bottom:-2px}
+@media(max-width:900px){.stage{background:linear-gradient(to top,#2b55cc 0 120px,transparent 120px)}.stage svg{width:118vw;height:auto;max-width:none;flex:none;margin-bottom:calc(env(safe-area-inset-bottom) + 96px)}.intro h1{max-width:12ch}}
 
 /* swap */
 .swap{background:var(--yellow);color:#121417;padding-block:clamp(56px,9vw,130px);overflow:hidden}
@@ -164,7 +154,7 @@ p{margin:0 0 14px}
 
 @media(max-width:900px){
 .links{display:none}
-.hfoot .in,.train .in,.insidetop{grid-template-columns:minmax(0,1fr)}
+.train .in,.insidetop{grid-template-columns:minmax(0,1fr)}
 .card{grid-template-columns:minmax(0,1fr);min-height:auto}
 .card .ph{min-height:36svh}
 .qs{grid-template-columns:minmax(0,1fr)}
@@ -175,8 +165,6 @@ p{margin:0 0 14px}
 .sbar{padding:8px}
 .row{grid-template-columns:minmax(0,1fr);gap:8px}
 .crewtop .arrows{display:none}
-.mtn{margin-top:-12vw}
-.hfoot{margin-top:-14%}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
@@ -184,35 +172,28 @@ p{margin:0 0 14px}
 <body>
 
 <header class="nav" id="nav">
-<a class="logo" href="#top" aria-label="Peak Performance home"><svg viewBox="0 0 60 34" aria-hidden="true"><path d="M2 32 L24 4 L34 17 L40 10 L58 32 L46 32 L40 24 L34 32 Z" fill="#8fb0ff"/><path d="M2 32 L24 4 L38 24 L30 32Z" fill="#3f6ff2"/></svg>Peak Performance</a>
+<a class="logo" href="#top" aria-label="Peak Performance home"><img src="img/logo.png" alt="Peak Performance"></a>
 <nav class="links"><a href="#why">Why Peak</a><a href="#train">Coaching</a><a href="#crew">Coaches</a><a href="#inside">The gym</a></nav>
 <a class="btn" href="#book">Book a meeting</a>
 </header>
 
 <main id="top">
-<section class="hero" id="hero">
-<div class="big" id="big" aria-hidden="true"><span>Peak Performance</span><span>Peak Performance</span><span>Peak Performance</span></div>
-<div class="mtn" id="mtn"><svg viewBox="0 190 1000 560" role="img" aria-label="A mountain peak"><defs><clipPath id="hclip"><polygon points="120,725 200,490 240,450 245,430 265,400 270,345 300,320 330,300 332,268 345,240 378,212 420,235 460,265 500,290 540,340 560,390 575,420 590,470 620,500 680,520 705,520 760,570 830,610 870,625 900,725"/></clipPath></defs><image href="img/mountain.jpg" x="0" y="0" width="1000" height="1000" clip-path="url(#hclip)"/></svg></div>
-<div class="hfoot pad"><div class="wrap in">
-<div><h1>Feel strong, fit and capable again</h1><p>Coaching for busy adults in Bude. You don't need to be the athlete you were at 25. You want a body that moves well, feels good and lets you do the things you love.</p></div>
-<div class="meta"><a class="btn" href="#book">Book a meeting with a coach</a><small>A relaxed chat about where you are and what you want.</small></div>
-</div></div>
-</section>
-
-<section class="climb" id="climb" aria-label="The Peak climb">
+<section class="climb" id="climb" aria-label="Feel strong, fit and capable again">
 <div class="stage">
-<svg viewBox="0 0 1000 520" aria-hidden="true">
+<div class="htop pad">
+<div class="intro" id="intro"><h1>Feel strong, fit and <em>capable</em> again</h1><p>Coaching for busy adults in Bude who want to move well, feel good and do the things they love.</p><a class="btn" href="#book">Book a meeting with a coach</a></div>
+<div class="cap" id="cap" aria-live="polite"></div>
+</div>
+<svg viewBox="0 0 1000 520" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
 <defs>
-<clipPath id="fillclip"><rect id="fillrect" x="0" y="520" width="1000" height="520"/></clipPath>
 <clipPath id="mclip"><polygon points="469.4,430 511,307.8 531.8,287 534.4,276.6 544.8,261 547.4,232.4 563,219.4 578.6,209 579.6,192.4 586.4,177.8 603.6,163.2 625.4,175.2 646.2,190.8 667,203.8 687.8,229.8 698.2,255.8 706,271.4 713.8,297.4 739.8,430"/></clipPath>
 <linearGradient id="sweep" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
 </defs>
 <g id="world">
-<path id="r1" d="M-300 470 L80 330 L200 390 L360 280 L470 350 L600 240 L760 330 L880 270 L1300 420 L1300 2600 L-300 2600Z" fill="#13171d"/>
-<path id="r2" d="M-300 500 L40 400 L180 440 L300 380 L420 430 L560 360 L700 420 L860 360 L1300 470 L1300 2600 L-300 2600Z" fill="#181d25"/>
+<path id="r1" d="M-1200 470 L-600 380 L-300 470 L80 330 L200 390 L360 280 L470 350 L600 240 L760 330 L880 270 L1300 420 L1700 360 L2200 470 L2200 2600 L-1200 2600Z" fill="#3462e0"/>
+<path id="r2" d="M-1200 500 L-700 430 L-300 500 L40 400 L180 440 L300 380 L420 430 L560 360 L700 420 L860 360 L1300 470 L1700 420 L2200 500 L2200 2600 L-1200 2600Z" fill="#2b55cc"/>
 <g font-family="Anton,Impact,sans-serif" font-size="300" text-anchor="middle">
-<g fill="#262b33"><text id="tP" x="200" y="430">P</text><text id="tE" x="360" y="430">E</text><text id="tK" x="815" y="430">K</text></g>
-<g fill="#f3f1ec" clip-path="url(#fillclip)"><text id="fP" x="200" y="430">P</text><text id="fE" x="360" y="430">E</text><text id="fK" x="815" y="430">K</text></g>
+<g fill="#f3f1ec"><text id="fP" x="200" y="430">P</text><text id="fE" x="360" y="430">E</text><text id="fK" x="815" y="430">K</text></g>
 </g>
 <g id="pm">
 <g clip-path="url(#mclip)"><image id="mimg" href="img/mountain.jpg" x="407" y="53" width="520" height="520"/><rect id="sw" x="300" y="140" width="120" height="300" fill="url(#sweep)" transform="skewX(-20)"/></g>
@@ -223,9 +204,6 @@ p{margin:0 0 14px}
 </g>
 </g>
 </svg>
-<div class="cap" id="cap">Every climb starts somewhere<small>Scroll to climb</small></div>
-<div class="pbg" id="pbg"></div>
-<div class="pcta" id="pcta"><h2>Your peak starts here</h2><a class="btn" href="#book">Book a meeting with a coach</a></div>
 </div>
 </section>
 
@@ -235,7 +213,7 @@ p{margin:0 0 14px}
 </section>
 
 <section id="why">
-<div class="whyhead pad"><div class="wrap"><h2>Why people join<br>and stay</h2><p>It's not the kit. It's the people, the coaching and the feeling of getting better every week.</p></div></div>
+<div class="whyhead pad"><div class="wrap"><h2>Why you'll<br>love it here</h2><p>It's not the kit. It's the people around you, coaches who know your body, and feeling yourself get better every week.</p></div></div>
 <div class="stack pad"><div class="wrap">
 <article class="card c1" style="top:calc(env(safe-area-inset-top) + 86px)"><div class="ph"><img src="img/member-wallball.jpg" alt="A member throwing a wall ball with her coach"></div><div class="tx"><h3>You won't train alone</h3><p>The early crew who know your name. Strangers on day one, the people you plan your week around a few months in.</p><a class="go" href="#book">Book a meeting with a coach</a></div><div class="shade"></div></article>
 <article class="card c2" style="top:calc(env(safe-area-inset-top) + 102px)"><div class="ph"><img src="img/assess.jpg" alt="A coach assessing a member's movement"></div><div class="tx"><h3>Coaches who've seen it all</h3><p>We start by assessing how you move, find what's holding you back, then build the plan around your body, your history and your week.</p><a class="go" href="#crew">Meet the coaches</a></div><div class="shade"></div></article>
@@ -307,41 +285,33 @@ p{margin:0 0 14px}
 const $=id=>document.getElementById(id);
 const cl=x=>Math.max(0,Math.min(1,x));const seg=(p,a,b)=>cl((p-a)/(b-a));const ease=t=>1-Math.pow(1-t,3);
 const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const hero=$('hero'),big=$('big'),mtn=$('mtn'),nav=$('nav');
-const climb=$('climb'),trail=$('trail'),dot=$('dot'),flag=$('flag'),burst=$('burst'),pm=$('pm'),world=$('world'),mimg=$('mimg'),swr=$('sw'),fr=$('fillrect'),cap=$('cap');
+const nav=$('nav'),intro=$('intro');
+const climb=$('climb'),trail=$('trail'),dot=$('dot'),flag=$('flag'),burst=$('burst'),pm=$('pm'),world=$('world'),mimg=$('mimg'),swr=$('sw'),cap=$('cap');
 const TL=trail.getTotalLength();
-const steps=[[0,'Every climb starts somewhere','Scroll to climb'],[.06,'We assess where you are now','How you move, your history, your goals'],[.22,'We find what’s holding you back','Stiffness, niggles, energy, habits'],[.45,'We build your path up','Strength, fitness, movement and nutrition'],[.7,'You reach your peak','And we help you keep it'],[.84,'','']];
-let lastStep=-1;
+const steps=[[.1,'Step 1','We find where you are now','How you move, your history, what you want'],[.3,'Step 2','We fix what holds you back','Stiffness, niggles, energy, habits'],[.5,'Step 3','We build your path up','Strength, fitness, movement and nutrition'],[.76,'Step 4','You reach your peak','And we help you stay there']];
+let lastStep=-2;
 const renderClimb=p=>{
- const a=ease(seg(p,.04,.32));fr.setAttribute('y',String(520-470*a));
- const m=ease(seg(p,.2,.42));pm.style.transform='translateY('+((1-m)*330)+'px)';mimg.style.transform='translateY('+((1-m)*-90)+'px)';
- $('r1').style.transform='translateY('+(-p*60)+'px)';$('r2').style.transform='translateY('+(-p*25)+'px)';
- swr.style.transform='translateX('+(seg(p,.3,.6)*520)+'px)';
- const t=seg(p,.45,.7);trail.style.strokeDasharray=(TL*t)+' '+TL;trail.style.opacity=t>0?1:0;
+ const io=1-seg(p,.03,.1);intro.style.opacity=io;intro.style.transform='translateY('+(-(1-io)*30)+'px)';intro.style.pointerEvents=io>.5?'auto':'none';
+ $('r1').style.transform='translateY('+(-p*40)+'px)';$('r2').style.transform='translateY('+(-p*18)+'px)';
+ swr.style.transform='translateX('+(seg(p,.12,.45)*520)+'px)';
+ const t=seg(p,.5,.76);trail.style.strokeDasharray=(TL*t)+' '+TL;trail.style.opacity=t>0?1:0;
  const pt=trail.getPointAtLength(TL*t);dot.setAttribute('cx',pt.x);dot.setAttribute('cy',pt.y);dot.style.opacity=t>0&&t<1?1:0;
- const f=seg(p,.7,.76);flag.style.transform='translate(603px,166px) scale('+ease(f)+') translate(-603px,-166px)';flag.style.opacity=f>0?1:0;
- const b=seg(p,.72,.8);burst.style.opacity=b>0&&b<1?1-b:0;burst.style.transform='translate(603px,118px) scale('+(1+b*.6)+') translate(-603px,-118px)';
- const z=seg(p,.84,.97);const zs=1+Math.pow(z,2.2)*14;
- world.style.transform='translate(603px,200px) scale('+zs+') translate(-603px,-200px)';world.style.opacity=1-seg(p,.9,.97);
- ['P','E'].forEach((L,i)=>{$('t'+L).style.transform=$('f'+L).style.transform='translateX('+(-z*(300-i*100))+'px)'});
- $('tK').style.transform=$('fK').style.transform='translateX('+(z*300)+'px)';
- $('pbg').style.opacity=seg(p,.88,.97);const c=seg(p,.93,1);const pc=$('pcta');pc.style.opacity=c;pc.style.pointerEvents=c>.5?'auto':'none';
- let si=0;steps.forEach((s,i)=>{if(p>=s[0])si=i});
- if(si!==lastStep){lastStep=si;cap.innerHTML=steps[si][1]?steps[si][1]+'<small>'+steps[si][2]+'</small>':'';}
- cap.style.opacity=1-seg(p,.8,.86);
+ const f=seg(p,.76,.82);flag.style.transform='translate(603px,166px) scale('+ease(f)+') translate(-603px,-166px)';flag.style.opacity=f>0?1:0;
+ const b=seg(p,.78,.88);burst.style.opacity=b>0&&b<1?1-b:0;burst.style.transform='translate(603px,118px) scale('+(1+b*.6)+') translate(-603px,-118px)';
+ let si=-1;steps.forEach((st,i)=>{if(p>=st[0])si=i});
+ if(si!==lastStep){lastStep=si;cap.innerHTML=si<0?'':'<i>'+steps[si][1]+'</i><b>'+steps[si][2]+'</b><small>'+steps[si][3]+'</small>';cap.animate&&si>=0&&!rm&&cap.animate([{transform:'translateY(18px)',opacity:0},{transform:'none',opacity:1}],{duration:380,easing:'cubic-bezier(.3,1.4,.5,1)'});}
+ cap.style.opacity=si<0?0:1;
 };
 const cards=[...document.querySelectorAll('.card')];
 const sbar=$('sbar'),alti=$('alti'),altEl=$('alt'),book=$('book');
 const onScroll=()=>{
  const y=scrollY,H=innerHeight;
- nav.classList.toggle('solid',y>40);
- if(!rm){const r=hero.getBoundingClientRect();const q=cl(-r.top/r.height);big.style.transform='translateX('+(-q*40)+'%)';mtn.style.transform='translateY('+(-q*70)+'px) scale('+(1+q*.08)+')';}
- const cr=climb.getBoundingClientRect();renderClimb(rm?.8:cl(-cr.top/(cr.height-H)));
+ const cr=climb.getBoundingClientRect();renderClimb(cl(-cr.top/(cr.height-H)));
  cards.forEach((c,i)=>{const n=cards[i+1];let k=0;if(n){const a=c.getBoundingClientRect(),b2=n.getBoundingClientRect();k=cl(1-(b2.top-a.top)/Math.max(1,a.height));}c.style.transform='scale('+(1-k*.06)+')';c.querySelector('.shade').style.opacity=k*.45;});
- const bk=book.getBoundingClientRect();const inBook=bk.top<H*.8&&bk.bottom>0;const inEnd=cr.top<0&&-cr.top/(cr.height-H)>.9&&cr.bottom>H*.5;
- sbar.classList.toggle('on',y>H*.9&&!inBook&&!inEnd);
+ const bk=book.getBoundingClientRect();const inBook=bk.top<H*.8&&bk.bottom>0;
+ sbar.classList.toggle('on',y>H*.9&&!inBook);
  const doc=document.documentElement.scrollHeight-H;const bp=cl((y)/Math.max(1,book.offsetTop-H*.3));
- alti.classList.toggle('on',y>H*.9);altEl.textContent=bp<.02?'Sea level':bp>=1?'Your peak':Math.round(bp*1000)+'m';
+ alti.classList.toggle('on',cr.bottom<H*.6);altEl.textContent=bp<.02?'Sea level':bp>=1?'Your peak':Math.round(bp*1000)+'m';
  document.querySelectorAll('.hl').forEach(q=>{const r=q.getBoundingClientRect();const pr=cl((H*.9-r.top)/(H*.5));const ws=q.querySelectorAll('.wd');const n=Math.round(pr*ws.length);ws.forEach((w,i)=>w.classList.toggle('on',i<n||rm));});
 };
 document.querySelectorAll('.hl').forEach(q=>{q.innerHTML=q.textContent.split(' ').map(w=>'<span class="wd">'+w+'</span>').join(' ')});
