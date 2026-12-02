@@ -134,25 +134,21 @@ p{margin:0 0 14px}
 .map{border-radius:28px;overflow:hidden;height:min(60svh,460px);background:#1c2129}
 .map iframe{width:100%;height:100%;border:0;display:block;filter:grayscale(.2)}
 /* book */
-.book{background:linear-gradient(var(--chalk) 0 40%,var(--bg) 40% 100%);color:var(--chalkink);padding-bottom:clamp(60px,8vw,110px)}
+.book{position:relative;overflow:hidden;background:linear-gradient(var(--chalk) 0 40%,var(--bg) 40% 100%);color:var(--chalkink);padding-bottom:clamp(60px,8vw,110px)}
 .booktop{text-align:center;padding-block:clamp(40px,6vw,80px) 30px}
 .booktop p{color:#3b4049;font-size:clamp(17px,1.5vw,19px);max-width:46ch;margin:16px auto 0}
 .shape{max-width:820px;margin:0 auto}
 .shape svg{display:block;width:100%;height:auto;margin-bottom:-1px}
 .panel{background:var(--form);border-radius:0 0 28px 28px;padding:6px clamp(6px,2vw,24px) clamp(18px,3vw,30px);color:var(--ink);min-height:480px}
-.or{text-align:center;color:#d4d8de;font-weight:600;margin:34px 0 14px}
+.or{text-align:center;color:#fff;font-size:18px;text-shadow:0 0 14px #111318,0 0 4px #111318;font-weight:600;margin:34px 0 14px}
 .panel.cb{max-width:820px;margin:0 auto;border-radius:28px;min-height:0;padding-top:clamp(14px,2vw,24px)}
 .alt{color:var(--mute);text-align:center;font-size:15px;margin-top:20px}
 .alt a{color:#fff}
 
 /* footer */
 .foot{background:var(--bg);padding-block:20px calc(env(safe-area-inset-bottom) + 120px);overflow:hidden}
-.bude{position:relative;margin-top:30px;overflow:hidden}
-.behind{position:absolute;inset:0;font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-size:clamp(22px,2.6vw,34px);line-height:1.35;color:var(--blue2);opacity:.28;text-align:justify;overflow:hidden;padding:0 max(2vw,10px)}
-.bude b{position:relative}
-.bude b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(130px,30vw,440px);line-height:.8;text-align:center;color:var(--ink);position:relative}
-.bude svg{position:absolute;left:0;width:200%;top:30%;height:clamp(60px,11vw,160px);animation:wave 14s linear infinite;overflow:visible}
-@keyframes wave{to{transform:translateX(-50%)}}
+.behind{position:absolute;left:0;right:0;top:40%;bottom:0;font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-size:clamp(22px,2.6vw,34px);line-height:1.35;color:var(--blue2);opacity:.28;text-align:justify;overflow:hidden;padding:24px max(2vw,10px) 0;pointer-events:none}
+.book>.pad{position:relative;z-index:1}
 .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:40px;color:#d4d8de;font-size:15px}
 .cols h4{font:700 13px/1 Inter;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:0 0 12px}
 
@@ -272,6 +268,7 @@ p{margin:0 0 14px}
 </div></section>
 
 <section class="book" id="book">
+<div class="behind" aria-hidden="true">Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach.</div>
 <div class="pad booktop"><h2>Book a meeting<br>with a coach</h2><p>A relaxed chat about what you want to achieve and whether we're the right fit. No pressure, no hard sell.</p></div>
 <div class="pad"><div class="shape">
 <svg viewBox="0 0 820 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 L0 92 L96 70 L180 88 L290 40 L352 62 L430 6 L506 58 L580 36 L690 80 L752 66 L820 86 L820 120Z" fill="#131418"/></svg>
@@ -285,7 +282,6 @@ p{margin:0 0 14px}
 
 <footer class="foot">
 
-<div class="bude" aria-hidden="true"><div class="behind">Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach.</div><b>BUDE</b><svg viewBox="0 0 1200 110" preserveAspectRatio="none"><path d="M0 95 L40 80 L70 88 L115 40 L140 58 L165 30 L205 72 L240 62 L290 96 L330 70 L355 78 L400 18 L425 42 L445 34 L490 80 L530 68 L565 90 L600 95 L640 80 L670 88 L715 40 L740 58 L765 30 L805 72 L840 62 L890 96 L930 70 L955 78 L1000 18 L1025 42 L1045 34 L1090 80 L1130 68 L1165 90 L1200 95" fill="none" stroke="#3f6ff2" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></div>
 <div class="pad"><div class="wrap cols">
 <div><h4>Find us</h4>Peak Performance<br>Bude Stratton Business Park<br>Bude EX23 8LY</div>
 <div><h4>Gym hours</h4>Monday to Saturday 6am to 10pm<br>Sunday 7am to 9pm</div>
