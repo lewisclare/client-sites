@@ -241,7 +241,7 @@ p{margin:0 0 14px}
 <section id="why" class="why">
 <div class="swap pad"><div class="wrap"><h2 id="wh">Get to <span class="w" id="w">chase the kids</span></h2></div></div>
 <div class="stack pad"><div class="wrap">
-<article class="card c1" style="top:calc(env(safe-area-inset-top) + 86px)"><div class="ph"><img src="img/class.jpg" alt="Members watching a coach demo in a Peak class" style="object-position:45% 50%"></div><div class="tx"><h3>You won't train alone</h3><p>Strangers on day one. A few months in, they're the people you plan your week around.</p></div><div class="shade"></div></article>
+<article class="card c1" style="top:calc(env(safe-area-inset-top) + 86px)"><div class="ph"><img src="img/class.jpg" alt="Members watching a coach demo in a Peak class" style="object-position:45% 50%"></div><div class="tx"><h3>You won't train alone</h3><p>Strangers on day one. A few months in, they're the people who you consider your community.</p></div><div class="shade"></div></article>
 <article class="card c3" style="top:calc(env(safe-area-inset-top) + 102px)"><div class="ph"><img src="img/member-wallball.jpg" alt="A member throwing a wall ball with her coach" style="object-position:62% 30%"></div><div class="tx"><h3>You'll feel it working</h3><p>More energy, fewer aches, and progress you notice in real life, not just on a scale.</p></div><div class="shade"></div></article>
 <article class="card c4" style="top:calc(env(safe-area-inset-top) + 118px)"><div class="ph"><img src="img/assess.jpg" alt="A coach assessing a member's movement" style="object-position:50% 25%"></div><div class="tx"><h3>Someone's in your corner</h3><p>A coach who knows your body, a plan with your name on it, and people expecting you. Skipping gets hard.</p></div><div class="shade"></div></article>
 <article class="card c5" style="top:calc(env(safe-area-inset-top) + 134px)"><div class="ph"><img src="img/crew-bench.jpg" alt="The Peak crew laughing together in the gym" style="object-position:40% 30%"></div><div class="tx"><h3>And it's fun</h3><p>Music up, laughs between rounds and a room that cheers you through the last rep.</p><a class="go" href="#book">Book a meeting with a coach</a></div><div class="shade"></div></article>
@@ -372,9 +372,13 @@ document.querySelectorAll('.hl').forEach(q=>{q.innerHTML=q.textContent.split(' '
 addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
 /* word swap */
 const words=['chase the kids','enjoy long walks','feel good','live well','dance at weddings','win the parents\' race','give piggyback rides','cartwheel on the beach'];let wi=0;const w=$('w'),wh=$('wh');
-const fitW=()=>{wh.style.minHeight='';const cur=w.textContent;let m=0;words.forEach(t=>{w.textContent=t;m=Math.max(m,wh.offsetHeight)});w.textContent=cur;wh.style.minHeight=m+'px'};
+const ms=document.createElement('span');ms.className='w';ms.setAttribute('aria-hidden','true');ms.style.cssText='position:absolute;visibility:hidden;white-space:nowrap;left:0;top:0';wh.style.position='relative';wh.appendChild(ms);
+const fits=t=>{ms.textContent=t;return ms.getBoundingClientRect().width<=wh.clientWidth*.98};
+const brk=t=>{const ws=t.split(' ');for(let k=0;k<ws.length;k++){if(fits(ws.slice(k).join(' '))&&fits(['Get to'].concat(ws.slice(0,k)).join(' ')))return k}return -1};
+const put=t=>{const ws=t.split(' ');let k=brk(t);if(k<0)k=Math.max(0,ws.length-1);w.innerHTML=(k?ws.slice(0,k).join(' ')+' ':'')+'<br>'+ws.slice(k).join(' ')};
+const fitW=()=>{wh.style.fontSize='';let fs=parseFloat(getComputedStyle(wh).fontSize);while(fs>30&&words.some(t=>brk(t)<0)){fs-=2;wh.style.fontSize=fs+'px'}put(words[wi])};
 fitW();addEventListener('resize',fitW);document.fonts&&document.fonts.ready.then(fitW);
-if(!rm)setInterval(()=>{w.classList.add('out');setTimeout(()=>{wi=(wi+1)%words.length;w.textContent=words[wi];w.classList.remove('out')},160)},1100);
+if(!rm)setInterval(()=>{w.classList.add('out');setTimeout(()=>{wi=(wi+1)%words.length;put(words[wi]);w.classList.remove('out')},160)},1100);
 /* testimonials */
 const qs=$('qs');const qstep=()=>qs.querySelector('.q').getBoundingClientRect().width+20;$('qprev').onclick=()=>qs.scrollBy({left:-qstep(),behavior:'smooth'});$('qnext').onclick=()=>qs.scrollBy({left:qstep(),behavior:'smooth'});
 /* coaches */
