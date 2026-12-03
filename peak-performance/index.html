@@ -57,9 +57,8 @@ p{margin:0 0 14px}
 .why{background:var(--chalk);color:#141414}
 .swap{padding-block:var(--sec) clamp(24px,3vw,40px);overflow:hidden}
 .swap h2{font-size:clamp(56px,11vw,170px)}
-.swap .w{display:block;min-height:1.85em;color:transparent;-webkit-text-stroke:2px var(--navy);transition:transform .38s cubic-bezier(.3,1.6,.5,1),opacity .2s}
-.swap .w.out{transform:translateY(55%) rotate(4deg);opacity:0}
-@media(max-width:900px){.swap .w{min-height:2.75em}}
+.swap .w{position:relative;top:0;color:transparent;-webkit-text-stroke:2px var(--navy);transition:top .38s cubic-bezier(.3,1.6,.5,1),opacity .2s}
+.swap .w.out{top:.35em;opacity:0}
 .swap p{font-size:clamp(17px,1.6vw,20px);max-width:52ch;margin-top:26px}
 
 /* why */
@@ -240,7 +239,7 @@ p{margin:0 0 14px}
 </section>
 
 <section id="why" class="why">
-<div class="swap pad"><div class="wrap"><h2>Get to<br><span class="w" id="w">chase the kids</span></h2></div></div>
+<div class="swap pad"><div class="wrap"><h2 id="wh">Get to <span class="w" id="w">chase the kids</span></h2></div></div>
 <div class="stack pad"><div class="wrap">
 <article class="card c1" style="top:calc(env(safe-area-inset-top) + 86px)"><div class="ph"><img src="img/class.jpg" alt="Members watching a coach demo in a Peak class" style="object-position:45% 50%"></div><div class="tx"><h3>You won't train alone</h3><p>Strangers on day one. A few months in, they're the people you plan your week around.</p></div><div class="shade"></div></article>
 <article class="card c3" style="top:calc(env(safe-area-inset-top) + 102px)"><div class="ph"><img src="img/member-wallball.jpg" alt="A member throwing a wall ball with her coach" style="object-position:62% 30%"></div><div class="tx"><h3>You'll feel it working</h3><p>More energy, fewer aches, and progress you notice in real life, not just on a scale.</p></div><div class="shade"></div></article>
@@ -363,7 +362,9 @@ const onScroll=()=>{
 document.querySelectorAll('.hl').forEach(q=>{q.innerHTML=q.textContent.split(' ').map(w=>'<span class="wd">'+w+'</span>').join(' ')});
 addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
 /* word swap */
-const words=['chase the kids','enjoy long walks','feel good','live well','dance at weddings','win the parents\' race','give piggyback rides','cartwheel on the beach'];let wi=0;const w=$('w');
+const words=['chase the kids','enjoy long walks','feel good','live well','dance at weddings','win the parents\' race','give piggyback rides','cartwheel on the beach'];let wi=0;const w=$('w'),wh=$('wh');
+const fitW=()=>{wh.style.minHeight='';const cur=w.textContent;let m=0;words.forEach(t=>{w.textContent=t;m=Math.max(m,wh.offsetHeight)});w.textContent=cur;wh.style.minHeight=m+'px'};
+fitW();addEventListener('resize',fitW);document.fonts&&document.fonts.ready.then(fitW);
 if(!rm)setInterval(()=>{w.classList.add('out');setTimeout(()=>{wi=(wi+1)%words.length;w.textContent=words[wi];w.classList.remove('out')},160)},1100);
 /* coaches */
 const rail=$('rail');const step=()=>rail.querySelector('.coach').getBoundingClientRect().width+18;
