@@ -57,9 +57,8 @@ p{margin:0 0 14px}
 .why{background:var(--chalk);color:#141414}
 .swap{padding-block:var(--sec) clamp(24px,3vw,40px);overflow:hidden}
 .swap h2{font-size:clamp(56px,11vw,170px)}
-.swap .w{display:block;min-height:1.85em;color:transparent;-webkit-text-stroke:2px var(--navy);transition:transform .38s cubic-bezier(.3,1.6,.5,1),opacity .2s}
-.swap .w.out{transform:translateY(55%) rotate(4deg);opacity:0}
-@media(max-width:900px){.swap .w{min-height:2.75em}}
+.swap .w{position:relative;top:0;color:transparent;-webkit-text-stroke:2px var(--navy);transition:top .38s cubic-bezier(.3,1.6,.5,1),opacity .2s}
+.swap .w.out{top:.35em;opacity:0}
 .swap p{font-size:clamp(17px,1.6vw,20px);max-width:52ch;margin-top:26px}
 
 /* why */
@@ -206,7 +205,7 @@ p{margin:0 0 14px}
 
 <header class="nav" id="nav">
 <a class="logo" href="#top" aria-label="Peak Performance home"><img src="img/logo.png" alt="Peak Performance"></a>
-<nav class="links"><a href="#why">Why Peak</a><a href="#train">Coaching</a><a href="#crew">Coaches</a><a href="#reviews">Reviews</a><a href="#find">Find us</a></nav>
+<nav class="links"><a href="#why">Why Peak</a><a href="#train">Coaching</a><a href="#crew">Coaches</a><a href="#reviews">Testimonials</a><a href="#find">Find us</a></nav>
 <a class="btn" href="#book">Book a meeting</a>
 </header>
 
@@ -240,7 +239,7 @@ p{margin:0 0 14px}
 </section>
 
 <section id="why" class="why">
-<div class="swap pad"><div class="wrap"><h2>Get to<br><span class="w" id="w">chase the kids</span></h2></div></div>
+<div class="swap pad"><div class="wrap"><h2 id="wh">Get to <span class="w" id="w">chase the kids</span></h2></div></div>
 <div class="stack pad"><div class="wrap">
 <article class="card c1" style="top:calc(env(safe-area-inset-top) + 86px)"><div class="ph"><img src="img/class.jpg" alt="Members watching a coach demo in a Peak class" style="object-position:45% 50%"></div><div class="tx"><h3>You won't train alone</h3><p>Strangers on day one. A few months in, they're the people you plan your week around.</p></div><div class="shade"></div></article>
 <article class="card c3" style="top:calc(env(safe-area-inset-top) + 102px)"><div class="ph"><img src="img/member-wallball.jpg" alt="A member throwing a wall ball with her coach" style="object-position:62% 30%"></div><div class="tx"><h3>You'll feel it working</h3><p>More energy, fewer aches, and progress you notice in real life, not just on a scale.</p></div><div class="shade"></div></article>
@@ -292,7 +291,7 @@ p{margin:0 0 14px}
 </div></section>
 
 <section class="vault pad" id="vault"><div class="wrap">
-<h2>Read the Peak Vault</h2>
+<h2>What we stand for</h2>
 <p class="vsub">Short reads from the coaches on moving well, feeling younger and fitting training into real life.</p>
 <div class="vlist">
 <a href="vault/feel-younger/"><b>Feel younger: rewrite your ageing story</b><span>How better movement and strength help you age well</span></a>
@@ -313,7 +312,7 @@ p{margin:0 0 14px}
 <div class="behind" aria-hidden="true">Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach. Chase the kids. Enjoy long walks. Feel good. Live well. Dance at weddings. Win the parents' race. Give piggyback rides. Cartwheel on the beach.</div>
 <div class="pad booktop"><h2>Book a meeting<br>with a coach</h2><p>A relaxed chat about what you want to achieve and whether we're the right fit. No pressure, no hard sell.</p><ol class="next"><li><b>Pick a time</b>that suits you below</li><li><b>Meet a coach</b>and talk about what you want</li><li><b>Get your plan</b>and start when you're ready</li></ol></div>
 <div class="pad"><div class="shape">
-<svg viewBox="0 0 820 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 L0 92 L96 70 L180 88 L290 40 L352 62 L430 6 L506 58 L580 36 L690 80 L752 66 L820 86 L820 120Z" fill="#131418" stroke="#6aa8e2" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
+<svg viewBox="0 0 820 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 121 L0 92 L96 70 L180 88 L290 40 L352 62 L430 6 L506 58 L580 36 L690 80 L752 66 L820 86 L820 121Z" fill="#131418"/><path d="M1 121 L1 92 L96 70 L180 88 L290 40 L352 62 L430 6 L506 58 L580 36 L690 80 L752 66 L819 86 L819 121" fill="none" stroke="#6aa8e2" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
 <div class="panel"><div data-gymgrow-form="peak-performance-discovery-meeting"></div></div>
 </div>
 <p class="or">Rather we call you?</p>
@@ -363,7 +362,9 @@ const onScroll=()=>{
 document.querySelectorAll('.hl').forEach(q=>{q.innerHTML=q.textContent.split(' ').map(w=>'<span class="wd">'+w+'</span>').join(' ')});
 addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
 /* word swap */
-const words=['chase the kids','enjoy long walks','feel good','live well','dance at weddings','win the parents\' race','give piggyback rides','cartwheel on the beach'];let wi=0;const w=$('w');
+const words=['chase the kids','enjoy long walks','feel good','live well','dance at weddings','win the parents\' race','give piggyback rides','cartwheel on the beach'];let wi=0;const w=$('w'),wh=$('wh');
+const fitW=()=>{wh.style.minHeight='';const cur=w.textContent;let m=0;words.forEach(t=>{w.textContent=t;m=Math.max(m,wh.offsetHeight)});w.textContent=cur;wh.style.minHeight=m+'px'};
+fitW();addEventListener('resize',fitW);document.fonts&&document.fonts.ready.then(fitW);
 if(!rm)setInterval(()=>{w.classList.add('out');setTimeout(()=>{wi=(wi+1)%words.length;w.textContent=words[wi];w.classList.remove('out')},160)},1100);
 /* coaches */
 const rail=$('rail');const step=()=>rail.querySelector('.coach').getBoundingClientRect().width+18;
