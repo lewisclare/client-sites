@@ -37,6 +37,7 @@ p{margin:0 0 14px}
 .links a{text-decoration:none;opacity:.85}
 .links a:hover{opacity:1}
 .nav .btn{padding:13px 16px;font-size:12px}
+.mbtn{display:none;align-items:center;justify-content:center;width:46px;height:46px;border-radius:14px;border:1.5px solid var(--sky);background:transparent;cursor:pointer;flex-direction:column;gap:5px;padding:0}.mbtn i{display:block;width:20px;height:2px;background:#fff;border-radius:2px;transition:transform .25s,opacity .2s}.mbtn[aria-expanded=true] i:nth-child(1){transform:translateY(7px) rotate(45deg)}.mbtn[aria-expanded=true] i:nth-child(2){opacity:0}.mbtn[aria-expanded=true] i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}.nr{display:flex;align-items:center;gap:10px}
 
 /* opening: one scene */
 .climb{position:relative;background:var(--bg)}
@@ -181,12 +182,19 @@ p{margin:0 0 14px}
 
 @media(max-width:900px){
 .links{display:none}
+.links.open{display:flex;position:fixed;top:calc(env(safe-area-inset-top) + 74px);left:12px;right:12px;flex-direction:column;gap:0;background:#141414;border:2px solid var(--sky);border-radius:20px;padding:8px 6px;font-size:15px}
+.links.open a{padding:16px 18px;opacity:1}
+.links.open a+a{border-top:1px solid #2a2a2a}
 .train .in,.fin{grid-template-columns:minmax(0,1fr)}
 .card{grid-template-columns:minmax(0,1fr);min-height:auto}
-.card{position:relative;top:auto!important;transform:none!important;margin-bottom:20px}
-.card .shade{display:none}
-.card .ph{min-height:0;aspect-ratio:4/3}
-.stage{min-height:0;padding-block:calc(env(safe-area-inset-top) + 110px) 64px}
+.card{margin-bottom:28svh}.card:last-child{margin-bottom:22px}
+.nav .btn{white-space:nowrap;padding:12px 12px;font-size:11px}
+.card .ph{min-height:0;aspect-ratio:16/10}
+.card .tx{padding:20px 22px 24px}
+.card h3{font-size:clamp(32px,9vw,40px);margin-bottom:8px}
+.card p{font-size:16px}
+.stage{min-height:100svh;padding-block:calc(env(safe-area-inset-top) + 90px) 40px}
+.mbtn{display:flex}
 .rail{padding-left:9vw;padding-right:9vw;scroll-padding-left:9vw;gap:14px}
 .coach{flex:0 0 82vw;scroll-snap-align:center}
 .q{flex-basis:80vw}.qnav{display:none}
@@ -205,8 +213,8 @@ p{margin:0 0 14px}
 
 <header class="nav" id="nav">
 <a class="logo" href="#top" aria-label="Peak Performance home"><img src="img/logo.png" alt="Peak Performance"></a>
-<nav class="links"><a href="#why">Why Peak</a><a href="#train">Coaching</a><a href="#crew">Coaches</a><a href="#reviews">Testimonials</a><a href="#find">Find us</a></nav>
-<a class="btn" href="#book">Book a meeting</a>
+<nav class="links" id="links"><a href="#why">Why Peak</a><a href="#train">Coaching</a><a href="#crew">Coaches</a><a href="#reviews">Testimonials</a><a href="#find">Find us</a></nav>
+<div class="nr"><a class="btn" href="#book">Book a meeting</a><button class="mbtn" id="mbtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="links"><i></i><i></i><i></i></button></div>
 </header>
 
 <main id="top">
@@ -359,6 +367,7 @@ const renderClimb=p=>{
 /* opening plays once on load, no scroll needed */
 if(rm){renderClimb(1)}else{renderClimb(0);const t0=performance.now()+500,D=2600;const tick=now=>{const p=cl((now-t0)/D);renderClimb(p);if(p<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)}
 const cards=[...document.querySelectorAll('.card')];
+const mb=$('mbtn'),lk=$('links');const setM=o=>{lk.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);if(o)nav.classList.add('solid')};mb.onclick=()=>setM(!lk.classList.contains('open'));lk.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setM(false)));
 const book=$('book');
 const onScroll=()=>{
  const y=scrollY,H=innerHeight;
