@@ -124,10 +124,10 @@ p{margin:0 0 14px}
 .rev blockquote{margin:0;font-size:16px;line-height:1.5;flex:1}
 .rev figcaption{font-size:13px;font-weight:600;color:#5b616b}
 .revcta{text-align:center;margin-top:40px}
-.qs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.qs{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:6px;margin-right:calc((100% - 100vw)/2);padding-right:max(6vw,20px)}.qs::-webkit-scrollbar{display:none}.q{flex:0 0 clamp(280px,31vw,420px);scroll-snap-align:start}.q.t{background:#141414;border:2px solid var(--sky)}.q.t:after{display:none}.q.t:before{content:"\201C";position:absolute;top:18px;left:clamp(24px,3vw,40px);font-family:Anton,Impact,sans-serif;font-size:110px;line-height:1;color:var(--sky)}.qnav{display:flex;justify-content:flex-end;margin:-8px 0 16px}.qnav .arrows button{color:var(--navy);border-color:var(--navy)}
 .q{border-radius:24px;overflow:hidden;background:#303030;position:relative;display:flex;flex-direction:column;justify-content:flex-end;color:#fff}
 .q{min-height:440px}.q img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%}.q:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 35%,rgba(10,12,16,.92) 88%)}.q blockquote,.q .who{z-index:1}.q .who{position:relative;padding:0 clamp(24px,3vw,40px) clamp(22px,3vw,34px);margin-top:-14px;color:var(--sky);font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:14px}
-.q blockquote{position:relative;margin:0;padding:clamp(24px,3vw,40px);font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-size:clamp(30px,3vw,44px);line-height:1}
+.q blockquote{position:relative;margin:0;padding:clamp(24px,3vw,40px);font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-size:clamp(28px,2.5vw,38px);line-height:1}
 .q blockquote .wd{opacity:.18;transition:opacity .35s}
 .q blockquote .wd.on{opacity:1}
 .q2{background:#303030}
@@ -189,7 +189,7 @@ p{margin:0 0 14px}
 .stage{min-height:0;padding-block:calc(env(safe-area-inset-top) + 110px) 64px}
 .rail{padding-left:9vw;padding-right:9vw;scroll-padding-left:9vw;gap:14px}
 .coach{flex:0 0 82vw;scroll-snap-align:center}
-.qs{grid-template-columns:minmax(0,1fr)}
+.q{flex-basis:80vw}.qnav{display:none}
 .q2{margin-top:0}
 .q{min-height:380px}
 .revs{grid-template-columns:minmax(0,1fr)}
@@ -249,7 +249,7 @@ p{margin:0 0 14px}
 </section>
 
 <section class="train pad" id="train"><div class="wrap in">
-<div><h2>How you'll train</h2><p style="font-size:clamp(17px,1.5vw,19px);color:#3b4049;margin-top:20px;max-width:36ch">Every plan follows the Peak Method, and you move on when your body is ready. You choose how much coaching you want.</p><a class="btn" href="#book" style="margin-top:10px">Book a meeting with a coach</a></div>
+<div><h2 style="font-size:clamp(44px,5.4vw,80px)">Coach the person, not the programme</h2><p style="font-size:clamp(17px,1.5vw,19px);color:#3b4049;margin-top:20px;max-width:36ch">No two people walk in with the same body, history or goals, so nobody gets a copy and paste plan. We assess where you are, find what's holding you back and build your path with the Peak Method. You move on when your body is ready, and you choose how much coaching you want.</p><a class="btn" href="#book" style="margin-top:10px">Book a meeting with a coach</a></div>
 <div class="rows">
 <div class="row"><h3>Private coaching</h3><p>One to one personal training each week, personalised monthly programming, nutrition coaching and full use of the gym and classes.</p></div>
 <div class="row"><h3>Small group</h3><p>Semi private sessions with up to four people, your own programme and nutrition support. Coaching that feels personal, with mates.</p></div>
@@ -277,9 +277,18 @@ p{margin:0 0 14px}
 
 <section class="stories pad" id="reviews" aria-label="Reviews"><div class="wrap">
 <div class="storytop"><h2>Why 50+ people rate us 5 stars</h2><a class="gscore" href="https://www.google.com/maps/place/Peak+Performance/@50.8226291,-4.5274862,17z/data=!4m8!3m7!1s0x486c7706b03c9e79:0xf09e3bb0904b3eea!8m2!3d50.8226291!4d-4.5274862!9m1!1b1" target="_blank" rel="noopener"><b>5.0</b><span class="stars">★★★★★</span><span>57 Google reviews</span></a></div>
-<div class="qs">
-<div class="q"><img src="img/ezmay.jpg" alt="Ezmay, a Peak member"><blockquote class="hl">People tell me I look healthier and more confident</blockquote><div class="who">Ezmay, member</div></div>
-<div class="q q2"><img src="img/johnny.jpg" alt="Johnny, a Peak member"><blockquote class="hl">I get out of bed with no pain</blockquote><div class="who">Johnny, member</div></div>
+<div class="qnav"><div class="arrows"><button type="button" id="qprev" aria-label="Previous testimonial">&larr;</button><button type="button" id="qnext" aria-label="Next testimonial">&rarr;</button></div></div>
+<div class="qs" id="qs">
+<div class="q"><img src="img/ezmay.jpg" alt="Ezmay, a Peak member" loading="lazy"><blockquote class="hl">People tell me I look healthier and more confident</blockquote><div class="who">Ezmay, member</div></div>
+<div class="q t"><blockquote class="hl">I didn't expect to fall in love with the gym</blockquote><div class="who">Michelle, member</div></div>
+<div class="q"><img src="img/johnny.jpg" alt="Johnny, a Peak member" loading="lazy"><blockquote class="hl">I get out of bed with no pain</blockquote><div class="who">Johnny, member</div></div>
+<div class="q t"><blockquote class="hl">I feel fitter, stronger, and I can be the mum I want to be</blockquote><div class="who">Lesa, member</div></div>
+<div class="q"><img src="img/q-mark.jpg" alt="Mark, a Peak member" loading="lazy"><blockquote class="hl">Within six months my kayaking just jumped up a level</blockquote><div class="who">Mark, member</div></div>
+<div class="q t"><blockquote class="hl">I never thought I'd be an early gym goer</blockquote><div class="who">Jodie, member</div></div>
+<div class="q"><img src="img/q-martin.jpg" alt="Martin, a Peak member" loading="lazy"><blockquote class="hl">I'm doing things I couldn't do when I was 68, and I feel better for it</blockquote><div class="who">Martin, member</div></div>
+<div class="q t"><blockquote class="hl">Lost weight, feel better. Training has made me better at life</blockquote><div class="who">Dave, member</div></div>
+<div class="q"><img src="img/q-hayley.jpg" alt="Hayley, a Peak member" loading="lazy"><blockquote class="hl">I feel more confident doing things I'd have told myself I couldn't do before</blockquote><div class="who">Hayley, member</div></div>
+<div class="q t"><blockquote class="hl">I've done diets and gyms before and never stuck at anything. This one is just different</blockquote><div class="who">Laura, member</div></div>
 </div>
 <div class="revs">
 <figure class="rev"><span class="stars">★★★★★</span><blockquote>It had been a long time since I was last in a gym but this course was tailored perfectly to get us back into the swing of it.</blockquote><figcaption>Ivyleaf, Google review</figcaption></figure>
@@ -366,6 +375,8 @@ const words=['chase the kids','enjoy long walks','feel good','live well','dance 
 const fitW=()=>{wh.style.minHeight='';const cur=w.textContent;let m=0;words.forEach(t=>{w.textContent=t;m=Math.max(m,wh.offsetHeight)});w.textContent=cur;wh.style.minHeight=m+'px'};
 fitW();addEventListener('resize',fitW);document.fonts&&document.fonts.ready.then(fitW);
 if(!rm)setInterval(()=>{w.classList.add('out');setTimeout(()=>{wi=(wi+1)%words.length;w.textContent=words[wi];w.classList.remove('out')},160)},1100);
+/* testimonials */
+const qs=$('qs');const qstep=()=>qs.querySelector('.q').getBoundingClientRect().width+20;$('qprev').onclick=()=>qs.scrollBy({left:-qstep(),behavior:'smooth'});$('qnext').onclick=()=>qs.scrollBy({left:qstep(),behavior:'smooth'});
 /* coaches */
 const rail=$('rail');const step=()=>rail.querySelector('.coach').getBoundingClientRect().width+18;
 $('prev').onclick=()=>rail.scrollBy({left:-step(),behavior:'smooth'});$('next').onclick=()=>rail.scrollBy({left:step(),behavior:'smooth'});
