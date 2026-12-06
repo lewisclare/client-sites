@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Figtree:wght@400;500;600;700&display=swap">
 <style>
-/* Layout: calm single column story, split hero with a breathing photo, one sticky photo section, reviews, offer, booking. */
+/* Layout: full bleed breathing opening, the breath (green), one reason per screen in its own colour, one big quote, offer on a photo, Helen, booking. */
 :root{
   --bg:#EEF1EC; --surface:#F8FAF6; --ink:#1D2422; --muted:#2F3936; --line:#D3DBD5;
   --accent:#1B6B67; --accent-ink:#FFFFFF; --accent-soft:#D7E8E5; --lilac:#9B86D1; --star:#C58A1B;
@@ -258,6 +258,100 @@ footer.site{padding-block:2.5rem;font-size:1rem;color:var(--muted)}
 footer.site .wrap{display:flex;flex-wrap:wrap;gap:1rem 2rem;justify-content:space-between}
 
 
+/* ===== Bolder version (Dec 2026): full bleed opening, the breath, one reason per screen ===== */
+:root{--deep:#123F3C;--deep-ink:#F2F6F3;--lilac-bold:#B8A5EC;--lilac-pale:#ECE6FB;--lilac-text:#D9CCFF}
+html,body{overflow-x:clip}body{margin:0}
+.btn-light{background:#FFFFFF;color:#14201E}
+.btn-light:hover{transform:translateY(-2px)}
+
+/* Opening */
+.hero2{position:relative;min-height:max(36rem,100svh);display:grid;align-items:end;padding:0;overflow:hidden;color:#fff;background:#1d2a27}
+.hero2-photo,.hero2-photo img{position:absolute;inset:0;width:100%;height:100%}
+.hero2-photo img{object-fit:cover;object-position:50% 45%;animation:heroBreath 10s ease-in-out infinite;transform-origin:50% 60%}
+@keyframes heroBreath{0%,100%{transform:scale(1.02)}50%{transform:scale(1.08)}}
+.hero2-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,20,18,.15) 0%,rgba(10,20,18,.1) 35%,rgba(10,20,18,.78) 100%)}
+.hero2-copy{position:relative;display:grid;gap:1.4rem;padding-block:7rem clamp(3rem,7vw,5.5rem);width:100%}
+.hero2 h1{font-size:clamp(3rem,8.4vw,7.6rem);line-height:.98;font-weight:500;max-width:14ch;color:#fff}
+.hero2 h1 em{color:var(--lilac-text)}
+.hero2-sub{font-size:clamp(1.15rem,1.6vw,1.35rem);max-width:34rem;color:#EEF3F0}
+.hero2-rating{color:#EEF3F0;font-size:1.05rem}
+.hero2-rating .stars{color:#F2C14E}
+@media (max-width:760px){.hero2-photo img{object-position:50% 30%}}
+
+/* The breath */
+.breathe{background:var(--deep);color:var(--deep-ink);padding:0;height:230vh;position:relative}
+.breathe-stage{position:sticky;top:0;height:100svh;display:grid;place-items:center;overflow:hidden}
+.breathe-circle{position:absolute;left:50%;top:50%;width:min(80vw,46rem);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 50%,rgba(184,165,236,.55),rgba(184,165,236,.18) 60%,rgba(184,165,236,0) 72%);transform:translate(-50%,-50%) scale(var(--b,.35));will-change:transform}
+.breathe-copy{position:relative;display:grid;justify-items:center;text-align:center;gap:.2rem}
+.b-line{font-family:var(--display);font-size:clamp(2.4rem,6vw,5rem);line-height:1.1;opacity:.12;transform:translateY(.4em);transition:opacity .7s ease,transform .9s ease}
+.b-line.on{opacity:1;transform:none}
+.b-big{margin-top:1.2rem;font-size:clamp(2rem,4.6vw,3.8rem);max-width:16ch}
+.b-big em{color:var(--lilac-text)}
+
+/* One reason per screen */
+.reasons{padding:0}
+.reason{display:grid;grid-template-columns:1fr 1fr;min-height:100svh;align-items:stretch}
+.reason-photo{position:relative;overflow:hidden;min-height:22rem}
+.reason-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 1.6s ease}
+.reason.in .reason-photo img{transform:scale(1)}
+.reason-copy{display:grid;align-content:center;gap:1.1rem;padding:clamp(2.5rem,7vw,6rem);min-width:0}
+.reason-copy h2{font-size:clamp(1.7rem,2.8vw,2.4rem)}
+.reason-copy p{font-size:1.2rem;max-width:30rem}
+.reason-copy .r-word{font-family:var(--display);font-style:italic;font-size:clamp(3.6rem,9vw,8rem);line-height:.95;letter-spacing:-.02em}
+.reason:nth-child(even) .reason-photo{order:2}
+.r1{background:var(--bg)} .r1 .r-word{color:var(--accent)}
+.r2{background:var(--lilac-bold);color:#1A1530} .r2 .quote-line{color:#1A1530;border-color:#1A1530}
+.r3{background:var(--deep);color:var(--deep-ink)} .r3 .r-word{color:var(--lilac-text)}
+.r4{background:var(--bg)} .r4 .r-word{color:var(--accent)}
+.reason .quote-line{max-width:28rem}
+.r3 .quote-line{color:var(--deep-ink);border-color:var(--lilac-text)}
+@media (max-width:860px){
+  .reason{grid-template-columns:1fr;min-height:auto}
+  .reason-photo{min-height:62svh}
+  .reason:nth-child(even) .reason-photo{order:0}
+  .reason-copy{padding:2.5rem 20px 3.5rem}
+}
+
+/* What they say */
+.say{background:var(--lilac-pale);color:#1A1530}
+.say-big{font-family:var(--display);font-size:clamp(2rem,4.6vw,3.9rem);line-height:1.15;margin:0 0 clamp(2.5rem,6vw,4.5rem);max-width:22ch;letter-spacing:-.01em}
+.say-big cite{display:block;margin-top:1.4rem;font-family:var(--body);font-style:normal;font-size:1.05rem;opacity:.8;letter-spacing:0}
+.say-list{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;border-top:2px solid #1A1530;padding-top:1.6rem}
+.say-list p{font-size:1.1rem;line-height:1.55}
+.say-list span{display:block;margin-top:.7rem;font-weight:600}
+.say-score{margin-top:2.2rem;font-size:1.05rem}
+.say-score .stars{color:#B07A12}
+@media (max-width:860px){.say-list{grid-template-columns:1fr}}
+
+/* Offer on a photo */
+.offer2{position:relative;min-height:90svh;display:grid;align-items:center;color:#fff;overflow:hidden;background:#1d2a27}
+.offer2-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.offer2-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,20,18,.82) 0%,rgba(10,20,18,.55) 45%,rgba(10,20,18,.05) 80%)}
+.offer2-copy{position:relative;display:grid;gap:1.3rem;max-width:var(--maxw)}
+.offer2-copy > *{max-width:34rem}
+.offer2 h2{font-size:clamp(2.4rem,5vw,4.2rem);color:#fff}
+.offer2 h2 em{color:var(--lilac-text)}
+.offer2 .lede{color:#EEF3F0}
+.offer2 .includes{list-style:none;padding:0;margin:0;display:grid;gap:.7rem}
+.offer2 .includes li{font-size:1.15rem;padding-left:1.4rem;position:relative}
+.offer2 .includes li::before{content:"";position:absolute;left:0;top:.6em;width:.5rem;height:.5rem;border-radius:50%;background:var(--lilac-text)}
+@media (max-width:760px){.offer2-shade{background:linear-gradient(180deg,rgba(10,20,18,.35) 0%,rgba(10,20,18,.85) 60%)}.offer2{align-items:end}.offer2-copy{padding-block:6rem 3.5rem}}
+
+.when{padding-bottom:clamp(3rem,6vw,5rem)}
+
+/* Helen */
+.helen2{display:grid;grid-template-columns:1.1fr .9fr;background:var(--lilac-pale);padding:0;min-height:80svh}
+.helen2-photo{position:relative;overflow:hidden;min-height:24rem}
+.helen2-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.helen2-copy{display:grid;align-content:center;gap:1.2rem;padding:clamp(2.5rem,7vw,6rem);color:#1A1530}
+.helen2-copy h2{font-size:clamp(2.6rem,5.4vw,4.6rem)}
+.helen2-copy .lede{color:#2c2645}
+.helen2-copy p{font-size:1.15rem;max-width:30rem}
+.helen2-bumps{padding-top:1.2rem;border-top:1.5px solid rgba(26,21,48,.25)}
+@media (max-width:860px){.helen2{grid-template-columns:1fr}.helen2-photo{min-height:55svh}.helen2-copy{padding:2.5rem 20px 3.5rem}}
+
+@media (prefers-reduced-motion:reduce){.breathe{height:auto}.breathe-stage{position:relative;height:auto;padding-block:6rem}.b-line{opacity:1;transform:none}.breathe-circle{--b:1}.reason-photo img{transform:none}}
+
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.breath-cue .out{display:none}}
 </style>
 
@@ -280,125 +374,107 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:1rem 2rem;justify-content:spac
 </header>
 
 <main>
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div class="hero-copy">
-        <h1>Get strong again, <em>in mind and body.</em></h1>
-        <p class="lede">Small group strength training in Taunton, specialising in training women over 40.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#book">Book a meeting with Helen
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          <a class="btn btn-ghost" href="#offer">See the 28 day intro</a>
-        </div>
-        <div class="rating"><span class="stars" aria-hidden="true">★★★★★</span><span><strong>5.0 on Google</strong> from 8 reviews</span></div>
-        <div class="facts"><span>Women only</span><span>Max 8 per session</span></div>
-      </div>
-      <div class="breath">
-        <div class="breath-ring" aria-hidden="true"></div>
-        <div class="breath-photo"><img src="images/healk2.webp" alt="Helen laughing as she coaches a client through a banded squat" fetchpriority="high"></div>
-        <div class="breath-cue" aria-hidden="true"><span class="in">breathe in</span><span class="out">and lift</span></div>
+  <!-- One opening: full bleed photo that breathes, the real headline, one button -->
+  <section class="hero2" id="hero">
+    <picture class="hero2-photo">
+      <source media="(max-width:760px)" srcset="images/adj2.webp">
+      <img src="images/hewakl2.webp" alt="A member pressing dumbbells on a bench outdoors by the river" fetchpriority="high">
+    </picture>
+    <div class="hero2-shade" aria-hidden="true"></div>
+    <div class="wrap hero2-copy">
+      <h1>You used to be fitter.<br>Then <em>life</em> happened.</h1>
+      <p class="hero2-sub">Small group strength training in Taunton, specialising in training women over 40.</p>
+      <div class="hero-actions">
+        <a class="btn btn-light" href="#book">Book a meeting with Helen
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <span class="hero2-rating"><span class="stars" aria-hidden="true">★★★★★</span> 5.0 on Google</span>
       </div>
     </div>
   </section>
 
-  <section class="who">
-    <div class="wrap who-grid">
-      <div class="who-photo"><img src="images/aejkl23.webp" alt="A woman doing a lunge on the grass next to a mat, dumbbells and a kettlebell" loading="lazy"></div>
-      <div class="who-copy">
-        <h2>You used to be fitter. Then <em>life</em> happened.</h2>
-        <p class="lede">Kids, work, menopause. You were active once and you want that feeling back.</p>
-        <ul class="ticks">
-          <li><span>You want to get stronger, not just sweaty.</span></li>
-          <li><span>You've got a niggly back, knee or shoulder.</span></li>
-          <li><span>You want a small group that notices you.</span></li>
-          <li><span>You've started and stopped before.</span></li>
-        </ul>
+  <!-- Deep green: the breath. A circle fills as you scroll, the lines land one by one -->
+  <section class="breathe" id="breathe">
+    <div class="breathe-stage">
+      <div class="breathe-circle" aria-hidden="true"></div>
+      <div class="wrap breathe-copy">
+        <p class="b-line">Kids.</p>
+        <p class="b-line">Work.</p>
+        <p class="b-line">Menopause.</p>
+        <p class="b-line b-big">You want that <em>feeling</em> back.</p>
       </div>
     </div>
   </section>
 
-  <section id="how">
+  <!-- One reason per screen, each in its own colour -->
+  <section class="reasons" id="how" aria-label="Why mindful training works">
+    <article class="reason r1">
+      <div class="reason-photo"><img src="images/healk2.webp" alt="Helen laughing as she coaches a client through a banded squat" loading="lazy"></div>
+      <div class="reason-copy">
+        <p class="r-word">Stronger.</p>
+        <h2>Build strength that lasts</h2>
+        <p>Planned sessions that get a little harder as you do.</p>
+        <p class="quote-line">"I am so much stronger after committing to these sessions." Melanie</p>
+      </div>
+    </article>
+    <article class="reason r2">
+      <div class="reason-photo"><img src="images/helen1.webp" alt="Helen guiding a client's shoulder during an overhead dumbbell press" loading="lazy" style="object-position:40% 50%"></div>
+      <div class="reason-copy">
+        <p class="r-word">Safer.</p>
+        <h2>Fewer aches, fewer setbacks</h2>
+        <p>Helen checks your form on every exercise, so you stop losing weeks to niggles.</p>
+      </div>
+    </article>
+    <article class="reason r3">
+      <div class="reason-photo"><img src="images/ajlfh23.webp" alt="A woman doing a suspension strap row outside a wooden building" loading="lazy"></div>
+      <div class="reason-copy">
+        <p class="r-word">Calmer.</p>
+        <h2>An hour that's just for you</h2>
+        <p>A small, friendly group and time to switch off.</p>
+      </div>
+    </article>
+    <article class="reason r4">
+      <div class="reason-photo"><img src="images/aejkl23.webp" alt="A member doing a lunge on the grass during an outdoor session" loading="lazy"></div>
+      <div class="reason-copy">
+        <p class="r-word">For good.</p>
+        <h2>Someone who keeps you going</h2>
+        <p>Helen checks in between sessions and keeps you going.</p>
+        <p class="quote-line">"The day after training I always had a message to check that I was ok." Julie</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- One giant quote, the rest as a quiet list -->
+  <section class="say" id="reviews">
     <div class="wrap">
-      <div class="mindful-head">
-        <h2>Why <em>mindful</em> training works</h2>
-        <p class="lede">Your body and your mind, trained together.</p>
-      </div>
-      <div class="mindful-grid">
-        <div class="mindful-media" aria-hidden="true">
-          <img class="on" src="images/hewakl2.webp" alt="" loading="lazy">
-          <img src="images/helen1.webp" alt="" loading="lazy">
-          <img src="images/ajlfh23.webp" alt="" loading="lazy">
-          <img src="images/aejkl23.webp" alt="" loading="lazy">
-        </div>
-        <div class="mindful-steps">
-          <article class="step" data-img="0">
-            <div class="step-img"><img src="images/hewakl2.webp" alt="A woman doing a dumbbell chest press on a bench by the river" loading="lazy"></div>
-            <span class="num">Stronger</span>
-            <h3>Build strength that lasts</h3>
-            <p>Planned sessions that get a little harder as you do.</p>
-            <p class="quote-line">"I am so much stronger after committing to these sessions." Melanie</p>
-          </article>
-          <article class="step" data-img="1">
-            <div class="step-img"><img src="images/helen1.webp" alt="Helen guiding a client's shoulder during an overhead dumbbell press" loading="lazy"></div>
-            <span class="num">Safer</span>
-            <h3>Fewer aches, fewer setbacks</h3>
-            <p>Helen checks your form on every exercise, so you stop losing weeks to niggles.</p>
-          </article>
-          <article class="step" data-img="2">
-            <div class="step-img"><img src="images/ajlfh23.webp" alt="A woman doing a suspension strap row outside a wooden building" loading="lazy"></div>
-            <span class="num">Calmer</span>
-            <h3>An hour that's just for you</h3>
-            <p>A small, friendly group and time to switch off.</p>
-          </article>
-          <article class="step" data-img="3">
-            <div class="step-img"><img src="images/aejkl23.webp" alt="A member doing a lunge on the grass during an outdoor session" loading="lazy"></div>
-            <span class="num">For good</span>
-            <h3>Someone who keeps you going</h3>
-            <p>Helen checks in between sessions and keeps you going.</p>
-            <p class="quote-line">"The day after training I always had a message to check that I was ok." Julie</p>
-          </article>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="reviews" id="reviews">
-    <div class="wrap">
-      <div class="reviews-head">
-        <h2>What her members <em>say</em></h2>
-        <div class="reviews-score"><span class="big">5.0</span><div><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><small>8 reviews on Google</small></div></div>
-      </div>
-      <blockquote class="review-feature">"Helen is a fantastic coach and tailors the sessions to our individual needs. The group is supportive and social."
+      <blockquote class="say-big">"Helen is a fantastic coach and tailors the sessions to our individual needs. The group is supportive and social."
         <cite>Melanie Smith, training with Helen for 18 months</cite></blockquote>
-      <div class="review-grid">
-        <article class="review"><p>"I can highly recommend working with Helen postnatally. Her experience and knowledge are brilliant."</p><footer>Laura Ballantyne<span>Rebuilding strength after having her son</span></footer></article>
-        <article class="review"><p>"After many years of not exercising Helen personalised a program specifically for my needs."</p><footer>Julie Gillingham<span>Back to exercise after years off</span></footer></article>
-        <article class="review"><p>"Helen's private sessions have been incredibly helpful in regaining confidence in how to move my body."</p><footer>Larisa Neculai<span>One to one pregnancy training</span></footer></article>
+      <div class="say-list">
+        <p>"I can highly recommend working with Helen postnatally. Her experience and knowledge are brilliant." <span>Laura Ballantyne</span></p>
+        <p>"After many years of not exercising Helen personalised a program specifically for my needs." <span>Julie Gillingham</span></p>
+        <p>"Helen's private sessions have been incredibly helpful in regaining confidence in how to move my body." <span>Larisa Neculai</span></p>
       </div>
-      <p style="margin-top:2rem"><a class="btn btn-ghost" href="https://share.google/gjq4rHJjoWqbHshnJ" target="_blank" rel="noopener">Read all reviews on Google</a></p>
+      <p class="say-score"><span class="stars" aria-hidden="true">★★★★★</span> 5.0 from 8 reviews on Google · <a href="https://share.google/gjq4rHJjoWqbHshnJ" target="_blank" rel="noopener">Read them all</a></p>
     </div>
   </section>
 
-  <section id="offer">
-    <div class="wrap">
-      <div class="offer-card">
-        <div class="offer-copy">
-          <h2>Start with <em>28 Days Stronger for Life</em></h2>
-          <p class="lede">A month to learn the moves and feel the difference.</p>
-          <ul class="includes">
-            <li><span>Two small group sessions a week</span></li>
-            <li><span>Simple nutrition advice</span></li>
-            <li><span>Check ins to keep you on track</span></li>
-            <li><span>An app to track your progress</span></li>
-          </ul>
-          <div><a class="btn btn-primary" href="#book">Book a meeting with Helen</a></div>
-        </div>
-        <div class="offer-photo"><img src="images/adj2.webp" alt="Two members training outdoors, one holding a goblet squat and one swinging a kettlebell" loading="lazy" style="object-position:50% 55%"></div>
-      </div>
+  <!-- Intro offer on a full bleed photo -->
+  <section class="offer2" id="offer">
+    <img class="offer2-photo" src="images/adj2.webp" alt="Two members training outdoors, one holding a goblet squat and one swinging a kettlebell" loading="lazy">
+    <div class="offer2-shade" aria-hidden="true"></div>
+    <div class="wrap offer2-copy">
+      <h2>Start with <em>28 Days Stronger for Life</em></h2>
+      <p class="lede">A month to learn the moves and feel the difference.</p>
+      <ul class="includes">
+        <li>Two small group sessions a week</li>
+        <li>Simple nutrition advice</li>
+        <li>Check ins to keep you on track</li>
+        <li>An app to track your progress</li>
+      </ul>
+      <div><a class="btn btn-light" href="#book">Book a meeting with Helen</a></div>
     </div>
   </section>
 
-  <section style="padding-top:0">
+  <section class="when">
     <div class="wrap">
       <h2>When and where</h2>
       <div class="sessions-grid">
@@ -409,21 +485,14 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:1rem 2rem;justify-content:spac
     </div>
   </section>
 
-  <section class="helen">
-    <div class="wrap helen-grid">
-      <div class="helen-photos">
-        <figure><img src="images/hewakl2.webp" alt="A member doing a dumbbell press on a bench by the river" loading="lazy" style="object-position:45% 50%"></figure>
-        <figure><img src="images/helen1.webp" alt="Helen correcting a client's overhead press" loading="lazy"></figure>
-      </div>
-      <div class="helen-copy">
-        <div class="helen-hi"><img src="images/helen-headshot.webp" alt="Helen, founder of Mindful Personal Training" loading="lazy"><h2>Hi, I'm <em>Helen</em></h2></div>
-        <p class="lede">I don't think you should separate your mental and physical health when you're getting fit.</p>
-        <p>I'll push you, but I'll always check how your body feels first.</p>
-        <div class="bumps">
-          <h3>Pregnant or recently had a baby?</h3>
-          <p>I also offer one to one training before and after birth.</p>
-        </div>
-      </div>
+  <!-- Helen, big -->
+  <section class="helen2">
+    <div class="helen2-photo"><img src="images/helen1.webp" alt="Helen correcting a client's overhead press" loading="lazy" style="object-position:35% 40%"></div>
+    <div class="helen2-copy">
+      <h2>Hi, I'm <em>Helen</em></h2>
+      <p class="lede">I don't think you should separate your mental and physical health when you're getting fit.</p>
+      <p>I'll push you, but I'll always check how your body feels first.</p>
+      <p class="helen2-bumps"><strong>Pregnant or recently had a baby?</strong> I also offer one to one training before and after birth.</p>
     </div>
   </section>
 
@@ -524,6 +593,21 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:1rem 2rem;justify-content:spac
     Array.prototype.forEach.call(card.children,function(el){if(el!==fb&&el.tagName!=='SCRIPT')h+=el.offsetHeight});
     if(h<120)fb.hidden=false;
   },10000);
+
+  // The breath: circle fills as you scroll through the green section, lines land one by one
+  var br=document.getElementById('breathe'),circ=br.querySelector('.breathe-circle'),lines=br.querySelectorAll('.b-line');
+  function breathe(){
+    var r=br.getBoundingClientRect(),span=r.height-innerHeight;
+    var p=Math.min(1,Math.max(0,-r.top/(span||1)));
+    circ.style.setProperty('--b',(0.35+p*1.15).toFixed(3));
+    lines.forEach(function(l,i){l.classList.toggle('on',p>i*0.2+0.04)});
+  }
+  addEventListener('scroll',breathe,{passive:true});breathe();
+  // Reason photos settle in as each screen arrives
+  if('IntersectionObserver' in window){
+    var rio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('in')})},{threshold:.25});
+    document.querySelectorAll('.reason').forEach(function(r){rio.observe(r)});
+  }
 
 })();
 </script>
