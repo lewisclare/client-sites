@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>CWone Performance Centre | Strength and conditioning gym in Crewe</title>
+<meta name="description" content="Coached strength and conditioning in Crewe for regular people of any age. Small group classes, Legends over 55s, DEKA, strength and personal training at Underwood Lane Business Park.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Stardos+Stencil:wght@400;700&family=Special+Elite&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --olive:#2F3524;--olive2:#3A412C;--sand:#E6DCC3;--sand2:#D9CDB0;--blaze:#FF7A1A;--gun:#141612;--ink:#1E2219;--soft:#59604C;
+  --img:"https://cdn.prod.website-files.com/66e20568b7917f40e0e6271a/";
+  --stencil:'Stardos Stencil',Georgia,serif;--type:'Special Elite','Courier New',monospace;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--sand);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,18px)}
+h1,h2,h3{font-family:var(--stencil);font-weight:700;text-transform:uppercase;line-height:.95;margin:0;text-wrap:balance}
+.btn{display:inline-block;background:var(--blaze);color:var(--gun);font-weight:700;text-decoration:none;padding:16px 26px;border-radius:16px;letter-spacing:.02em;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 0 rgba(0,0,0,.25)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(47,53,36,.94);backdrop-filter:blur(8px);color:var(--sand)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+.nav .logo img{height:40px;width:auto}
+.nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;font-weight:500}
+.nav ul a{text-decoration:none;opacity:.85}.nav ul a:hover{opacity:1}
+.nav .btn{padding:11px 18px}
+@media(max-width:900px){.nav ul,.nav .btn{display:none}}
+
+/* hero */
+.hero{position:relative;min-height:min(92vh,900px);display:flex;align-items:flex-end;color:var(--sand);background:var(--olive);overflow:hidden}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,22,18,.15) 0%,rgba(20,22,18,.35) 45%,rgba(47,53,36,.96) 100%)}
+.hero .wrap{position:relative;z-index:2;padding-bottom:clamp(40px,7vw,90px);width:100%}
+.hero h1{font-size:clamp(64px,13vw,190px);letter-spacing:-.01em}
+.hero p{font-size:clamp(18px,2vw,22px);max-width:620px;margin:18px 0 28px;color:#efe8d6}
+
+/* ticker */
+.ticker{background:var(--blaze);color:var(--gun);overflow:hidden;white-space:nowrap;border-block:3px solid var(--gun)}
+.ticker div{display:inline-block;padding:14px 0;font:700 clamp(22px,3vw,34px)/1 var(--stencil);text-transform:uppercase;animation:tick 40s linear infinite}
+.ticker span{margin:0 28px}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* dossier */
+.dossier{position:relative;padding:clamp(70px,9vw,130px) 0;background-color:var(--sand);
+  background-image:linear-gradient(rgba(47,53,36,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(47,53,36,.07) 1px,transparent 1px);background-size:48px 48px}
+.dossier>.wrap>h2{font-size:clamp(48px,8vw,112px);color:var(--olive)}
+.dossier>.wrap>p.lead{font-size:20px;max-width:620px;color:var(--soft);margin:18px 0 0}
+.obj{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(24px,5vw,80px);align-items:center;margin-top:clamp(70px,9vw,130px)}
+.obj:nth-of-type(even) .ph{order:2}
+.obj .ph{position:relative;margin-left:calc(-1 * max(5vw,18px))}
+.obj:nth-of-type(even) .ph{margin-left:0;margin-right:calc(-1 * max(5vw,18px))}
+.obj .ph img{width:100%;aspect-ratio:4/3;object-fit:cover;filter:saturate(.9) contrast(1.05);background:var(--olive2)}
+.obj h3{font-size:clamp(40px,5.4vw,76px);color:var(--olive)}
+.obj p{margin:16px 0 0;max-width:520px}
+.tick{display:flex;align-items:flex-start;gap:clamp(12px,1.6vw,20px)}
+.tick i{width:clamp(30px,3.4vw,46px);height:clamp(30px,3.4vw,46px);margin-top:.08em;border:3px solid var(--olive);border-radius:8px;position:relative;flex:none}
+.tick i:after{content:"";position:absolute;left:30%;top:4%;width:32%;height:62%;border:solid var(--blaze);border-width:0 4px 4px 0;transform:rotate(45deg) scale(0);transition:transform .35s .5s cubic-bezier(.3,1.6,.5,1)}
+.obj.in .tick i:after{transform:rotate(45deg) scale(1)}
+.stamp{position:absolute;right:clamp(14px,4vw,40px);bottom:clamp(14px,4vw,40px);font:clamp(20px,2.6vw,30px)/1 var(--type);color:var(--blaze);border:4px solid var(--blaze);border-radius:10px;padding:10px 16px;background:rgba(20,22,18,.55);text-transform:uppercase;letter-spacing:.06em;
+  transform:rotate(-9deg) scale(2.2);opacity:0;transition:transform .35s cubic-bezier(.2,1.5,.5,1),opacity .2s}
+.obj.in .stamp{transform:rotate(-9deg) scale(1);opacity:1}
+.swap{font:700 clamp(26px,3.2vw,40px)/1.1 var(--stencil);text-transform:uppercase;color:var(--blaze);min-height:2.3em;margin-top:18px}
+.swap span{display:inline-block;animation:in .45s both}
+@keyframes in{from{opacity:0;transform:translateY(14px)}}
+@media(max-width:860px){.obj{grid-template-columns:1fr}.obj .ph,.obj:nth-of-type(even) .ph{order:0;margin:0 calc(-1 * max(5vw,18px))}}
+
+/* quote */
+.quote{background:var(--olive);color:var(--sand);padding:clamp(80px,10vw,150px) 0;position:relative;overflow:hidden}
+.quote blockquote{margin:0;font:700 clamp(36px,5.6vw,80px)/1.02 var(--stencil);text-transform:uppercase;max-width:1100px}
+.quote blockquote em{font-style:normal;color:var(--blaze)}
+.quote cite{display:block;margin-top:26px;font:20px var(--type);font-style:normal;color:#cfc6ad}
+.quote .rate{margin-top:8px;font-size:15px;color:#aaa48f}
+
+/* units */
+.units{padding:clamp(70px,9vw,130px) 0;background:var(--sand)}
+.units h2{font-size:clamp(48px,8vw,112px);color:var(--olive)}
+.units ul{list-style:none;margin:40px 0 0;padding:0;border-top:3px solid var(--olive)}
+.units li{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) auto;gap:24px;align-items:center;padding:22px 0;border-bottom:1px solid rgba(47,53,36,.25)}
+.units li b{font:700 clamp(28px,3.6vw,46px)/1 var(--stencil);text-transform:uppercase;color:var(--olive)}
+.units li span{color:var(--soft)}
+.units li a{font:16px var(--type);text-decoration:none;color:var(--olive);white-space:nowrap}
+.units li a:hover{color:var(--blaze)}
+@media(max-width:760px){.units li{grid-template-columns:1fr;gap:6px}}
+.base{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,70px);margin-top:clamp(60px,8vw,110px);align-items:center}
+.base h3{font-size:clamp(36px,4.6vw,60px);color:var(--olive)}
+.base p{margin:14px 0}
+.base .ph img{width:100%;aspect-ratio:16/10;object-fit:cover;background:var(--olive2)}
+@media(max-width:860px){.base{grid-template-columns:1fr}}
+
+/* enlist */
+.enlist{background:var(--gun);color:var(--sand);padding:clamp(70px,9vw,130px) 0}
+.enlist h2{font-size:clamp(52px,9vw,128px)}
+.enlist .lead{font-size:20px;max-width:620px;color:#d8d0b9;margin:18px 0 0}
+.enlist .grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(30px,5vw,80px);margin-top:50px;align-items:start}
+.tagbox{position:sticky;top:110px;display:flex;flex-direction:column;align-items:center}
+.chain{width:2px;height:70px;background:repeating-linear-gradient(#8d8a7e 0 6px,transparent 6px 10px)}
+.tag{width:min(300px,80vw);aspect-ratio:1/1.55;border-radius:60px;background:linear-gradient(145deg,#ff9a4a,var(--blaze) 45%,#d9600c);color:var(--gun);padding:72px 26px 26px;position:relative;font:clamp(17px,1.8vw,21px)/1.55 var(--type);text-transform:uppercase;box-shadow:inset 0 0 0 4px rgba(255,255,255,.25),0 20px 40px rgba(0,0,0,.45);transform-origin:50% -70px;transform:rotate(-14deg);opacity:0;transition:transform 1s cubic-bezier(.3,1.7,.4,1),opacity .4s}
+.tag.in{transform:rotate(0);opacity:1}
+.tag:before{content:"";position:absolute;top:22px;left:50%;width:26px;height:26px;margin-left:-13px;border-radius:50%;background:var(--gun);box-shadow:inset 0 0 0 4px #8d8a7e}
+.tag .nm{display:block;font-size:clamp(24px,2.6vw,32px);line-height:1.1;margin:6px 0 10px;min-height:1.1em;word-break:break-word}
+.tagbox p{font:15px var(--type);color:#aaa48f;text-align:center;margin-top:20px;max-width:280px}
+.formbox{background:var(--sand);color:var(--ink);border-radius:20px;padding:clamp(18px,3vw,36px)}
+.formbox h3{font-size:clamp(30px,3.4vw,44px);color:var(--olive);margin-bottom:6px}
+.formbox .sub{color:var(--soft);margin:0 0 18px}
+@media(max-width:860px){.enlist .grid{grid-template-columns:1fr}.tagbox{position:static;order:2}.tag{width:210px;padding-top:60px}.chain{height:40px}}
+
+footer{background:var(--olive);color:#d8d0b9;padding:60px 0 110px;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:36px}
+footer img{height:44px;width:auto;margin-bottom:14px}
+footer h4{font:20px var(--type);color:var(--sand);margin:0 0 10px;text-transform:uppercase}
+footer ul{list-style:none;margin:0;padding:0}footer li{margin:5px 0}
+@media(max-width:760px){footer .wrap{grid-template-columns:1fr}}
+
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:none}
+.sticky .btn{display:block;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+@media(max-width:900px){.sticky.on{display:block}}
+.fade{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.fade.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.fade,.tag,.stamp{opacity:1!important;transform:none!important}}
+</style>
+</head>
+<body id="top">
+
+<nav class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="CWone home"><img src="https://cdn.prod.website-files.com/66e20568b7917f40e0e6271a/66e4984bfb153b22bf33f246_CWONE%20logo_nav%20bar.webp" alt="CWone"></a>
+    <ul>
+      <li><a href="#orders">Why join</a></li>
+      <li><a href="#units">Classes</a></li>
+      <li><a href="#base">Find us</a></li>
+    </ul>
+    <a class="btn" href="#enlist">Book a meeting with a coach</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <picture>
+    <source media="(max-width:700px)" srcset="https://cdn.prod.website-files.com/66e20568b7917f40e0e6271a/66e80926d7f189eddc45f450_Homepage%20Hero%20Mobile.webp">
+    <img src="https://cdn.prod.website-files.com/66e20568b7917f40e0e6271a/66e8088ce324cd9777d4d648_Homepage%20Hero.webp" alt="Members training together at CWone in Crewe">
+  </picture>
+  <div class="wrap">
+    <h1>Report for duty.</h1>
+    <p>Coached strength and conditioning in Crewe for regular people of any age. No drill sergeants, just a squad that won't leave you behind.</p>
+    <a class="btn" href="#enlist">Book a meeting with a coach</a>
+  </div>
+</header>
+
+<div class="ticker" aria-hidden="true"><div>
+  <span>No one left behind</span><span>✦</span><span>Report for duty</span><span>✦</span><span>Any age, any fitness</span><span>✦</span><span>No one left behind</span><span>✦</span><span>Report for duty</span><span>✦</span><span>Any age, any fitness</span><span>✦</span>
+  <span>No one left behind</span><span>✦</span><span>Report for duty</span><span>✦</span><span>Any age, any fitness</span><span>✦</span><span>No one left behind</span><span>✦</span><span>Report for duty</span><span>✦</span><span>Any age, any fitness</span><span>✦</span>
+</div></div>
+
+<section class="dossier" id="orders">
+  <div class="wrap">
+    <h2>Your orders</h2>
+    <p class="lead">Four things happen when you join CWone. None of them involve anyone shouting at you.</p>
+
+    <article class="obj">
+      <div class="ph">
+        <img src="https://cdn.prod.website-files.com/66e20568b7917f40e0e6271a/66e824e34d4abc545a93f7d6_Community%20in%20Crewe%2C%20CHS.webp" alt="The CWone community together in the gym" loading="lazy">
+        <span class="stamp">Squad assigned</span>
+      </div>
+      <div>
+        <h3 class="tick"><i></i><span>You get a squad</span></h3>
+        <p>Small group classes with people who'll know your name by Wednesday. They'll cheer your first pull up and notice when you miss a session. Then everyone hangs about for a coffee in the lounge.</p>
+      </div>
+    </article>
+
+    <article class="obj">
+      <div class="ph">
+        <img src="https://cdn.prod.website-files.com/66e20568b7917f40e0e6271a/67713bc0091ce143b37760f1_IMG_8299.jpg" alt="A CWone coach working with a member" loading="lazy">
+        <span class="stamp">Coach on it</span>
+      </div>
+      <div>
+        <h3 class="tick"><i></i><span>Coaches who've got your back</span></h3>
+        <p>Every class is coached from the warm up to the last rep. We scale the weights and the moves to you, so day one is doable whatever your fitness is today. You'll never be stood there wondering what to do.</p>
+      </div>
+    </article>
+
+    <article class="obj">
+      <div class="ph">
+        <img src="https://cdn.prod.website-files.com/66e20568b7917f40e0e6271a/68ab4af2bd73d0918cfea268_IMG_1177.JPG" alt="A member lifting in a strength class" loading="lazy">
+        <span class="stamp">Mission ready</span>
+      </div>
+      <div>
+        <h3 class="tick"><i></i><span>Strong enough for real life</span></h3>
+        <p>Not for a photoshoot. For the stuff you actually do. Like being able to:</p>
+        <div class="swap" id="swap" aria-live="polite"><span>Carry all the shopping in one trip</span></div>
+      </div>
+    </article>
+
+    <article class="obj">
+      <div class="ph">
+        <img src="https://cdn.prod.website-files.com/66e20568b7917f40e0e6271a/67712cea8e0dd25d85dcd057_IMG_5688.jpg" alt="Members of the Legends over 55s class" loading="lazy">
+        <span class="stamp">Veterans welcome</span>
+      </div>
+      <div>
+        <h3 class="tick"><i></i><span>Veterans very welcome</span></h3>
+        <p>Legends is our class for over 55s. Strength, balance and mobility at your pace, with a good laugh thrown in. Never trained before? Perfect, that's where most people start.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="quote">
+  <div class="wrap fade">
+    <blockquote>"I came to get fitter and ended up finding <em>a group of people I genuinely care about.</em>"</blockquote>
+    <cite>Richard, CWone member</cite>
+    <div class="rate">Rated 5.0 from 146 Google reviews</div>
+  </div>
+</section>
+
+<section class="units" id="units">
+  <div class="wrap">
+    <h2>Pick your unit</h2>
+    <ul>
+      <li><b>Functional Fitness</b><span>Our main class. Strength, fitness and moves that make everyday life easier.</span><a href="#enlist">Book a chat →</a></li>
+      <li><b>Strength</b><span>Lifting, coached properly. Get stronger without getting hurt.</span><a href="#enlist">Book a chat →</a></li>
+      <li><b>DEKA Circuits</b><span>Station by station workouts that build your engine. Sweaty and fun.</span><a href="#enlist">Book a chat →</a></li>
+      <li><b>Legends over 55s</b><span>Strength, balance and mobility at your pace.</span><a href="#enlist">Book a chat →</a></li>
+      <li><b>Fitness Racing Prep</b><span>Got a fitness race booked? We'll get you ready for it.</span><a href="#enlist">Book a chat →</a></li>
+      <li><b>Personal Training</b><span>One to one with a coach, built around you.</span><a href="#enlist">Book a chat →</a></li>
+    </ul>
+
+    <div class="base" id="base">
+      <div class="ph fade"><img src="https://cdn.prod.website-files.com/66e20568b7917f40e0e6271a/66e824e07966c0e639bc7783_About%20Us%20in%20Crewe%2C%20CHS.webp" alt="Inside CWone Performance Centre" loading="lazy"></div>
+      <div class="fade">
+        <h3>Find the base</h3>
+        <p>Unit 1 to 3, Underwood Lane Business Park, Crewe CW1 3TJ. Just round the corner from Bentley Motors.</p>
+        <p>Monday to Friday 6am to 8pm. Weekend sessions on Saturday and Sunday mornings.</p>
+        <p><a href="https://maps.app.goo.gl/4wMR4emyQE9tiooz6" target="_blank" rel="noopener">Get directions</a> &nbsp;·&nbsp; 07545 758279</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="enlist" id="enlist">
+  <div class="wrap">
+    <h2>Sign up for duty</h2>
+    <p class="lead">Book a meeting with a coach. Come and see the gym, tell us what you're after and we'll show you the best way in. No experience needed, no obligation.</p>
+    <div class="grid">
+      <div class="tagbox">
+        <div class="chain"></div>
+        <div class="tag" id="tag">CWone squad<span class="nm" id="tagname">Your name here</span>Crewe CW1<br>Status: recruit</div>
+        <p>Type your name and we'll press your tag.</p>
+      </div>
+      <div class="formbox">
+        <h3>Your enlistment papers</h3>
+        <p class="sub">Takes about 30 seconds.</p>
+        <div data-gymgrow-form="cwone-performance-centre-discovery-meeting"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <img src="https://cdn.prod.website-files.com/66e20568b7917f40e0e6271a/66e4984bfb153b22bf33f246_CWONE%20logo_nav%20bar.webp" alt="CWone">
+      <p>Strength and conditioning in Crewe. No one left behind.</p>
+    </div>
+    <div>
+      <h4>Find us</h4>
+      <ul>
+        <li>Unit 1 to 3, Underwood Lane Business Park, Crewe CW1 3TJ</li>
+        <li><a href="tel:+447545758279">07545 758279</a></li>
+        <li><a href="https://www.instagram.com/cwone__performance_centre" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/cw1crossfit/" target="_blank" rel="noopener">Facebook</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Opening hours</h4>
+      <ul>
+        <li>Monday to Friday: 6am to 8pm</li>
+        <li>Saturday: 8am to 11am</li>
+        <li>Sunday: 10am to 11:30am</li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky"><a class="btn" href="#enlist">Book a meeting with a coach</a></div>
+
+<script src="https://revenueos.gymgrow.ai/embed.js" async></script>
+<script>
+{
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const io=new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}},{threshold:.35});
+  document.querySelectorAll('.obj,.fade,#tag').forEach(el=>io.observe(el));
+
+  const lines=['Carry all the shopping in one trip','Get up off the floor without a noise','Pick up the grandkids and swing them round','Keep up on the family walk','Win the parents race at sports day','Carry the sofa when your mate moves house'];
+  const swap=document.getElementById('swap');let i=0;
+  if(!reduce)setInterval(()=>{i=(i+1)%lines.length;const s=document.createElement('span');s.textContent=lines[i];swap.replaceChildren(s)},2600);
+
+  const nm=document.getElementById('tagname');
+  document.addEventListener('input',e=>{
+    const t=e.target;if(!t||!t.matches)return;
+    const key=((t.name||'')+(t.id||'')+(t.placeholder||'')+(t.getAttribute('aria-label')||'')+(t.autocomplete||'')).toLowerCase();
+    if(/name/.test(key)&&!/user/.test(key)){const v=t.value.trim();nm.textContent=v?v.slice(0,22):'Your name here'}
+  },true);
+
+  const sticky=document.getElementById('sticky'),enlist=document.getElementById('enlist');
+  const onScroll=()=>{const r=enlist.getBoundingClientRect();sticky.classList.toggle('on',scrollY>500&&r.top>innerHeight*.6)};
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+}
+</script>
+</body>
+</html>
