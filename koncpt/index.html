@@ -26,7 +26,8 @@ p{margin:0 0 14px;max-width:58ch}
 .ln{fill:none;stroke:currentColor;stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round}.ln .fill{fill:currentColor}
 .draw svg{filter:url(#rough);overflow:visible}
 .qd{color:var(--ox);height:340px;max-width:200px;margin-top:30px}.qd svg{width:100%;height:100%}
-.walker svg,.bed svg,.bike svg{width:100%;height:auto}
+.walker{aspect-ratio:104/266}.bed{aspect-ratio:274/122}.bike{position:relative;aspect-ratio:270/190}
+.walker svg,.bed svg,.bike svg{position:absolute;inset:0;width:100%;height:100%}
 
 /* top bar */
 .top{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:12px max(5vw,20px);color:var(--cream);transition:background .3s}
@@ -106,7 +107,7 @@ details p{padding-bottom:16px;color:#4b3a37}
 .end{background:var(--ox);color:var(--cream);padding:110px 0 60px;position:relative;overflow:hidden}
 .end .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:60px;align-items:center}
 .end p{color:#e3dccb;font-size:19px}
-.end .bike{color:var(--cream);width:min(380px,90%);margin-top:30px}
+.end .bike{color:var(--cream);width:min(300px,80%);margin-top:40px}
 .end .checkout{justify-self:end;width:100%}
 footer{background:var(--ox);color:#bfae9e;border-top:1px solid #4a2128;padding:28px 0;font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center}
@@ -154,7 +155,7 @@ footer a{color:var(--cream)}
     </div>
     <div class="archbox">
       <div class="arch"><img src="img/plaster-room.jpg" alt="Inside KONCPT while it's being built: plaster walls and linen lamps"></div>
-      <div class="walker draw"><svg viewBox="50 18 104 266" aria-hidden="true"><use href="#fig-walk"/></svg></div>
+      <div class="walker draw"><svg aria-hidden="true"><use width="100%" height="100%" href="#fig-walk"/></svg></div>
     </div>
   </div>
 </section>
@@ -178,13 +179,13 @@ footer a{color:var(--cream)}
       <h2>Only six people in each class</h2>
       <p>So your instructor can watch you and help you. Your first class is for beginners, and we'll show you how the reformer works before you start.</p>
     </div>
-    <div class="bed draw" id="bed"><svg viewBox="14 80 274 122" aria-hidden="true"><use href="#fig-reformer"/></svg></div>
+    <div class="bed draw" id="bed"><svg aria-hidden="true"><use width="100%" height="100%" href="#fig-reformer"/></svg></div>
   </div>
 </section>
 
 <section class="weeks" aria-label="Your first 28 days"><div class="wrap weeks-grid">
-<div class="stage draw"><div class="stage-arch"><div class="pose on" data-i="0"><svg viewBox="14 80 274 122" aria-hidden="true"><use href="#fig-reformer"/></svg></div><div class="pose" data-i="1"><svg viewBox="40 18 240 266" aria-hidden="true"><use href="#fig-chat"/></svg></div><div class="pose" data-i="2"><svg viewBox="56 -20 96 304" aria-hidden="true"><use href="#fig-stretch"/></svg></div><div class="pose" data-i="3"><svg viewBox="50 18 104 266" aria-hidden="true"><use href="#fig-walk"/></svg></div></div></div>
-<div class="wks"><div class="wk" data-i="0"><div class="mini draw"><svg viewBox="14 80 274 122" aria-hidden="true"><use href="#fig-reformer"/></svg></div><h2>Week 1: you learn how the reformer works</h2><p>Classes are small and calm, and your instructor learns your name. Everyone in your first class is new too, so nobody's watching you.</p><p class="feel">You'll leave thinking, that wasn't scary at all.</p></div><div class="wk" data-i="1"><div class="mini draw"><svg viewBox="40 18 240 266" aria-hidden="true"><use href="#fig-chat"/></svg></div><h2>Week 2: you start to know people</h2><p>You'll see the same faces at the same class times each week. Some will stay for a coffee afterwards.</p><p class="feel">You'll have someone to say hello to when you walk in.</p></div><div class="wk" data-i="2"><div class="mini draw"><svg viewBox="56 -20 96 304" aria-hidden="true"><use href="#fig-stretch"/></svg></div><h2>Week 3: you feel stronger</h2><p>Pilates works the deep muscles in your tummy and back. Standing up straight, carrying the shopping or lifting your kids starts to feel a bit easier.</p><p class="feel">And you won't feel wrecked the next day.</p></div><div class="wk" data-i="3"><div class="mini draw"><svg viewBox="50 18 104 266" aria-hidden="true"><use href="#fig-walk"/></svg></div><h2>Week 4: you look forward to it</h2><p>A couple of classes a week that are just for you. Put your phone away and forget your to do list for a while.</p></div></div></div></section>
+<div class="stage draw"><div class="stage-arch"><div class="pose on" data-i="0"><svg aria-hidden="true"><use width="100%" height="100%" href="#fig-reformer"/></svg></div><div class="pose" data-i="1"><svg aria-hidden="true"><use width="100%" height="100%" href="#fig-chat"/></svg></div><div class="pose" data-i="2"><svg aria-hidden="true"><use width="100%" height="100%" href="#fig-stretch"/></svg></div><div class="pose" data-i="3"><svg aria-hidden="true"><use width="100%" height="100%" href="#fig-walk"/></svg></div></div></div>
+<div class="wks"><div class="wk" data-i="0"><div class="mini draw"><svg aria-hidden="true"><use width="100%" height="100%" href="#fig-reformer"/></svg></div><h2>Week 1: you learn how the reformer works</h2><p>Classes are small and calm, and your instructor learns your name. Everyone in your first class is new too, so nobody's watching you.</p><p class="feel">You'll leave thinking, that wasn't scary at all.</p></div><div class="wk" data-i="1"><div class="mini draw"><svg aria-hidden="true"><use width="100%" height="100%" href="#fig-chat"/></svg></div><h2>Week 2: you start to know people</h2><p>You'll see the same faces at the same class times each week. Some will stay for a coffee afterwards.</p><p class="feel">You'll have someone to say hello to when you walk in.</p></div><div class="wk" data-i="2"><div class="mini draw"><svg aria-hidden="true"><use width="100%" height="100%" href="#fig-stretch"/></svg></div><h2>Week 3: you feel stronger</h2><p>Pilates works the deep muscles in your tummy and back. Standing up straight, carrying the shopping or lifting your kids starts to feel a bit easier.</p><p class="feel">And you won't feel wrecked the next day.</p></div><div class="wk" data-i="3"><div class="mini draw"><svg aria-hidden="true"><use width="100%" height="100%" href="#fig-walk"/></svg></div><h2>Week 4: you look forward to it</h2><p>A couple of classes a week that are just for you. Put your phone away and forget your to do list for a while.</p></div></div></div></section>
 
 <section class="words">
   <div class="wrap">
@@ -202,7 +203,7 @@ footer a{color:var(--cream)}
   <div class="wrap">
     <div>
       <h2>Questions people ask before their first class</h2>
-      <div class="draw qd"><svg viewBox="60 18 84 266" aria-hidden="true"><use href="#fig-preg"/></svg></div>
+      <div class="draw qd"><svg aria-hidden="true"><use width="100%" height="100%" href="#fig-preg"/></svg></div>
     </div>
     <div>
       <details open><summary>I've never been on a reformer</summary><p>Perfect, most people haven't. Your first class is a beginners class where we take you through the machine step by step. With only six people in a class, your instructor can help you the whole way through.</p></details>
@@ -218,7 +219,7 @@ footer a{color:var(--cream)}
     <div>
       <h2>We open on 2 January. Book your first 28 days now.</h2>
       <p style="margin-top:18px">KONCPT is a Pilates studio in Ulverston, with only six people in each class.</p>
-      <div class="bike draw"><svg viewBox="20 130 270 190" aria-hidden="true"><use href="#fig-bike"/></svg></div>
+      <div class="bike draw"><svg aria-hidden="true"><use width="100%" height="100%" href="#fig-bike"/></svg></div>
     </div>
     <div class="checkout">
       <h3>Your first 28 days</h3>
