@@ -15,7 +15,7 @@
    and ends calm at the booking form. Brand feel borrowed: Soho Farmhouse. Type: lululemon-style grotesk. */
 :root{
   --warm:#1E1712;--warm2:#2A2018;--timber:#A8744A;--chalk:#F4F1EC;--paper:#FBFAF7;
-  --blue:#2F78B0;--blue-l:#3F8CC4;--deep:#0F2230;--ink:#14191D;--soft:#5A6168;
+  --blue:#2F78B0;--blue-l:#3F8CC4;--deep:#12304A;--ink:#14191D;--soft:#5A6168;
   --display:"Hanken Grotesk",system-ui,sans-serif;--body:Inter,system-ui,sans-serif;
 }
 *{box-sizing:border-box;min-width:0}
@@ -34,7 +34,7 @@ h3{font-size:clamp(22px,2.2vw,28px);letter-spacing:-.02em;line-height:1.15}
 
 /* nav */
 nav{position:absolute;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:20px max(5vw,20px)}
-nav img{height:56px;width:auto}
+nav img{height:76px;width:auto}
 nav .btn{padding:14px 20px;font-size:15px}
 
 /* hero */
@@ -50,7 +50,7 @@ nav .btn{padding:14px 20px;font-size:15px}
 .week h2{max-width:14ch}
 .week .intro{max-width:560px;color:#CBB9A7;margin:20px 0 0}
 .days{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);margin-top:clamp(48px,7vw,96px);align-items:start}
-.day{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:18px;padding:26px 0;border-top:1px solid rgba(255,255,255,.14)}
+.day{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:18px;padding:26px 0;border-top:1px solid rgba(255,255,255,.14)}
 .day:last-child{border-bottom:1px solid rgba(255,255,255,.14)}
 .day time{font:600 22px/1.2 var(--display);color:var(--timber);white-space:nowrap}
 .day h3{color:#fff}
@@ -77,7 +77,7 @@ nav .btn{padding:14px 20px;font-size:15px}
 
 /* cool: stay */
 .stay{background:var(--deep);color:#EAF2F7;padding:clamp(80px,12vw,170px) 0 0;overflow:hidden}
-.quote{font:600 clamp(32px,5vw,68px)/1.08 var(--display);letter-spacing:-.03em;max-width:18ch;margin:0;color:#fff;text-wrap:balance}
+.quote{font:600 clamp(34px,6vw,92px)/1.04 var(--display);letter-spacing:-.035em;max-width:20ch;margin:0;color:#fff;text-wrap:balance}
 .quote::before{content:"\201C";color:var(--blue-l)}
 .quote::after{content:"\201D";color:var(--blue-l)}
 .who{margin:22px 0 0;color:#9FB6C6}
@@ -108,7 +108,7 @@ nav .btn{padding:14px 20px;font-size:15px}
 .book li span{color:var(--soft)}
 .where{margin-top:28px;padding:22px;border-radius:16px;background:var(--chalk);color:var(--ink)}
 .where a{color:var(--blue)}
-.form{background:#fff;border:1px solid #E3E0DA;border-radius:20px;padding:clamp(16px,2.5vw,32px);min-height:520px}
+.form{background:#141619;border-radius:20px;padding:clamp(12px,2vw,24px);min-height:420px}
 
 footer{background:var(--deep);color:#B7C7D2;padding:64px 0 120px;font-size:15px}
 footer .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
@@ -134,7 +134,7 @@ footer a{color:#DCE8F0}
   .wide img{aspect-ratio:4/3}
   footer .wrap{grid-template-columns:minmax(0,1fr)}
   .sticky{display:block}
-  nav img{height:44px}
+  nav img{height:56px}
   nav .btn{display:none}
 }
 @media (prefers-reduced-motion:reduce){
@@ -189,7 +189,7 @@ footer a{color:#DCE8F0}
   <div class="pin">
     <div class="pics">
       <img src="https://static.wixstatic.com/media/fceb57_1aa6aa45140a40d1810764e4b7bab000~mv2.jpg/v1/fill/w_1400,h_1800,al_c,q_80,enc_auto/run.jpg" alt="Two members running along a tree lined lane" loading="lazy">
-      <img class="to" src="https://static.wixstatic.com/media/fceb57_96899fb6d6be4042bbf507f4f79fd186~mv2.png/v1/fill/w_1400,h_1800,al_c,q_85,enc_auto/water.jpg" alt="The reservoir next to Imber Court from the air" loading="lazy">
+      <img class="to" src="https://static.wixstatic.com/media/fceb57_96899fb6d6be4042bbf507f4f79fd186~mv2.png" alt="The reservoir next to Imber Court from the air" loading="lazy">
     </div>
     <div class="txt">
       <h2>Rest well.</h2>
@@ -290,9 +290,9 @@ footer a{color:#DCE8F0}
     ups.forEach(el => io.observe(el));
   } else ups.forEach(el => el.classList.add('in'));
 
-  // The cool down: warm (#1E1712) to deep Esher blue (#0F2230) as you scroll, photo crossfades, lines light up
+  // The cool down: warm (#1E1712) to deep Esher blue (#12304A) as you scroll, photo crossfades, lines light up
   const cool = document.getElementById('cool'), pin = cool.querySelector('.pin'), lines = cool.querySelectorAll('.lines span');
-  const a = [30, 23, 18], b = [15, 34, 48];
+  const a = [30, 23, 18], b = [18, 48, 74];
   const tick = () => {
     const r = cool.getBoundingClientRect(), span = cool.offsetHeight - innerHeight;
     const p = Math.min(1, Math.max(0, -r.top / (span || 1)));
