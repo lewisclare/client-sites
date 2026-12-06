@@ -62,7 +62,7 @@ p{margin:0 0 1em}
 /* trail */
 .trail-zone{position:relative}
 #trail{position:absolute;left:0;top:0;width:100%;pointer-events:none;z-index:1;overflow:visible}
-#trail .dots{fill:none;stroke:var(--moss);stroke-width:4;stroke-linecap:round;stroke-dasharray:0 15}
+#trail .dots{fill:none;stroke:var(--moss);stroke-opacity:.6;stroke-width:4;stroke-linecap:round;stroke-dasharray:0 15}
 #trail .runner{fill:var(--lime);stroke:var(--forest);stroke-width:3}
 .stop{position:relative;z-index:2;padding:120px 0}
 .stop .wrap{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
@@ -151,6 +151,7 @@ footer ul{list-style:none;padding:0;margin:0;line-height:2}
 @media (max-width:900px){.sticky{display:block}}
 .sticky.hide{opacity:0;pointer-events:none;transition:opacity .3s}
 
+@media (max-width:900px){#trail{display:none}}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 </style>
 </head>
