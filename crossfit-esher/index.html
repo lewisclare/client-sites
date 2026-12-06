@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>CrossFit Esher | The gym that looks after you</title>
+<meta name="description" content="Coached CrossFit and HYROX for busy adults in Esher, with hot and cold rooms and a physio on site. Family run at Imber Court since 2013. Book a meeting with a coach.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Big idea: the page is one of their sessions. It opens warm (timber walls, effort),
+   cools to Esher blue at the recovery part (hot and cold rooms, physio, the reservoir next door)
+   and ends calm at the booking form. Brand feel borrowed: Soho Farmhouse. Type: lululemon-style grotesk. */
+:root{
+  --warm:#1E1712;--warm2:#2A2018;--timber:#A8744A;--chalk:#F4F1EC;--paper:#FBFAF7;
+  --blue:#2F78B0;--blue-l:#3F8CC4;--deep:#0F2230;--ink:#14191D;--soft:#5A6168;
+  --display:"Hanken Grotesk",system-ui,sans-serif;--body:Inter,system-ui,sans-serif;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.6 var(--body);color:var(--ink);background:var(--paper);overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.03em;line-height:1.02;margin:0;text-wrap:balance}
+h1{font-size:clamp(44px,7.4vw,104px)}
+h2{font-size:clamp(36px,5.2vw,72px)}
+h3{font-size:clamp(22px,2.2vw,28px);letter-spacing:-.02em;line-height:1.15}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,20px)}
+.btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font:600 17px/1 var(--body);padding:18px 26px;border-radius:16px;transition:background .2s,transform .2s}
+.btn:hover{background:var(--blue-l);transform:translateY(-1px)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+
+/* nav */
+nav{position:absolute;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:20px max(5vw,20px)}
+nav img{height:56px;width:auto}
+nav .btn{padding:14px 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;background:var(--warm)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,23,18,.35) 0%,rgba(30,23,18,.1) 35%,rgba(30,23,18,.82) 100%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:clamp(48px,9vh,110px)}
+.hero h1{max-width:11ch}
+.hero p{max-width:560px;font-size:clamp(17px,1.5vw,20px);color:#F1E8DE;margin:22px 0 30px}
+
+/* warm: your week */
+.week{background:var(--warm);color:#F3EBE2;padding:clamp(80px,12vw,160px) 0}
+.week h2{max-width:14ch}
+.week .intro{max-width:560px;color:#CBB9A7;margin:20px 0 0}
+.days{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);margin-top:clamp(48px,7vw,96px);align-items:start}
+.day{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:18px;padding:26px 0;border-top:1px solid rgba(255,255,255,.14)}
+.day:last-child{border-bottom:1px solid rgba(255,255,255,.14)}
+.day time{font:600 22px/1.2 var(--display);color:var(--timber);white-space:nowrap}
+.day h3{color:#fff}
+.day p{margin:6px 0 0;color:#CBB9A7}
+.stack{position:relative}
+.stack img{width:100%;object-fit:cover;border-radius:6px}
+.stack .a{aspect-ratio:4/5}
+.stack .b{position:absolute;width:52%;aspect-ratio:1;right:-9%;bottom:-12%;border:8px solid var(--warm)}
+.wide{margin-top:clamp(80px,10vw,140px);position:relative}
+.wide img{width:100%;aspect-ratio:21/9;object-fit:cover;border-radius:6px}
+.wide p{position:absolute;left:clamp(16px,3vw,40px);bottom:clamp(16px,3vw,36px);margin:0;font:600 clamp(22px,3vw,40px)/1.1 var(--display);letter-spacing:-.02em;color:#fff;max-width:16ch;text-shadow:0 2px 24px rgba(0,0,0,.45)}
+
+/* signature: the cool down */
+.cool{position:relative;height:260vh;background:var(--warm)}
+.cool .pin{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:center;background:var(--bg,var(--warm));color:#fff}
+.cool .pics{position:relative;height:100%}
+.cool .pics img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cool .pics .to{opacity:var(--p,0)}
+.cool .txt{padding:0 max(5vw,20px) 0 clamp(28px,5vw,80px)}
+.cool h2{font-size:clamp(44px,6vw,88px)}
+.cool .lines{margin-top:28px;display:grid;gap:14px;font-size:clamp(17px,1.4vw,20px);color:#E3EEF5}
+.cool .lines span{opacity:.25;transition:opacity .5s}
+.cool .lines span.on{opacity:1}
+
+/* cool: stay */
+.stay{background:var(--deep);color:#EAF2F7;padding:clamp(80px,12vw,170px) 0 0;overflow:hidden}
+.quote{font:600 clamp(32px,5vw,68px)/1.08 var(--display);letter-spacing:-.03em;max-width:18ch;margin:0;color:#fff;text-wrap:balance}
+.quote::before{content:"\201C";color:var(--blue-l)}
+.quote::after{content:"\201D";color:var(--blue-l)}
+.who{margin:22px 0 0;color:#9FB6C6}
+.staygrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:end;margin-top:clamp(64px,9vw,120px)}
+.staygrid img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px 6px 0 0}
+.staygrid .copy{padding-bottom:clamp(48px,7vw,100px)}
+.staygrid .copy p{color:#C4D4DF;max-width:46ch}
+.big{font:600 clamp(64px,9vw,128px)/.9 var(--display);letter-spacing:-.04em;color:var(--blue-l);margin:0 0 10px}
+
+/* team */
+.team{background:var(--chalk);padding:clamp(80px,11vw,150px) 0}
+.team .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(32px,6vw,96px);align-items:center}
+.team img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px}
+.team p{color:var(--soft);max-width:48ch}
+.names{font:600 22px/1.5 var(--display);color:var(--ink);letter-spacing:-.01em}
+.marks{display:flex;gap:28px;align-items:center;margin-top:28px;flex-wrap:wrap}
+.marks img{height:72px;width:auto;border-radius:6px}
+.marks span{font-size:15px;color:var(--soft);max-width:24ch}
+
+/* book */
+.book{background:var(--paper);padding:clamp(80px,11vw,150px) 0}
+.book .row{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,96px);align-items:start}
+.book .lead{color:var(--soft);max-width:44ch;margin:22px 0 32px}
+.book ol{margin:0;padding:0;list-style:none;counter-reset:s}
+.book li{counter-increment:s;padding:18px 0 18px 52px;position:relative;border-top:1px solid #E3E0DA}
+.book li::before{content:counter(s);position:absolute;left:0;top:16px;width:34px;height:34px;border-radius:10px;background:var(--deep);color:#fff;font:600 16px/34px var(--display);text-align:center}
+.book li b{display:block;font-weight:600}
+.book li span{color:var(--soft)}
+.where{margin-top:28px;padding:22px;border-radius:16px;background:var(--chalk);color:var(--ink)}
+.where a{color:var(--blue)}
+.form{background:#fff;border:1px solid #E3E0DA;border-radius:20px;padding:clamp(16px,2.5vw,32px);min-height:520px}
+
+footer{background:var(--deep);color:#B7C7D2;padding:64px 0 120px;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+footer img{height:64px;width:auto;margin-bottom:12px}
+footer h4{color:#fff;font:600 17px var(--display);margin:0 0 10px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+footer a{color:#DCE8F0}
+
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;display:none;transform:translateY(140%);transition:transform .35s}
+.sticky.show{transform:none}
+.sticky .btn{display:block;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+
+.up{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+.up.in{opacity:1;transform:none}
+
+@media (max-width:860px){
+  .days,.staygrid,.team .row,.book .row{grid-template-columns:minmax(0,1fr)}
+  .stack .b{right:-4%;bottom:-8%}
+  .cool{height:220vh}
+  .cool .pin{grid-template-columns:minmax(0,1fr);grid-template-rows:48svh auto;align-items:start}
+  .cool .txt{padding:28px 20px}
+  .cool h2{font-size:clamp(38px,10vw,56px)}
+  .wide img{aspect-ratio:4/3}
+  footer .wrap{grid-template-columns:minmax(0,1fr)}
+  .sticky{display:block}
+  nav img{height:44px}
+  nav .btn{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  .up{opacity:1;transform:none;transition:none}
+  .cool{height:auto}.cool .pin{position:relative;height:auto;min-height:100svh;--bg:var(--deep)}
+  .cool .pics .to{opacity:1}.cool .lines span{opacity:1}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <img src="https://static.wixstatic.com/media/fceb57_1074623c5e69406caa7d194a85c23c1f~mv2.png" alt="CrossFit Esher">
+  <a class="btn" href="#book">Book a meeting with a coach</a>
+</nav>
+
+<header class="hero">
+  <img src="https://static.wixstatic.com/media/fceb57_d391b694d21544e0bfad92ddb3981844~mv2.jpg/v1/fill/w_2400,h_1350,al_c,q_80,enc_auto/class.jpg" alt="A packed CrossFit Esher class, arms overhead, in the timber clad gym" fetchpriority="high">
+  <div class="wrap">
+    <h1>The gym that looks after you.</h1>
+    <p>Train well, rest well, live well. Coached CrossFit and HYROX for busy adults in Esher, with hot and cold rooms and a physio on site.</p>
+    <a class="btn" href="#book">Book a meeting with a coach</a>
+  </div>
+</header>
+
+<section class="week">
+  <div class="wrap">
+    <h2 class="up">Train well, at a time that fits your life.</h2>
+    <p class="intro up">Every class is coached and planned before you walk in. You turn up, a coach shows you what to do and scales it to you, whatever your fitness is today.</p>
+    <div class="days">
+      <div>
+        <div class="day up"><time>6am</time><div><h3>Before work</h3><p>CrossFit with the early crew, finished before your first meeting.</p></div></div>
+        <div class="day up"><time>9:30am</time><div><h3>Our busiest class</h3><p>The 9:30 regulars. Come once and you'll see why it fills up.</p></div></div>
+        <div class="day up"><time>Thursday</time><div><h3>Turf Games day</h3><p>We're an official Turf Games gym, and Thursday 9:30 is the team workout everyone talks about.</p></div></div>
+        <div class="day up"><time>Evenings</time><div><h3>HYROX, barbell and gymnastics</h3><p>Classes until 8pm Monday to Thursday, for when the day job's done.</p></div></div>
+        <div class="day up"><time>Weekends</time><div><h3>A slower start</h3><p>8am to midday on Saturday and Sunday, then the rest of the weekend is yours.</p></div></div>
+      </div>
+      <div class="stack up">
+        <img class="a" src="https://static.wixstatic.com/media/fceb57_911a084d7aba4ad094bf184bfe3684a1~mv2.jpg/v1/fill/w_1100,h_1375,al_c,q_80,enc_auto/erg.jpg" alt="A member grinning on the ski erg" loading="lazy">
+        <img class="b" src="https://static.wixstatic.com/media/fceb57_39a82f5350b84b708eb6a55532c1b8df~mv2.jpg/v1/fill/w_700,h_700,al_c,q_80,enc_auto/turf.jpg" alt="Two members doing handstands on the outdoor turf" loading="lazy">
+      </div>
+    </div>
+    <div class="wide up">
+      <img src="https://static.wixstatic.com/media/fceb57_d3a85a7f11244b768796b6f45da29c00~mv2.jpg/v1/fill/w_2200,h_943,al_c,q_80,enc_auto/gym.jpg" alt="Members lifting barbells inside the gym at Imber Court" loading="lazy">
+      <p>Indoors, outdoors, and plenty of free parking.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cool" id="cool">
+  <div class="pin">
+    <div class="pics">
+      <img src="https://static.wixstatic.com/media/fceb57_1aa6aa45140a40d1810764e4b7bab000~mv2.jpg/v1/fill/w_1400,h_1800,al_c,q_80,enc_auto/run.jpg" alt="Two members running along a tree lined lane" loading="lazy">
+      <img class="to" src="https://static.wixstatic.com/media/fceb57_96899fb6d6be4042bbf507f4f79fd186~mv2.png/v1/fill/w_1400,h_1800,al_c,q_85,enc_auto/water.jpg" alt="The reservoir next to Imber Court from the air" loading="lazy">
+    </div>
+    <div class="txt">
+      <h2>Rest well.</h2>
+      <div class="lines">
+        <span>Hot and cold recovery rooms, a few steps from the rig.</span>
+        <span>A physio on site, so a niggle gets looked at before it stops you.</span>
+        <span>Coaches who know your name, your goals and your knees.</span>
+        <span>And the water next door, for a quiet minute after.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="stay">
+  <div class="wrap">
+    <p class="quote up">I literally count the days or hours until my next session.</p>
+    <p class="who up">A CrossFit Esher member, on finishing the 28 day start</p>
+    <div class="staygrid">
+      <img class="up" src="https://static.wixstatic.com/media/fceb57_1acc7307a8054084956fdab8c0366148~mv2.jpg/v1/fill/w_1100,h_1375,al_c,q_80,enc_auto/laugh.jpg" alt="Two members laughing together mid session" loading="lazy">
+      <div class="copy up">
+        <h2>Live well.</h2>
+        <p style="margin-top:22px">Most of our members are 35 to 55, with jobs, kids and knees that have done a few miles. They come for the strength and fitness. They stay for the people.</p>
+        <p class="big" style="margin-top:40px">33 months</p>
+        <p>is how long the average member stays with us (November 2026). That's the bit we're proudest of.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="team">
+  <div class="wrap row">
+    <img class="up" src="https://static.wixstatic.com/media/fceb57_55e38e6ed9ad4c278d94b3ce9c9d58bc~mv2.jpg/v1/fill/w_1000,h_1250,al_c,q_80,enc_auto/coach.jpg" alt="A coach working one to one with a member" loading="lazy">
+    <div class="up">
+      <h2>Family run since 2013.</h2>
+      <p style="margin-top:22px">Lizzie opened CrossFit Esher at Imber Court in November 2013, and it's still family run today. The coaching team look after every class, every member and every scaled rep.</p>
+      <p class="names">Nina, Callum, Mark, Adam, Megan and Laura</p>
+      <div class="marks">
+        <img src="https://static.wixstatic.com/media/fceb57_9328366e96c74d349918d460a511b07f~mv2.jpg/v1/fill/w_200,h_200,al_c,q_85,enc_auto/turf.jpg" alt="Turf Games official gym" loading="lazy">
+        <span>A CrossFit affiliate, a HYROX training club and an official Turf Games gym.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="book" id="book">
+  <div class="wrap row">
+    <div>
+      <h2 class="up">Start with a chat, not a class.</h2>
+      <p class="lead up">Book a meeting with a coach at the gym. No pressure and no kit needed, just a look round and a proper conversation about what you want.</p>
+      <ol class="up">
+        <li><b>Pick a time</b><span>It takes a minute.</span></li>
+        <li><b>Meet a coach at Imber Court</b><span>Tell us about your goals, your week and any injuries.</span></li>
+        <li><b>Start your 28 days</b><span>Two coached classes a week to settle in, with a check in along the way.</span></li>
+      </ol>
+      <div class="where up"><b>Imber Court Sports Club, Ember Lane, Esher KT10 8EG</b><br>Free parking on site. <a href="https://www.google.com/maps/search/?api=1&query=CrossFit+Esher+Imber+Court" target="_blank" rel="noopener">Open in Google Maps</a></div>
+    </div>
+    <div class="form up">
+      <div data-gymgrow-form="crossfit-esher-discovery-meeting"></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <img src="https://static.wixstatic.com/media/fceb57_1074623c5e69406caa7d194a85c23c1f~mv2.png" alt="CrossFit Esher">
+      <p>The gym that looks after you.</p>
+    </div>
+    <div>
+      <h4>Find us</h4>
+      <ul>
+        <li>Imber Court Sports Club, Ember Lane, Esher KT10 8EG</li>
+        <li><a href="tel:07944363735">07944 363735</a></li>
+        <li><a href="mailto:info@crossfitesher.co.uk">info@crossfitesher.co.uk</a></li>
+        <li><a href="https://www.instagram.com/crossfitesher/" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Opening hours</h4>
+      <ul>
+        <li>Monday to Thursday: 6am to 8pm</li>
+        <li>Friday: 6am to 1:30pm</li>
+        <li>Saturday and Sunday: 8am to midday</li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky"><a class="btn" href="#book">Book a meeting with a coach</a></div>
+
+<script src="https://revenueos.gymgrow.ai/embed.js" async></script>
+<script>
+{
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const ups = document.querySelectorAll('.up');
+  if (!reduce && 'IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .15 });
+    ups.forEach(el => io.observe(el));
+  } else ups.forEach(el => el.classList.add('in'));
+
+  // The cool down: warm (#1E1712) to deep Esher blue (#0F2230) as you scroll, photo crossfades, lines light up
+  const cool = document.getElementById('cool'), pin = cool.querySelector('.pin'), lines = cool.querySelectorAll('.lines span');
+  const a = [30, 23, 18], b = [15, 34, 48];
+  const tick = () => {
+    const r = cool.getBoundingClientRect(), span = cool.offsetHeight - innerHeight;
+    const p = Math.min(1, Math.max(0, -r.top / (span || 1)));
+    const c = a.map((v, i) => Math.round(v + (b[i] - v) * p));
+    pin.style.setProperty('--bg', `rgb(${c.join(',')})`);
+    pin.style.setProperty('--p', Math.min(1, Math.max(0, (p - .15) / .6)).toFixed(3));
+    lines.forEach((l, i) => l.classList.toggle('on', p > .12 + i * .2));
+  };
+  if (!reduce) { addEventListener('scroll', tick, { passive: true }); addEventListener('resize', tick); tick(); }
+
+  // Sticky booking bar on phones: show after the hero, hide at the form
+  const sticky = document.getElementById('sticky'), hero = document.querySelector('.hero'), book = document.getElementById('book');
+  let pastHero = false, atBook = false;
+  const upd = () => sticky.classList.toggle('show', pastHero && !atBook);
+  new IntersectionObserver(([e]) => { pastHero = !e.isIntersecting; upd(); }).observe(hero);
+  new IntersectionObserver(([e]) => { atBook = e.isIntersecting; upd(); }).observe(book);
+}
+</script>
+</body>
+</html>
