@@ -28,7 +28,7 @@ p{margin:0 0 1em}
 .wrap{max-width:1200px;margin:0 auto;padding:0 28px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;background:var(--black);color:var(--paper);font:500 1rem/1 var(--body);letter-spacing:.02em;padding:1.1em 1.6em;border-radius:14px;text-decoration:none;border:0;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease}
 .btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.18)}
-.dark .btn,.top.solid .btn,.form .btn{background:var(--bone);color:var(--black)}
+.dark .btn,.top .btn,.form .btn{background:var(--bone);color:var(--black)}
 .btn:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--timber);outline-offset:3px}
 
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
@@ -37,24 +37,25 @@ p{margin:0 0 1em}
 /* header */
 .top{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:14px 28px;transition:background .3s ease}
 .top.solid{background:rgba(14,14,13,.94);backdrop-filter:blur(8px)}
-.top .brand .w{display:none}.top.solid .brand .b{display:none}.top.solid .brand .w{display:block}
-.top .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--black);font:400 1.05rem/1 var(--display);letter-spacing:.2em;text-transform:uppercase}
+.top .brand .b{display:none}
+.top .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--bone);font:400 1.05rem/1 var(--display);letter-spacing:.2em;text-transform:uppercase}
 .top.solid .brand{color:var(--bone)}
 .top .brand img{width:38px}
 .top .btn{padding:.8em 1.15em;font-size:.95rem}
 @media(max-width:560px){.top .brand span{display:none}.top .btn{font-size:.88rem}}
 
 /* hero */
-.hero{background:var(--paper);color:var(--black)}
+.hero{position:relative;color:var(--bone);background:#000 url(img/kit-wall-bw.jpg) center/cover}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,14,13,.94) 0%,rgba(14,14,13,.8) 50%,rgba(14,14,13,.5) 100%)}
+.hero .stage{position:relative}
 .stage{min-height:100vh;display:grid;grid-template-columns:minmax(0,500px) minmax(0,440px);justify-content:center;align-items:center;gap:clamp(40px,6vw,88px);max-width:1200px;margin:0 auto;padding:110px 28px 64px}
 .hero h1{font-size:clamp(3.4rem,7.6vw,6.8rem);line-height:.98}
-.hero .sub{font-size:1.2rem;color:var(--soft);max-width:30ch;margin:26px 0 32px}
-.hero .where{font-size:.95rem;color:var(--soft);margin-top:22px}
-.heroimg{width:100%;aspect-ratio:4/5;border-radius:4px;overflow:hidden}
-.heroimg img{width:100%;height:100%;object-fit:cover;object-position:center 35%}
+.hero .sub{font-size:1.2rem;color:#d6d1c6;max-width:30ch;margin:26px 0 32px}
+.hero .where{font-size:.95rem;color:var(--mist);margin-top:22px}
+.herocrest{justify-self:center}.herocrest img{width:min(100%,360px);filter:drop-shadow(0 20px 40px rgba(0,0,0,.6))}
 @media(max-width:860px){
   .stage{grid-template-columns:1fr;gap:32px;min-height:auto;padding:96px 22px 56px}
-  .heroimg{width:100%;max-width:440px;justify-self:start;aspect-ratio:4/4.4}
+  .herocrest{justify-self:start}.herocrest img{width:170px}
   .hero h1{font-size:clamp(2.9rem,13vw,4.2rem)}
   .hero .sub{margin:16px 0 20px;font-size:1.05rem}
 }
@@ -89,18 +90,17 @@ p{margin:0 0 1em}
 @media(max-width:760px){.six .grid{grid-template-columns:1fr}.strip{grid-template-columns:1fr}.strip .photo:first-child{aspect-ratio:1/1}.six{padding:84px 0}}
 
 /* club */
-.club{position:relative;color:var(--bone);background:#000 url(img/kit-wall-bw.jpg) center/cover;padding:140px 0}
-.club::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,14,13,.94) 0%,rgba(14,14,13,.82) 50%,rgba(14,14,13,.55) 100%)}
+.club{background:var(--paper);padding:140px 0}
 .club .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:64px;align-items:center}
-.club p{color:#d6d1c6;font-size:1.15rem;max-width:46ch}
+.club p{color:var(--soft);font-size:1.15rem;max-width:46ch}
 .club h2{margin-bottom:24px}
-.dates{list-style:none;margin:36px 0 0;padding:0;border-top:1px solid rgba(238,235,227,.25)}
-.dates li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:16px;padding:18px 0;border-bottom:1px solid rgba(238,235,227,.25)}
+.dates{list-style:none;margin:36px 0 0;padding:0;border-top:1px solid var(--line)}
+.dates li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
 .dates .d{font:var(--dw) 1.5rem/1.1 var(--display);color:var(--timber);white-space:nowrap}
-.dates b{display:block;font-weight:600;color:var(--bone)}
-.dates span{color:var(--mist);font-size:.98rem}
-.crestbig{justify-self:center}.crestbig img{width:min(100%,340px);filter:drop-shadow(0 20px 40px rgba(0,0,0,.6))}
-@media(max-width:860px){.club .wrap{grid-template-columns:1fr}.crestbig{justify-self:start}.crestbig img{width:200px}.club{padding:96px 0}}
+.dates b{display:block;font-weight:600;color:var(--black)}
+.dates span{color:var(--soft);font-size:.98rem}
+.clubimg{justify-self:center;width:min(100%,440px);aspect-ratio:4/5;border-radius:4px;overflow:hidden}.clubimg img{width:100%;height:100%;object-fit:cover;object-position:center 35%}
+@media(max-width:860px){.club .wrap{grid-template-columns:1fr}.clubimg{justify-self:start}.club{padding:96px 0}}
 
 /* book */
 .book{background:var(--paper);padding:120px 0}
@@ -147,7 +147,7 @@ footer a{color:var(--bone)}
   <a class="btn" href="#book">Book a meeting with Tommy</a>
 </header>
 
-<section class="hero" id="hero">
+<section class="hero dark" id="hero">
   <div class="stage">
     <div class="copy">
       <h1>The doors open <span class="amber">at 6.</span></h1>
@@ -155,7 +155,7 @@ footer a{color:var(--bone)}
       <a class="btn" href="#book">Book a meeting with Tommy</a>
       <p class="where">A few minutes from Malton, North Yorkshire</p>
     </div>
-    <div class="heroimg"><img src="img/class-dumbbells.jpg" alt="Members training with dumbbells under the timber roof of the barn"></div>
+    <div class="herocrest"><img src="img/crest-white.png" alt="The Stables Athletics Club crest, established 2026"></div>
   </div>
 </section>
 
@@ -201,7 +201,7 @@ footer a{color:var(--bone)}
   </div>
 </section>
 
-<section class="club dark" id="club">
+<section class="club" id="club">
   <div class="wrap">
     <div class="reveal">
       <h2>Not a gym. <span class="amber">A club.</span></h2>
@@ -211,7 +211,7 @@ footer a{color:var(--bone)}
         <li><span class="d">16 January</span><div><b>Open day</b><span>Anyone can come and have a look around. Bring a friend.</span></div></li>
       </ul>
     </div>
-    <div class="crestbig reveal"><img src="img/crest-white.png" alt="The Stables Athletics Club crest, established 2026" ></div>
+    <div class="clubimg reveal"><img src="img/class-dumbbells.jpg" alt="Members training with dumbbells under the timber roof of the barn"></div>
   </div>
 </section>
 
