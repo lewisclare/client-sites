@@ -14,7 +14,7 @@
    cools to Esher blue at the recovery part (hot and cold rooms, physio, the reservoir next door)
    and ends calm at the booking form. Brand feel borrowed: Soho Farmhouse. Type: lululemon-style grotesk. */
 :root{
-  --warm:#1E1712;--warm2:#2A2018;--timber:#A8744A;--chalk:#F4F1EC;--paper:#FBFAF7;
+  --warm:#151719;--warm2:#1D2023;--timber:#A8744A;--chalk:#F4F1EC;--paper:#FBFAF7;
   --blue:#2F78B0;--blue-l:#3F8CC4;--deep:#12304A;--ink:#14191D;--soft:#5A6168;
   --display:"Hanken Grotesk",system-ui,sans-serif;--body:Inter,system-ui,sans-serif;
 }
@@ -23,6 +23,7 @@ html{scroll-behavior:smooth}
 body{margin:0;font:17px/1.6 var(--body);color:var(--ink);background:var(--paper);overflow-x:clip}
 img{display:block;max-width:100%}
 a{color:inherit}
+img:not([src*="1074623c"]):not([src*="9328366e"]),video{filter:url(#truecol) saturate(.9) contrast(1.05)}
 h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.03em;line-height:1.02;margin:0;text-wrap:balance}
 h1{font-size:clamp(44px,7.4vw,104px)}
 h2{font-size:clamp(36px,5.2vw,72px)}
@@ -46,13 +47,13 @@ nav .btn{padding:14px 20px;font-size:15px}
 .hero p{max-width:560px;font-size:clamp(17px,1.5vw,20px);color:#F1E8DE;margin:22px 0 30px}
 
 /* warm: your week */
-.week{background:var(--warm);color:#F3EBE2;padding:clamp(80px,12vw,160px) 0}
+.week{background:var(--warm);color:#F1F2F3;padding:clamp(80px,12vw,160px) 0}
 .week h2{max-width:14ch}
 .week .intro{max-width:560px;color:#CBB9A7;margin:20px 0 0}
 .days{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);margin-top:clamp(48px,7vw,96px);align-items:start}
 .day{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:18px;padding:26px 0;border-top:1px solid rgba(255,255,255,.14)}
 .day:last-child{border-bottom:1px solid rgba(255,255,255,.14)}
-.day time{font:600 22px/1.2 var(--display);color:var(--timber);white-space:nowrap}
+.day time{font:600 22px/1.2 var(--display);color:#9DB8CF;white-space:nowrap}
 .day h3{color:#fff}
 .day p{margin:6px 0 0;color:#CBB9A7}
 .stack{position:relative}
@@ -132,7 +133,7 @@ footer a{color:#DCE8F0}
   .stack .b{right:4%;bottom:-10%;width:46%;border-width:6px}
   .day{grid-template-columns:minmax(0,1fr);gap:4px;padding:22px 0}
   .day time{font-size:18px}
-  .wide p{position:static;color:#F3EBE2;text-shadow:none;margin-top:16px;font-size:24px}
+  .wide p{position:static;color:#F1F2F3;text-shadow:none;margin-top:16px;font-size:24px}
   .hero::after{background:linear-gradient(180deg,rgba(10,10,10,.6) 0%,rgba(10,10,10,.45) 40%,rgba(10,10,10,.8) 80%)}
   .hero h1{font-size:clamp(42px,12vw,56px)}
   .hero p{font-size:16px;margin:16px 0 24px}
@@ -157,6 +158,7 @@ footer a{color:#DCE8F0}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="truecol" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0.93 0 0 0 0  0 1 0 0 0.005  0 0 1.1 0 0.02  0 0 0 1 0"/></filter></svg>
 
 <nav>
   <img src="https://static.wixstatic.com/media/fceb57_1074623c5e69406caa7d194a85c23c1f~mv2.png" alt="CrossFit Esher">
@@ -312,9 +314,9 @@ footer a{color:#DCE8F0}
   const v = document.getElementById('herovid'), src = v.querySelector('source');
   if (!reduce) { src.src = matchMedia('(max-width:860px)').matches ? src.dataset.sd : src.dataset.hd; v.load(); v.play().catch(() => {}); }
 
-  // The cool down: warm (#1E1712) to deep Esher blue (#12304A) as you scroll, photo crossfades, lines light up
+  // The cool down: graphite (#151719) to deep Esher blue (#12304A) as you scroll, photo crossfades, lines light up
   const cool = document.getElementById('cool'), pin = cool.querySelector('.pin'), lines = cool.querySelectorAll('.lines span');
-  const a = [30, 23, 18], b = [18, 48, 74];
+  const a = [21, 23, 25], b = [18, 48, 74];
   const tick = () => {
     const r = cool.getBoundingClientRect(), span = cool.offsetHeight - innerHeight;
     const p = Math.min(1, Math.max(0, -r.top / (span || 1)));
