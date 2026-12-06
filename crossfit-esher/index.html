@@ -39,7 +39,7 @@ nav .btn{padding:14px 20px;font-size:15px}
 
 /* hero */
 .hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;background:var(--warm)}
-.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+.hero picture{position:absolute;inset:0}.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 35%}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,23,18,.35) 0%,rgba(30,23,18,.1) 35%,rgba(30,23,18,.82) 100%)}
 .hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:clamp(48px,9vh,110px)}
 .hero h1{max-width:11ch}
@@ -99,7 +99,7 @@ nav .btn{padding:14px 20px;font-size:15px}
 
 /* book */
 .book{background:var(--paper);padding:clamp(80px,11vw,150px) 0}
-.book .row{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,96px);align-items:start}
+.book .row{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);grid-template-areas:'intro form' 'steps form';column-gap:clamp(32px,6vw,96px);align-items:start}.book .intro{grid-area:intro}.book .steps{grid-area:steps}.book .form{grid-area:form}
 .book .lead{color:var(--soft);max-width:44ch;margin:22px 0 32px}
 .book ol{margin:0;padding:0;list-style:none;counter-reset:s}
 .book li{counter-increment:s;padding:18px 0 18px 52px;position:relative;border-top:1px solid #E3E0DA}
@@ -126,7 +126,18 @@ footer a{color:#DCE8F0}
 
 @media (max-width:860px){
   .days,.staygrid,.team .row,.book .row{grid-template-columns:minmax(0,1fr)}
-  .stack .b{right:-4%;bottom:-8%}
+  .book .row{grid-template-areas:'intro' 'form' 'steps';row-gap:28px}
+  .book .lead{margin-bottom:0}
+  .stack{margin-bottom:40px}
+  .stack .b{right:4%;bottom:-10%;width:46%;border-width:6px}
+  .day{grid-template-columns:minmax(0,1fr);gap:4px;padding:22px 0}
+  .day time{font-size:18px}
+  .wide p{position:static;color:#F3EBE2;text-shadow:none;margin-top:16px;font-size:24px}
+  .hero::after{background:linear-gradient(180deg,rgba(20,15,12,.75) 0%,rgba(30,23,18,.1) 22%,rgba(30,23,18,.9) 72%)}
+  .hero h1{font-size:clamp(42px,12vw,56px)}
+  .hero p{font-size:16px;margin:16px 0 24px}
+  .hero .wrap{padding-bottom:40px}
+  .btn{width:100%;text-align:center}
   .cool{height:220vh}
   .cool .pin{grid-template-columns:minmax(0,1fr);grid-template-rows:48svh auto;align-items:start}
   .cool .txt{padding:28px 20px}
@@ -134,7 +145,7 @@ footer a{color:#DCE8F0}
   .wide img{aspect-ratio:4/3}
   footer .wrap{grid-template-columns:minmax(0,1fr)}
   .sticky{display:block}
-  nav img{height:56px}
+  nav img{height:64px}
   nav .btn{display:none}
 }
 @media (prefers-reduced-motion:reduce){
@@ -153,7 +164,10 @@ footer a{color:#DCE8F0}
 </nav>
 
 <header class="hero">
-  <img src="https://static.wixstatic.com/media/fceb57_d391b694d21544e0bfad92ddb3981844~mv2.jpg/v1/fill/w_2400,h_1350,al_c,q_80,enc_auto/class.jpg" alt="A packed CrossFit Esher class, arms overhead, in the timber clad gym" fetchpriority="high">
+  <picture>
+    <source media="(max-width:860px)" srcset="https://static.wixstatic.com/media/fceb57_d3a85a7f11244b768796b6f45da29c00~mv2.jpg/v1/fill/w_900,h_1600,al_c,q_80,enc_auto/gym-tall.jpg">
+    <img src="https://static.wixstatic.com/media/fceb57_d391b694d21544e0bfad92ddb3981844~mv2.jpg/v1/fill/w_2400,h_1350,al_c,q_80,enc_auto/class.jpg" alt="A CrossFit Esher class training in the timber clad gym" fetchpriority="high">
+  </picture>
   <div class="wrap">
     <h1>The gym that looks after you.</h1>
     <p>Train well, rest well, live well. Coached CrossFit and HYROX for busy adults in Esher, with hot and cold rooms and a physio on site.</p>
@@ -179,7 +193,10 @@ footer a{color:#DCE8F0}
       </div>
     </div>
     <div class="wide up">
-      <img src="https://static.wixstatic.com/media/fceb57_d3a85a7f11244b768796b6f45da29c00~mv2.jpg/v1/fill/w_2200,h_943,al_c,q_80,enc_auto/gym.jpg" alt="Members lifting barbells inside the gym at Imber Court" loading="lazy">
+      <picture>
+        <source media="(max-width:860px)" srcset="https://static.wixstatic.com/media/fceb57_d391b694d21544e0bfad92ddb3981844~mv2.jpg/v1/fill/w_1000,h_750,al_c,q_80,enc_auto/class.jpg">
+        <img src="https://static.wixstatic.com/media/fceb57_d3a85a7f11244b768796b6f45da29c00~mv2.jpg/v1/fill/w_2200,h_943,al_c,q_80,enc_auto/gym.jpg" alt="Members training together inside the gym at Imber Court" loading="lazy">
+      </picture>
       <p>Indoors, outdoors, and plenty of free parking.</p>
     </div>
   </div>
@@ -236,9 +253,11 @@ footer a{color:#DCE8F0}
 
 <section class="book" id="book">
   <div class="wrap row">
-    <div>
+    <div class="intro">
       <h2 class="up">Start with a chat, not a class.</h2>
       <p class="lead up">Book a meeting with a coach at the gym. No pressure and no kit needed, just a look round and a proper conversation about what you want.</p>
+    </div>
+    <div class="steps">
       <ol class="up">
         <li><b>Pick a time</b><span>It takes a minute.</span></li>
         <li><b>Meet a coach at Imber Court</b><span>Tell us about your goals, your week and any injuries.</span></li>
