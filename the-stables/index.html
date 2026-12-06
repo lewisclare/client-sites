@@ -9,7 +9,7 @@
 <link rel="icon" href="img/crest-black.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital@1&family=EB+Garamond:ital,wght@0,500;1,500&family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,500&family=Marcellus&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital@1&family=Inter:wght@400;500;600;700&display=swap">
 <style>
 :root{
   --black:#0E0E0D;--coal:#1A1918;--bone:#EEEBE3;--paper:#F6F4EE;--soft:#5E5A53;--mist:#B3ADA2;
@@ -46,11 +46,11 @@ p{margin:0 0 1em}
 
 /* hero */
 .hero{background:var(--paper);color:var(--black)}
-.stage{min-height:100vh;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:center;gap:48px;max-width:1200px;margin:0 auto;padding:110px 28px 64px}
+.stage{min-height:100vh;display:grid;grid-template-columns:minmax(0,500px) minmax(0,440px);justify-content:center;align-items:center;gap:clamp(40px,6vw,88px);max-width:1200px;margin:0 auto;padding:110px 28px 64px}
 .hero h1{font-size:clamp(3.4rem,7.6vw,6.8rem);line-height:.98}
 .hero .sub{font-size:1.2rem;color:var(--soft);max-width:30ch;margin:26px 0 32px}
 .hero .where{font-size:.95rem;color:var(--soft);margin-top:22px}
-.heroimg{justify-self:center;width:min(100%,440px);aspect-ratio:4/5;border-radius:4px;overflow:hidden}
+.heroimg{width:100%;aspect-ratio:4/5;border-radius:4px;overflow:hidden}
 .heroimg img{width:100%;height:100%;object-fit:cover;object-position:center 35%}
 @media(max-width:860px){
   .stage{grid-template-columns:1fr;gap:32px;min-height:auto;padding:96px 22px 56px}
@@ -122,15 +122,6 @@ p{margin:0 0 1em}
 .thanks h3{color:var(--bone)}
 @media(max-width:860px){.book .wrap{grid-template-columns:1fr;gap:48px}.book{padding:84px 0}.form{padding:30px 22px}}
 
-html.f2{--display:"EB Garamond",Georgia,serif;--dw:500;--accent:"EB Garamond",Georgia,serif}
-html.f3{--display:"Bodoni Moda",Georgia,serif;--dw:500;--accent:"Bodoni Moda",Georgia,serif}
-html.f4{--display:"Marcellus",Georgia,serif;--dw:400;--accent:"EB Garamond",Georgia,serif}
-html.f5{--display:"Instrument Serif",Georgia,serif;--dw:400;--accent:"Instrument Serif",Georgia,serif}
-/* preview font switch, remove before launch */
-.fs{position:fixed;left:12px;bottom:12px;z-index:70;display:flex;gap:6px;background:rgba(14,14,13,.9);color:var(--bone);padding:6px;border-radius:12px;font:600 13px var(--body)}
-.fs button{font:600 13px var(--body);border:0;border-radius:8px;padding:8px 10px;background:#2a2826;color:var(--bone);cursor:pointer;min-height:36px}
-.fs button[aria-pressed=true]{background:var(--bone);color:var(--black)}
-@media(max-width:760px){.fs{bottom:84px;left:auto;right:12px;padding:4px}.fs button{padding:6px 8px;min-height:32px}}
 /* footer */
 footer{background:var(--black);color:var(--mist);padding:64px 0 110px}
 footer .wrap{display:flex;gap:28px;align-items:center;justify-content:space-between;flex-wrap:wrap}
@@ -262,7 +253,6 @@ footer a{color:var(--bone)}
   </div>
 </footer>
 
-<div class="fs" aria-label="Preview font switch"><button type="button" data-f="1" aria-pressed="true">1</button><button type="button" data-f="2" aria-pressed="false">2</button><button type="button" data-f="3" aria-pressed="false">3</button><button type="button" data-f="4" aria-pressed="false">4</button><button type="button" data-f="5" aria-pressed="false">5</button></div>
 <div class="bar" id="bar"><a class="btn" href="#book">Book a meeting with Tommy</a></div>
 
 <script>
@@ -282,8 +272,6 @@ footer a{color:var(--bone)}
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
   document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 
-  document.querySelectorAll('.fs button').forEach(b=>b.addEventListener('click',()=>{const h=document.documentElement;h.classList.remove('f2','f3','f4','f5');if(b.dataset.f!=='1')h.classList.add('f'+b.dataset.f);document.querySelectorAll('.fs button').forEach(x=>x.setAttribute('aria-pressed',x===b))}));
-  const m=location.hash.match(/^#f([1-5])$/);if(m)document.querySelector('.fs [data-f="'+m[1]+'"]').click();
   // Preview only: the form isn't connected to a booking system yet.
   const form=document.getElementById('bookForm');
   form.addEventListener('submit',e=>{
