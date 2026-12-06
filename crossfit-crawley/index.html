@@ -8,12 +8,12 @@
 <meta name="description" content="Friendly coached CrossFit classes in a hut in Tilgate Forest, Crawley. For regular people who want to get fitter with friends cheering them on. Book a meeting with a coach.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@400;500;600;700&display=swap">
 <style>
 :root{
   --forest:#16241B;--pine:#2F4A36;--cream:#F3EFE4;--paper:#FBF8F0;--ink:#16241B;--soft:#4B5A50;
   --lime:#E4ED42;--moss:#557A5F;--sand:#C99A62;--amber:#F0A93B;--line:#DAD3C0;
-  --display:"Big Shoulders Display",Impact,sans-serif;--body:Inter,system-ui,sans-serif;
+  --display:Oswald,"Arial Narrow",sans-serif;--body:Inter,system-ui,sans-serif;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -22,8 +22,8 @@ body{margin:0;background:var(--cream);color:var(--ink);font:400 1.0625rem/1.7 va
 body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 img{display:block;max-width:100%}
 a{color:inherit}
-h1,h2,h3{font-family:var(--display);font-weight:900;letter-spacing:.005em;line-height:.92;margin:0;text-wrap:balance}
-h2{font-size:clamp(2.8rem,6.4vw,5.6rem)}
+h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.02em;line-height:.98;margin:0;text-wrap:balance}
+h2{font-size:clamp(2.4rem,5.4vw,4.8rem)}
 p{margin:0 0 1em}
 .wrap{max-width:1240px;margin:0 auto;padding:0 28px}
 .btn{display:inline-flex;align-items:center;gap:.6em;background:var(--lime);color:var(--forest);font:700 1.05rem/1 var(--body);padding:1.05em 1.5em;border-radius:16px;text-decoration:none;border:0;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease}
@@ -53,8 +53,8 @@ p{margin:0 0 1em}
 .scene{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 100%}
 .scene.sign{z-index:2;pointer-events:none}
 .scene.back{z-index:0}.scene.front{z-index:2;pointer-events:none}
-.hero h1{position:absolute;z-index:4;left:0;right:0;bottom:24%;text-align:center;color:var(--cream);font-size:clamp(3.6rem,13vw,12.5rem);line-height:.8;letter-spacing:-.005em}
-.hero h1 small{display:block;font-size:.3em;line-height:1;margin-bottom:.14em;font-weight:800}
+.hero h1{position:absolute;z-index:4;left:0;right:0;bottom:24%;text-align:center;color:#fff;font-size:clamp(3.4rem,11.5vw,11rem);line-height:.8;letter-spacing:-.03em}
+.hero h1 small{display:block;font-size:.34em;line-height:.95;margin-bottom:.02em;font-weight:600}
 .hero .foot{position:absolute;z-index:4;left:0;right:0;bottom:4%;text-align:center;color:var(--forest);padding:0 20px}
 .hero .foot p{margin:0 auto 18px;max-width:34em;font-size:1.1rem;font-weight:600}
 .hero .door{animation:glow 2.8s ease-in-out infinite}
@@ -140,7 +140,7 @@ figure{margin:0}
 /* giant quote: a whole lime section with hand cut edges */
 .quote{--edge:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%201600%2060%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20fill%3D%22%23000%22%20d%3D%22M-20.0%2C30.0%20L7.8%2C28.4%20L35.6%2C29.3%20L63.4%2C30.3%20L91.2%2C31.8%20L119.0%2C28.9%20L146.8%2C27.4%20L174.6%2C30.6%20L202.4%2C30.1%20L230.2%2C31.5%20L258.0%2C30.4%20L285.8%2C29.2%20L313.6%2C28.7%20L341.4%2C33.6%20L369.2%2C31.5%20L396.9%2C27.9%20L424.7%2C31.6%20L452.5%2C29.9%20L480.3%2C33.0%20L508.1%2C31.5%20L535.9%2C28.9%20L563.7%2C31.1%20L591.5%2C27.9%20L619.3%2C30.9%20L647.1%2C28.1%20L674.9%2C30.3%20L702.7%2C31.2%20L730.5%2C28.8%20L758.3%2C29.5%20L786.1%2C31.7%20L813.9%2C31.4%20L841.7%2C29.3%20L869.5%2C30.2%20L897.3%2C31.1%20L925.1%2C29.7%20L952.9%2C28.3%20L980.7%2C27.8%20L1008.5%2C29.2%20L1036.3%2C28.8%20L1064.1%2C30.2%20L1091.9%2C30.5%20L1119.7%2C31.4%20L1147.5%2C29.7%20L1175.3%2C29.1%20L1203.1%2C29.7%20L1230.8%2C29.2%20L1258.6%2C29.8%20L1286.4%2C28.4%20L1314.2%2C28.2%20L1342.0%2C31.4%20L1369.8%2C31.4%20L1397.6%2C26.7%20L1425.4%2C30.5%20L1453.2%2C30.3%20L1481.0%2C31.2%20L1508.8%2C30.1%20L1536.6%2C31.3%20L1564.4%2C31.7%20L1592.2%2C29.0%20L1620.0%2C30.4%20L1620.0%2C70.0%20L-20.0%2C70.0%20Z%22/%3E%3C/svg%3E");--edge-b:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%201600%2060%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20transform%3D%22translate%280%2060%29%20scale%281%20-1%29%22%20fill%3D%22%23000%22%20d%3D%22M-20.0%2C30.0%20L7.8%2C28.4%20L35.6%2C29.3%20L63.4%2C30.3%20L91.2%2C31.8%20L119.0%2C28.9%20L146.8%2C27.4%20L174.6%2C30.6%20L202.4%2C30.1%20L230.2%2C31.5%20L258.0%2C30.4%20L285.8%2C29.2%20L313.6%2C28.7%20L341.4%2C33.6%20L369.2%2C31.5%20L396.9%2C27.9%20L424.7%2C31.6%20L452.5%2C29.9%20L480.3%2C33.0%20L508.1%2C31.5%20L535.9%2C28.9%20L563.7%2C31.1%20L591.5%2C27.9%20L619.3%2C30.9%20L647.1%2C28.1%20L674.9%2C30.3%20L702.7%2C31.2%20L730.5%2C28.8%20L758.3%2C29.5%20L786.1%2C31.7%20L813.9%2C31.4%20L841.7%2C29.3%20L869.5%2C30.2%20L897.3%2C31.1%20L925.1%2C29.7%20L952.9%2C28.3%20L980.7%2C27.8%20L1008.5%2C29.2%20L1036.3%2C28.8%20L1064.1%2C30.2%20L1091.9%2C30.5%20L1119.7%2C31.4%20L1147.5%2C29.7%20L1175.3%2C29.1%20L1203.1%2C29.7%20L1230.8%2C29.2%20L1258.6%2C29.8%20L1286.4%2C28.4%20L1314.2%2C28.2%20L1342.0%2C31.4%20L1369.8%2C31.4%20L1397.6%2C26.7%20L1425.4%2C30.5%20L1453.2%2C30.3%20L1481.0%2C31.2%20L1508.8%2C30.1%20L1536.6%2C31.3%20L1564.4%2C31.7%20L1592.2%2C29.0%20L1620.0%2C30.4%20L1620.0%2C70.0%20L-20.0%2C70.0%20Z%22/%3E%3C/svg%3E");position:relative;z-index:2;background:var(--lime);color:var(--forest);padding:150px 0}
 .quote blockquote{margin:0;font:900 clamp(2.6rem,6vw,5.6rem)/.98 var(--display);max-width:1120px}
-.quote blockquote span{display:block;margin-top:.35em;font-weight:800;color:#3E5C45}
+.quote blockquote span{display:block;margin-top:.35em;font-weight:600;color:#3E5C45}
 .quote .who{margin-top:40px;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:baseline;font-weight:600}
 .quote .who b{font:900 1.9rem/1 var(--display)}
 .quote .who .label{color:var(--forest)}
@@ -164,7 +164,7 @@ figure{margin:0}
 .hut{position:relative;z-index:2;padding:40px 0 0;text-align:center}
 .hut .head{max-width:680px;margin:0 auto 10px}
 .hut .head p{color:var(--soft);font-size:1.15rem;margin-top:18px}
-.hut .stage{position:relative;height:clamp(340px,40vw,640px)}
+.hut .stage{position:relative;overflow:hidden;height:clamp(340px,40vw,640px)}
 .endscene{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 100%}
 .hut .door-dot{position:absolute;left:59%;top:74.2%;width:20px;height:20px;border-radius:50%;background:var(--lime);border:3px solid var(--forest);transform:translate(-50%,-50%) scale(0);transition:transform .5s cubic-bezier(.3,1.6,.5,1)}
 .hut .door-dot.on{transform:translate(-50%,-50%) scale(1)}
@@ -218,7 +218,7 @@ footer ul{list-style:none;padding:0;margin:0;line-height:2}
   <img class="scene back" src="img/hero-back.jpg" alt="" width="1600" height="1000">
   <h1><small>The best hour of your day is</small>in the woods</h1>
   <img class="scene front" src="img/hero-front.webp" alt="" width="1600" height="1000">
-  <svg class="scene sign" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><text x="1415" y="721" text-anchor="middle" font-family="Big Shoulders Display,Impact,sans-serif" font-weight="900" font-size="28" fill="#1E2A3A">CROSSFIT</text><text x="1415" y="734" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="9.5" letter-spacing="2.5" fill="#1E2A3A">CRAWLEY</text></svg>
+  <svg class="scene sign" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><text x="1415" y="721" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="600" font-size="28" fill="#1E2A3A">CROSSFIT</text><text x="1415" y="734" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="9.5" letter-spacing="2.5" fill="#1E2A3A">CRAWLEY</text></svg>
   <div class="foot">
     <p>Coached group classes in a hut in Tilgate Forest, for regular people who want to get fitter with friends cheering them on.</p>
     <a class="btn dark" id="trail-start" href="#book">Book a meeting with a coach <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -315,7 +315,7 @@ footer ul{list-style:none;padding:0;margin:0;line-height:2}
     </div>
     <div class="stage">
       <img class="endscene" src="img/hut-end.jpg" alt="A watercolour of the CrossFit Crawley hut in Tilgate Forest" width="1600" height="640" loading="lazy">
-      <svg class="endscene" viewBox="0 0 1600 640" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><text x="757" y="392" text-anchor="middle" font-family="Big Shoulders Display,Impact,sans-serif" font-weight="900" font-size="54" fill="#1E2A3A">CROSSFIT</text><text x="757" y="414" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="16" letter-spacing="4" fill="#1E2A3A">CRAWLEY</text></svg>
+      <svg class="endscene" viewBox="0 0 1600 640" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><text x="757" y="392" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="600" font-size="54" fill="#1E2A3A">CROSSFIT</text><text x="757" y="414" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="16" letter-spacing="4" fill="#1E2A3A">CRAWLEY</text></svg>
       <span class="door-dot" id="door"></span>
     </div>
   </section>
