@@ -6,3 +6,4 @@ One folder per client site or landing page, served as static files by Vercel.
 - mpowered/ : Mpowered Fitness (Marianna, Romiley). Built from a Next.js source (static export, basePath /mpowered); source bundle in the GymGrow project files.
 - peak-performance/ : Peak Performance (Angus Hodges, Bude). Homepage plus Peak Vault article pages in vault/.
 - crossfit-crawley/ : CrossFit Crawley (Sean Louw, Tilgate Forest). One page homepage; photos load from their current Wodify site for now.
+- koncpt/ : KONCPT (Hannah Travis, Summit Training), reformer Pilates in Ulverston. Launch landing page with direct checkout (GrowHQ embed to come). Images from their Instagram @bykoncpt.
