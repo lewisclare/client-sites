@@ -9,44 +9,48 @@
 <link rel="icon" href="img/crest-black.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@500;700&family=IM+Fell+English&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital@1&family=EB+Garamond:ital,wght@0,500;1,500&family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,500&family=Marcellus&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap">
 <style>
 :root{
   --black:#0E0E0D;--coal:#1A1918;--bone:#EEEBE3;--paper:#F6F4EE;--soft:#5E5A53;--mist:#B3ADA2;
   --timber:#B98A55;--lamp:#E9A548;--line:#D9D3C7;
-  --display:"Grenze Gotisch",Georgia,serif;--dw:700;--body:Inter,system-ui,sans-serif;
+  --display:"Libre Caslon Display",Georgia,serif;--dw:400;--accent:"Libre Caslon Text",Georgia,serif;--body:Inter,system-ui,sans-serif;
 }
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bone);color:var(--black);font:400 1.0625rem/1.7 var(--body);-webkit-font-smoothing:antialiased;overflow-x:clip}
 img{display:block;max-width:100%}
 a{color:inherit}
-h1,h2,h3{font-family:var(--display);font-weight:var(--dw);line-height:1;margin:0;text-wrap:balance;letter-spacing:-.01em}
-h2{font-size:clamp(2.6rem,6vw,4.8rem)}
+h1,h2,h3{font-family:var(--display);font-weight:var(--dw);line-height:1;margin:0;text-wrap:balance;letter-spacing:-.015em}
+h1 .amber,h2 .amber{font-family:var(--accent);font-style:italic;font-weight:400}
+h2{font-size:clamp(2.5rem,5.4vw,4.4rem);line-height:1.04}
 p{margin:0 0 1em}
 .wrap{max-width:1200px;margin:0 auto;padding:0 28px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;background:var(--lamp);color:var(--black);font:600 1.05rem/1 var(--body);padding:1.05em 1.5em;border-radius:16px;text-decoration:none;border:0;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease}
-.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.25)}
-.btn:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--lamp);outline-offset:3px}
-.amber{color:var(--lamp)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;background:var(--black);color:var(--paper);font:500 1rem/1 var(--body);letter-spacing:.02em;padding:1.1em 1.6em;border-radius:14px;text-decoration:none;border:0;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.dark .btn,.top.solid .btn,.form .btn{background:var(--bone);color:var(--black)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--timber);outline-offset:3px}
+
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
 .reveal.in{opacity:1;transform:none}
 
 /* header */
 .top{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:14px 28px;transition:background .3s ease}
-.top.solid{background:rgba(14,14,13,.92);backdrop-filter:blur(8px)}
-.top .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--bone);font:var(--dw) 1.35rem/1 var(--display)}
+.top.solid{background:rgba(14,14,13,.94);backdrop-filter:blur(8px)}
+.top .brand .w{display:none}.top.solid .brand .b{display:none}.top.solid .brand .w{display:block}
+.top .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--black);font:400 1.05rem/1 var(--display);letter-spacing:.2em;text-transform:uppercase}
+.top.solid .brand{color:var(--bone)}
 .top .brand img{width:38px}
 .top .btn{padding:.8em 1.15em;font-size:.95rem}
 @media(max-width:560px){.top .brand span{display:none}.top .btn{font-size:.88rem}}
 
 /* hero */
-.hero{background:var(--black);color:var(--bone)}
+.hero{background:var(--paper);color:var(--black)}
 .stage{min-height:100vh;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:center;gap:48px;max-width:1200px;margin:0 auto;padding:110px 28px 64px}
-.hero h1{font-size:clamp(3.4rem,8.4vw,7.4rem);line-height:.92}
-.hero .sub{font-size:1.2rem;color:var(--mist);max-width:30ch;margin:26px 0 32px}
-.hero .where{font-size:.95rem;color:var(--mist);margin-top:22px}
-.heroimg{justify-self:center;width:min(100%,440px);aspect-ratio:4/5;border-radius:6px;overflow:hidden;box-shadow:0 40px 80px rgba(0,0,0,.6)}
+.hero h1{font-size:clamp(3.4rem,7.6vw,6.8rem);line-height:.98}
+.hero .sub{font-size:1.2rem;color:var(--soft);max-width:30ch;margin:26px 0 32px}
+.hero .where{font-size:.95rem;color:var(--soft);margin-top:22px}
+.heroimg{justify-self:center;width:min(100%,440px);aspect-ratio:4/5;border-radius:4px;overflow:hidden}
 .heroimg img{width:100%;height:100%;object-fit:cover;object-position:center 35%}
 @media(max-width:860px){
   .stage{grid-template-columns:1fr;gap:32px;min-height:auto;padding:96px 22px 56px}
@@ -62,7 +66,7 @@ p{margin:0 0 1em}
 .reasons{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px 72px;align-items:start}
 .reason h3{font-size:clamp(1.9rem,3.4vw,2.7rem);margin-bottom:12px}
 .reason p{color:var(--soft);max-width:44ch}
-.photo{border-radius:6px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.18)}
+.photo{border-radius:4px;overflow:hidden}
 .photo img{width:100%;height:100%;object-fit:cover}
 .tall{aspect-ratio:3/4}
 .reasons .photo.a{grid-row:span 2}
@@ -74,7 +78,7 @@ p{margin:0 0 1em}
 .six .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end}
 .time{border-top:1px solid #3a3733;padding-top:24px}
 .time .big{font:var(--dw) clamp(6rem,17vw,13rem)/.8 var(--display);display:block}
-.time .big small{font-size:.32em;margin-left:.1em;color:var(--lamp)}
+.time .big small{font-size:.28em;margin-left:.12em;color:var(--timber);font-family:var(--accent);font-style:italic}
 .time p{font-size:1.15rem;color:var(--mist);margin-top:18px;max-width:30ch}
 .time b{color:var(--bone);font-weight:600}
 .six .lead{max-width:640px;margin-bottom:64px}
@@ -92,7 +96,7 @@ p{margin:0 0 1em}
 .club h2{margin-bottom:24px}
 .dates{list-style:none;margin:36px 0 0;padding:0;border-top:1px solid rgba(238,235,227,.25)}
 .dates li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:16px;padding:18px 0;border-bottom:1px solid rgba(238,235,227,.25)}
-.dates .d{font:var(--dw) 1.5rem/1.1 var(--display);color:var(--lamp);white-space:nowrap}
+.dates .d{font:var(--dw) 1.5rem/1.1 var(--display);color:var(--timber);white-space:nowrap}
 .dates b{display:block;font-weight:600;color:var(--bone)}
 .dates span{color:var(--mist);font-size:.98rem}
 .crestbig{justify-self:center}.crestbig img{width:min(100%,340px);filter:drop-shadow(0 20px 40px rgba(0,0,0,.6))}
@@ -105,7 +109,7 @@ p{margin:0 0 1em}
 .find{margin-top:40px;padding-top:28px;border-top:1px solid var(--line)}
 .find h3{font-size:1.9rem;margin-bottom:10px}
 .find a{font-weight:600}
-.form{background:var(--black);color:var(--bone);border-radius:20px;padding:40px 36px;box-shadow:0 30px 60px rgba(0,0,0,.2)}
+.form{background:var(--black);color:var(--bone);border-radius:8px;padding:44px 40px}
 .form h3{font-size:2.2rem;margin-bottom:8px}
 .form .hint{color:var(--mist);margin-bottom:26px}
 .form label{display:block;font-size:.92rem;font-weight:600;margin:0 0 6px}
@@ -115,15 +119,18 @@ p{margin:0 0 1em}
 .form .alt{text-align:center;margin:18px 0 0;color:var(--mist);font-size:.95rem}
 .form .alt a{color:var(--bone)}
 .thanks{display:none;padding:20px 0}
-.thanks h3{color:var(--lamp)}
+.thanks h3{color:var(--bone)}
 @media(max-width:860px){.book .wrap{grid-template-columns:1fr;gap:48px}.book{padding:84px 0}.form{padding:30px 22px}}
 
-html.fell{--display:"IM Fell English",Georgia,serif;--dw:400}
+html.f2{--display:"EB Garamond",Georgia,serif;--dw:500;--accent:"EB Garamond",Georgia,serif}
+html.f3{--display:"Bodoni Moda",Georgia,serif;--dw:500;--accent:"Bodoni Moda",Georgia,serif}
+html.f4{--display:"Marcellus",Georgia,serif;--dw:400;--accent:"EB Garamond",Georgia,serif}
+html.f5{--display:"Instrument Serif",Georgia,serif;--dw:400;--accent:"Instrument Serif",Georgia,serif}
 /* preview font switch, remove before launch */
 .fs{position:fixed;left:12px;bottom:12px;z-index:70;display:flex;gap:6px;background:rgba(14,14,13,.9);color:var(--bone);padding:6px;border-radius:12px;font:600 13px var(--body)}
 .fs button{font:600 13px var(--body);border:0;border-radius:8px;padding:8px 10px;background:#2a2826;color:var(--bone);cursor:pointer;min-height:36px}
-.fs button[aria-pressed=true]{background:var(--lamp);color:var(--black)}
-@media(max-width:760px){.fs{bottom:auto;top:72px;left:auto;right:12px;padding:4px}.fs button{padding:6px 8px;min-height:32px}}
+.fs button[aria-pressed=true]{background:var(--bone);color:var(--black)}
+@media(max-width:760px){.fs{bottom:84px;left:auto;right:12px;padding:4px}.fs button{padding:6px 8px;min-height:32px}}
 /* footer */
 footer{background:var(--black);color:var(--mist);padding:64px 0 110px}
 footer .wrap{display:flex;gap:28px;align-items:center;justify-content:space-between;flex-wrap:wrap}
@@ -145,7 +152,7 @@ footer a{color:var(--bone)}
 <body>
 
 <header class="top" id="top">
-  <a class="brand" href="#"><img src="img/crest-white.png" alt="The Stables Athletics Club crest"><span>The Stables</span></a>
+  <a class="brand" href="#"><img class="b" src="img/crest-black.png" alt="The Stables Athletics Club crest"><img class="w" src="img/crest-white.png" alt=""><span>The Stables</span></a>
   <a class="btn" href="#book">Book a meeting with Tommy</a>
 </header>
 
@@ -186,7 +193,7 @@ footer a{color:var(--bone)}
   </div>
 </section>
 
-<section class="six" id="times">
+<section class="six dark" id="times">
   <div class="wrap">
     <div class="lead reveal">
       <h2>Two classes a day. <span class="amber">Both at 6.</span></h2>
@@ -203,7 +210,7 @@ footer a{color:var(--bone)}
   </div>
 </section>
 
-<section class="club" id="club">
+<section class="club dark" id="club">
   <div class="wrap">
     <div class="reveal">
       <h2>Not a gym. <span class="amber">A club.</span></h2>
@@ -255,7 +262,7 @@ footer a{color:var(--bone)}
   </div>
 </footer>
 
-<div class="fs" aria-label="Preview font switch"><button type="button" data-f="1" aria-pressed="true">Font 1</button><button type="button" data-f="5" aria-pressed="false">Font 5</button></div>
+<div class="fs" aria-label="Preview font switch"><button type="button" data-f="1" aria-pressed="true">1</button><button type="button" data-f="2" aria-pressed="false">2</button><button type="button" data-f="3" aria-pressed="false">3</button><button type="button" data-f="4" aria-pressed="false">4</button><button type="button" data-f="5" aria-pressed="false">5</button></div>
 <div class="bar" id="bar"><a class="btn" href="#book">Book a meeting with Tommy</a></div>
 
 <script>
@@ -275,8 +282,8 @@ footer a{color:var(--bone)}
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
   document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 
-  document.querySelectorAll('.fs button').forEach(b=>b.addEventListener('click',()=>{document.documentElement.classList.toggle('fell',b.dataset.f==='5');document.querySelectorAll('.fs button').forEach(x=>x.setAttribute('aria-pressed',x===b))}));
-  if(location.hash==='#font5')document.querySelector('.fs [data-f="5"]').click();
+  document.querySelectorAll('.fs button').forEach(b=>b.addEventListener('click',()=>{const h=document.documentElement;h.classList.remove('f2','f3','f4','f5');if(b.dataset.f!=='1')h.classList.add('f'+b.dataset.f);document.querySelectorAll('.fs button').forEach(x=>x.setAttribute('aria-pressed',x===b))}));
+  const m=location.hash.match(/^#f([1-5])$/);if(m)document.querySelector('.fs [data-f="'+m[1]+'"]').click();
   // Preview only: the form isn't connected to a booking system yet.
   const form=document.getElementById('bookForm');
   form.addEventListener('submit',e=>{
