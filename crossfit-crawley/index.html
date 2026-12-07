@@ -8,12 +8,12 @@
 <meta name="description" content="Friendly coached CrossFit classes in a hut in Tilgate Forest, Crawley. For regular people who want to get fitter with friends cheering them on. Book a meeting with a coach.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap">
 <style>
 :root{
   --forest:#16241B;--pine:#2F4A36;--cream:#F3EFE4;--paper:#FBF8F0;--ink:#16241B;--soft:#24302A;
   --lime:#E4ED42;--moss:#557A5F;--sand:#C99A62;--amber:#F0A93B;--line:#DAD3C0;
-  --display:Oswald,"Arial Narrow",sans-serif;--body:Inter,system-ui,sans-serif;
+  --display:"Roboto Slab",Georgia,serif;--body:Inter,system-ui,sans-serif;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -257,11 +257,32 @@ footer{background:var(--night);border-top-color:rgba(255,255,255,.08)}
   .hero h1{position:absolute;top:-346px;left:0;right:0;font-size:20vw;margin:0;text-align:left;padding:0 22px}
   .hero .foot{padding:4px 22px 96px}
 }
+
+/* hero v4: painting runs under a clear nav, type centred with a soft shadow, slab type that isn't tall */
+h1,h2,h3{font-weight:800;letter-spacing:-.015em;line-height:1.02}
+.c3 blockquote,.quote blockquote,.board .t{font-weight:700}
+.nav{transition:background .3s ease,border-color .3s ease}
+.nav.top{background:transparent;border-bottom-color:transparent;backdrop-filter:none}
+.hero{margin-top:-76px;height:100svh;max-height:1100px}
+.hero::before{background:linear-gradient(180deg,rgba(6,12,8,.35) 0%,transparent 16%,transparent 75%,rgba(6,12,8,.5) 100%)}
+.hero .copy{top:46%;bottom:auto;transform:translateY(-50%)}
+.hero .copy::before{content:"";position:absolute;left:50%;top:50%;width:min(1100px,100%);height:150%;transform:translate(-50%,-50%);z-index:-1;pointer-events:none;background:radial-gradient(closest-side,rgba(5,10,7,.55),rgba(5,10,7,.25) 55%,transparent)}
+.hero h1{font-size:clamp(3rem,7.6vw,7.4rem);line-height:.98;letter-spacing:-.02em;text-shadow:0 2px 24px rgba(0,0,0,.35);margin-bottom:26px}
+.hero h1 small{font-size:.4em;font-weight:700;letter-spacing:-.01em;margin-bottom:.15em}
+.hero .foot p{text-shadow:0 1px 16px rgba(0,0,0,.45)}
+.hero::after{display:none}
+@media (max-width:700px){
+  .hero{margin-top:-76px;padding-top:716px}
+  .hero .scene{top:0;height:716px;transform:translateX(-46%)}
+  .hero .copy{top:auto;transform:none}
+  .hero .copy::before{display:none}
+  .hero h1{top:-430px;font-size:13.5vw;line-height:1}
+}
 </style>
 </head>
 <body>
 
-<nav class="nav">
+<nav class="nav top">
   <div class="wrap">
     <a class="logo" href="#top" aria-label="CrossFit Crawley home"><img src="https://irp.cdn-website.com/2a40aa15/dms3rep/multi/opt/logocrossfitcrawley-1920w.png" alt="CrossFit Crawley"></a>
     <ul>
@@ -275,9 +296,8 @@ footer{background:var(--night);border-top-color:rgba(255,255,255,.08)}
 </nav>
 
 <header class="hero" id="top">
-  <img class="scene back" src="img/hero-back.jpg" alt="" width="1600" height="1000">
-  <img class="scene front" src="img/hero-front.webp" alt="" width="1600" height="1000">
-  <svg class="scene sign" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><text x="1415" y="721" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="600" font-size="28" fill="#1E2A3A">CROSSFIT</text><text x="1415" y="734" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="9.5" letter-spacing="2.5" fill="#1E2A3A">CRAWLEY</text></svg>
+  <img class="scene back" src="img/hero.jpg" alt="" width="1600" height="1000">
+  <svg class="scene sign" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><text x="1016" y="731" text-anchor="middle" font-family="Roboto Slab,serif" font-weight="800" font-size="9.5" fill="#1E2A3A">CROSSFIT</text></svg>
   <div class="copy">
   <h1><small>The best hour of your day is</small>in the woods</h1>
   <div class="foot">
@@ -373,7 +393,7 @@ footer{background:var(--night);border-top-color:rgba(255,255,255,.08)}
     </div>
     <div class="stage">
       <img class="endscene" src="img/hut-end.jpg" alt="A watercolour of the CrossFit Crawley hut in Tilgate Forest" width="1600" height="640" loading="lazy">
-      <svg class="endscene" viewBox="0 0 1600 640" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><text x="757" y="392" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="600" font-size="54" fill="#1E2A3A">CROSSFIT</text><text x="757" y="414" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="16" letter-spacing="4" fill="#1E2A3A">CRAWLEY</text></svg>
+      <svg class="endscene" viewBox="0 0 1600 640" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><text x="757" y="392" text-anchor="middle" font-family="Roboto Slab,serif" font-weight="800" font-size="54" fill="#1E2A3A">CROSSFIT</text><text x="757" y="414" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="16" letter-spacing="4" fill="#1E2A3A">CRAWLEY</text></svg>
     </div>
   </section>
 </div>
@@ -427,7 +447,8 @@ footer{background:var(--night);border-top-color:rgba(255,255,255,.08)}
   document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 
   const sticky=document.getElementById('sticky'),book=document.querySelector('.book');
-  function update(){sticky.classList.toggle('hide',book.getBoundingClientRect().top<innerHeight*.85||scrollY<innerHeight*.6)}
+  const nav=document.querySelector('.nav');
+  function update(){nav.classList.toggle('top',scrollY<40);sticky.classList.toggle('hide',book.getBoundingClientRect().top<innerHeight*.85||scrollY<innerHeight*.6)}
   addEventListener('scroll',update,{passive:true});update();
 })();
 </script>
