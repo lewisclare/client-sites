@@ -8,7 +8,7 @@
 <meta name="description" content="Coached CrossFit and HYROX for busy adults in Esher, with hot and cold rooms and a physio on site. Family run at Imber Court since 2013. Book a meeting with a coach.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&family=Libre+Caslon+Text:ital@1&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Libre+Caslon+Text:ital@1&display=swap">
 <style>
 /* Big idea: the page is one of their sessions. It opens warm (timber walls, effort),
    cools to Esher blue at the recovery part (hot and cold rooms, physio, the reservoir next door)
@@ -16,7 +16,7 @@
 :root{
   --warm:#151719;--warm2:#1D2023;--timber:#A8744A;--chalk:#F4F1EC;--paper:#FBFAF7;
   --blue:#2F78B0;--blue-l:#3F8CC4;--deep:#12304A;--ink:#14191D;--soft:#5A6168;
-  --display:"Hanken Grotesk",system-ui,sans-serif;--body:Inter,system-ui,sans-serif;
+  --display:"Hanken Grotesk",system-ui,sans-serif;--body:"Hanken Grotesk",system-ui,sans-serif;
 }
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
@@ -24,13 +24,13 @@ body{margin:0;font:17px/1.6 var(--body);color:var(--ink);background:var(--paper)
 img{display:block;max-width:100%}
 a{color:inherit}
 img:not([src*="1074623c"]):not([src*="9328366e"]),video{filter:url(#truecol) saturate(.9) contrast(1.05)}
-h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.03em;line-height:1.02;margin:0;text-wrap:balance}
+h1,h2,h3{font-family:var(--display);font-weight:500;letter-spacing:-.02em;line-height:1.02;margin:0;text-wrap:balance}
 h1{font-size:clamp(44px,7.4vw,104px)}
 h2{font-size:clamp(36px,5.2vw,72px)}
 h3{font-size:clamp(22px,2.2vw,28px);letter-spacing:-.02em;line-height:1.15}
 .wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,20px)}
-.btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font:600 17px/1 var(--body);padding:18px 26px;border-radius:16px;transition:background .2s,transform .2s}
-.btn:hover{background:var(--blue-l);transform:translateY(-1px)}
+.btn{display:inline-block;background:var(--chalk);color:var(--ink);text-decoration:none;font:500 16px/1 var(--body);letter-spacing:.02em;padding:19px 30px;border-radius:14px;transition:background .3s,transform .3s}
+.btn:hover{background:#fff;transform:translateY(-1px)}
 .btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
 
 /* nav */
@@ -38,7 +38,8 @@ nav{position:absolute;top:0;left:0;right:0;z-index:20;display:flex;align-items:c
 .wm{display:inline-flex;align-items:center;gap:16px;color:#fff;text-decoration:none;font:500 17px/1 var(--display);letter-spacing:.32em}
 .wm .waves{width:62px;height:auto;color:#9DCBEA;flex:none}
 .wm em{display:block;font:italic 400 13px/1 "Libre Caslon Text",Georgia,serif;letter-spacing:.08em;margin-top:9px;opacity:.85}
-nav .btn{padding:14px 20px;font-size:15px}
+nav .btn{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55);padding:13px 22px;font-size:14px;letter-spacing:.06em}
+nav .btn:hover{background:rgba(255,255,255,.12)}
 
 /* hero */
 .hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;background:var(--warm)}
@@ -55,7 +56,7 @@ nav .btn{padding:14px 20px;font-size:15px}
 .days{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);margin-top:clamp(48px,7vw,96px);align-items:start}
 .day{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:18px;padding:26px 0;border-top:1px solid rgba(255,255,255,.14)}
 .day:last-child{border-bottom:1px solid rgba(255,255,255,.14)}
-.day time{font:600 22px/1.2 var(--display);color:#9DB8CF;white-space:nowrap}
+.day time{font:500 22px/1.2 var(--display);color:#9DB8CF;white-space:nowrap}
 .day h3{color:#fff}
 .day p{margin:6px 0 0;color:#CBB9A7}
 .stack{position:relative}
@@ -64,7 +65,7 @@ nav .btn{padding:14px 20px;font-size:15px}
 .stack .b{position:absolute;width:52%;aspect-ratio:1;right:-9%;bottom:-12%;border:8px solid var(--warm)}
 .wide{margin-top:clamp(80px,10vw,140px);position:relative}
 .wide img{width:100%;aspect-ratio:21/9;object-fit:cover;border-radius:6px}
-.wide p{position:absolute;left:clamp(16px,3vw,40px);bottom:clamp(16px,3vw,36px);margin:0;font:600 clamp(22px,3vw,40px)/1.1 var(--display);letter-spacing:-.02em;color:#fff;max-width:16ch;text-shadow:0 2px 24px rgba(0,0,0,.45)}
+.wide p{position:absolute;left:clamp(16px,3vw,40px);bottom:clamp(16px,3vw,36px);margin:0;font:500 clamp(22px,3vw,40px)/1.1 var(--display);letter-spacing:-.02em;color:#fff;max-width:16ch;text-shadow:0 2px 24px rgba(0,0,0,.45)}
 
 /* signature: the cool down */
 .cool{position:relative;height:260vh;background:var(--warm)}
@@ -80,7 +81,7 @@ nav .btn{padding:14px 20px;font-size:15px}
 
 /* cool: stay */
 .stay{background:var(--deep);color:#EAF2F7;padding:clamp(80px,12vw,170px) 0 0;overflow:hidden}
-.quote{font:600 clamp(34px,6vw,92px)/1.04 var(--display);letter-spacing:-.035em;max-width:20ch;margin:0;color:#fff;text-wrap:balance}
+.quote{font:500 clamp(34px,6vw,92px)/1.04 var(--display);letter-spacing:-.035em;max-width:20ch;margin:0;color:#fff;text-wrap:balance}
 .quote::before{content:"\201C";color:var(--blue-l)}
 .quote::after{content:"\201D";color:var(--blue-l)}
 .who{margin:22px 0 0;color:#9FB6C6}
@@ -88,14 +89,14 @@ nav .btn{padding:14px 20px;font-size:15px}
 .staygrid img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px 6px 0 0}
 .staygrid .copy{padding-bottom:clamp(48px,7vw,100px)}
 .staygrid .copy p{color:#C4D4DF;max-width:46ch}
-.big{font:600 clamp(64px,9vw,128px)/.9 var(--display);letter-spacing:-.04em;color:var(--blue-l);margin:0 0 10px}
+.big{font:500 clamp(64px,9vw,128px)/.9 var(--display);letter-spacing:-.04em;color:var(--blue-l);margin:0 0 10px}
 
 /* team */
 .team{background:var(--chalk);padding:clamp(80px,11vw,150px) 0}
 .team .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(32px,6vw,96px);align-items:center}
 .team img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px}
 .team p{color:var(--soft);max-width:48ch}
-.names{font:600 22px/1.5 var(--display);color:var(--ink);letter-spacing:-.01em}
+.names{font:500 22px/1.5 var(--display);color:var(--ink);letter-spacing:-.01em}
 .marks{display:flex;gap:28px;align-items:center;margin-top:28px;flex-wrap:wrap}
 .marks img{height:72px;width:auto;border-radius:6px}
 .marks span{font-size:15px;color:var(--soft);max-width:24ch}
@@ -122,9 +123,9 @@ footer a{color:#DCE8F0}
 
 .sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;display:none;transform:translateY(140%);transition:transform .35s}
 .sticky.show{transform:none}
-.sticky .btn{display:block;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.sticky .btn{display:block;text-align:center;background:var(--ink);color:var(--chalk);box-shadow:0 10px 30px rgba(0,0,0,.25)}
 
-.up{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+.up{opacity:0;transform:translateY(24px);transition:opacity 1.2s cubic-bezier(.2,.7,.2,1),transform 1.2s cubic-bezier(.2,.7,.2,1)}
 .up.in{opacity:1;transform:none}
 
 @media (max-width:860px){
