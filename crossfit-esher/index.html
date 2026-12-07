@@ -21,7 +21,10 @@
 }
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;background:#151719}
-body{margin:0;font:17px/1.6 var(--body);color:var(--ink);background:var(--paper);overflow-x:clip}
+body>section{background:var(--paper)}
+.hero video::-webkit-media-controls-start-playback-button{display:none!important;-webkit-appearance:none}
+.hero video::-webkit-media-controls{display:none!important}
+body{margin:0;font:17px/1.6 var(--body);color:var(--ink);background:#151719;overflow-x:clip}
 img{display:block;max-width:100%}
 a{color:inherit}
 img:not([src*="1074623c"]):not([src*="9328366e"]),video{filter:url(#truecol) saturate(.9) contrast(1.05)}
@@ -380,7 +383,10 @@ footer a{color:#DCE8F0}
 
   // Hero video: their own film from the current site, lighter file on phones, paused for reduced motion
   const v = document.getElementById('herovid'), src = v.querySelector('source');
-  if (!reduce) { src.src = matchMedia('(max-width:860px)').matches ? src.dataset.sd : src.dataset.hd; v.load(); v.play().catch(() => {}); }
+  if (!reduce) { src.src = matchMedia('(max-width:860px)').matches ? src.dataset.sd : src.dataset.hd; v.load(); const go = () => v.play().catch(() => {}); go();
+    // iPhones in Low Power Mode block autoplay: try again on the first touch, scroll or return to the tab
+    ['touchstart','scroll','click'].forEach(t => addEventListener(t, function f(){ if (v.paused) go(); else removeEventListener(t, f); }, { passive: true }));
+    document.addEventListener('visibilitychange', () => { if (!document.hidden && v.paused) go(); }); }
 
   // The cool down: graphite (#151719) to deep Esher blue (#12304A) as you scroll, photo crossfades, lines light up
   const cool = document.getElementById('cool'), pin = cool.querySelector('.pin'), lines = cool.querySelectorAll('.lines span');
