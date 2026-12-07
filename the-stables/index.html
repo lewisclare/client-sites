@@ -54,8 +54,8 @@ p{margin:0 0 1em}
 .hero .where{font-size:.95rem;color:var(--mist);margin-top:22px}
 .herocrest{justify-self:center}.herocrest img{width:min(100%,360px);filter:drop-shadow(0 20px 40px rgba(0,0,0,.6))}
 @media(max-width:860px){
-  .stage{grid-template-columns:1fr;gap:32px;min-height:auto;padding:96px 22px 56px}
-  .herocrest{justify-self:start}.herocrest img{width:170px}
+  .stage{grid-template-columns:1fr;gap:28px;min-height:100svh;align-content:center;padding:96px 22px 40px}
+  .herocrest{justify-self:start;order:-1}.herocrest img{width:96px}
   .hero h1{font-size:clamp(2.9rem,13vw,4.2rem)}
   .hero .sub{margin:16px 0 20px;font-size:1.05rem}
 }
@@ -67,6 +67,12 @@ p{margin:0 0 1em}
 .reasons{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px 72px;align-items:start}
 .reason h3{font-size:clamp(1.9rem,3.4vw,2.7rem);margin-bottom:12px}
 .reason p{color:var(--soft);max-width:44ch}
+.cta{margin-top:64px}
+.coach{background:var(--bone);padding:120px 0}
+.coach .wrap{display:grid;grid-template-columns:minmax(0,440px) minmax(0,560px);justify-content:center;gap:clamp(40px,6vw,88px);align-items:center}
+.coach p{color:var(--soft);font-size:1.15rem;max-width:46ch;margin-top:20px}
+.ph{aspect-ratio:4/5;background:#e6e6e3;display:grid;place-items:center;color:var(--mist);font-size:.9rem;text-align:center;padding:20px}
+@media(max-width:860px){.coach .wrap{grid-template-columns:1fr}.coach{padding:84px 0}.coach .ph{max-width:440px}}
 .photo{border-radius:0;overflow:hidden}
 .photo img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.08)}
 .tall{aspect-ratio:3/4}
@@ -176,10 +182,23 @@ footer a{color:var(--bone)}
         <p>Classes are small, so you get proper help and everyone learns your name. Most people come for the workout and stay for the people.</p>
       </div>
       <div class="reason offset reveal">
-        <h3>Made to fit you</h3>
-        <p>New to training, coming back after a break, or already fit? Every move can be made easier or harder, so you'll work at the right level from day one.</p>
+        <h3>Right for beginners, and for the already fit</h3>
+        <p>New to training or coming back after a break? Every move can be made easier, so you start at the right level. Already fit? Tommy will push you further than you'd push yourself, and training next to people who work hard keeps you going.</p>
       </div>
       <div class="photo tall offset reveal"><img src="img/class-kettlebell-walk.jpg" alt="Two members carrying kettlebells across the barn" ></div>
+    </div>
+    <div class="cta reveal"><a class="btn" href="#book">Book a meeting with Tommy</a></div>
+  </div>
+</section>
+
+<section class="coach" id="coach">
+  <div class="wrap">
+    <div class="ph reveal" role="img" aria-label="Photo of Tommy coming soon">Photo of Tommy coming soon</div>
+    <div class="reveal">
+      <h2>Meet Tommy</h2>
+      <p>Tommy started The Stables in 2026 and coaches every class himself. He'll get to know you, what you want to change and what's held you back before.</p>
+      <p>Then he'll help you get there, whether that's feeling fitter for the kids, losing a bit of weight or lifting more than you ever have.</p>
+      <div class="cta" style="margin-top:36px"><a class="btn" href="#book">Book a meeting with Tommy</a></div>
     </div>
   </div>
 </section>
@@ -198,6 +217,7 @@ footer a{color:var(--bone)}
       <div class="photo reveal"><img src="img/barn-kit-bw.jpg" alt="Inside the barn with a running machine and rowing bike" ></div>
       <div class="photo reveal"><img src="img/barn-bikes-colour.jpg" alt="Bikes lined up under the warm barn lights" ></div>
     </div>
+    <div class="cta reveal"><a class="btn" href="#book">Book a meeting with Tommy</a></div>
   </div>
 </section>
 
@@ -210,6 +230,7 @@ footer a{color:var(--bone)}
         <li><span class="d">11 December</span><div><b>Christmas drinks</b><span>For members, old and new.</span></div></li>
         <li><span class="d">16 January</span><div><b>Open day</b><span>Anyone can come and have a look around. Bring a friend.</span></div></li>
       </ul>
+      <div class="cta" style="margin-top:40px"><a class="btn" href="#book">Book a meeting with Tommy</a></div>
     </div>
     <div class="clubimg reveal"><img src="img/class-dumbbells.jpg" alt="Members training with dumbbells under the timber roof of the barn"></div>
   </div>
