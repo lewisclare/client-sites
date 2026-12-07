@@ -331,6 +331,24 @@ h1,h2,h3{font-weight:800;letter-spacing:-.03em;line-height:1}
 .hero::before{z-index:1;background:linear-gradient(180deg,rgba(6,12,8,.55) 0%,rgba(6,12,8,.15) 30%,rgba(6,12,8,.25) 60%,rgba(6,12,8,.85) 100%)}
 .hero .lf{z-index:2}
 @media (max-width:700px){.hero .photo-bg{object-position:42% 50%}}
+/* v6 (07/12): hero A + minimal chalk buttons */
+.btn,.btn.dark,.sticky .btn{background:#F4F1EA;color:#0B0B0B;font:600 1rem/1 var(--body);padding:1.05em 1.6em;border-radius:16px}
+.btn:hover{transform:none;opacity:.9}
+.btn svg{display:none}
+.hero .photo-bg{object-position:55% 40%;filter:brightness(1.02) contrast(1.05)}
+.hero::before{z-index:1;background:linear-gradient(90deg,rgba(8,12,9,.78) 0%,rgba(8,12,9,.45) 40%,rgba(8,12,9,0) 65%),linear-gradient(0deg,rgba(8,12,9,.55) 0%,rgba(8,12,9,0) 45%),linear-gradient(180deg,rgba(8,12,9,.5) 0,rgba(8,12,9,0) 16%)}
+.hero .copy{top:auto;bottom:9%;left:6%;right:auto;transform:none;align-items:flex-start;text-align:left;max-width:560px;padding:0}
+.hero .copy::before{display:none}
+.hero h1{font-size:clamp(2.8rem,5.4vw,5.2rem);line-height:1.02;text-align:left;text-shadow:none;margin:0 0 18px}
+.hero .foot{align-items:flex-start;text-align:left}
+.hero .foot p{text-align:left;margin-left:0;max-width:440px}
+@media (max-width:700px){
+  .hero::before{background:linear-gradient(0deg,rgba(8,12,9,.85) 0%,rgba(8,12,9,.5) 40%,rgba(8,12,9,0) 70%),linear-gradient(180deg,rgba(8,12,9,.5) 0,rgba(8,12,9,0) 16%)}
+  .hero .copy{top:auto;bottom:7%;left:0;right:0;padding:0 22px}
+  .hero h1{font-size:12vw}
+  .hero .foot{padding:0}
+  .hero .foot .btn{display:inline-flex}
+}
 </style>
 </head>
 <body>
@@ -351,10 +369,10 @@ h1,h2,h3{font-weight:800;letter-spacing:-.03em;line-height:1}
 <header class="hero" id="top">
   <div class="layer lb" data-depth=".18"><img class="scene back photo-bg" src="https://irp.cdn-website.com/2a40aa15/dms3rep/multi/opt/IMG_0161-1920w.jpeg" alt="A coach pressing a barbell overhead in front of the class at CrossFit Crawley" width="1920" height="930"><svg class="scene sign" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><text x="1016" y="731" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="800" font-size="9.5" fill="#1E2A3A">CROSSFIT</text></svg></div>
   <div class="copy">
-  <h1><small>The best hour of your day is</small>in the woods</h1>
+  <h1>The best hour of your day</h1>
   <div class="foot">
-    <p>Coached group classes in a hut in Tilgate Forest, for regular people who want to get fitter with friends cheering them on.</p>
-    <a class="btn" id="trail-start" href="#book">Book a meeting with a coach <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <p>Coached group classes for regular people, in a hut in Tilgate Forest.</p>
+    <a class="btn" id="trail-start" href="#book">Book a meeting with a coach</a>
   </div>
   </div>
 </header>
