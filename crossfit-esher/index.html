@@ -8,7 +8,7 @@
 <meta name="description" content="Coached CrossFit and HYROX for busy adults in Esher, with hot and cold rooms and a physio on site. Family run at Imber Court since 2013. Book a meeting with a coach.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&family=Libre+Caslon+Text:ital@1&family=Inter:wght@400;500;600&display=swap">
 <style>
 /* Big idea: the page is one of their sessions. It opens warm (timber walls, effort),
    cools to Esher blue at the recovery part (hot and cold rooms, physio, the reservoir next door)
@@ -35,7 +35,8 @@ h3{font-size:clamp(22px,2.2vw,28px);letter-spacing:-.02em;line-height:1.15}
 
 /* nav */
 nav{position:absolute;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:20px max(5vw,20px)}
-nav img{height:76px;width:auto}
+.wm{display:inline-block;color:#fff;text-decoration:none;font:500 17px/1 var(--display);letter-spacing:.32em;text-align:center}
+.wm em{display:block;font:italic 400 13px/1 "Libre Caslon Text",Georgia,serif;letter-spacing:.08em;margin-top:9px;opacity:.85}
 nav .btn{padding:14px 20px;font-size:15px}
 
 /* hero */
@@ -113,7 +114,7 @@ nav .btn{padding:14px 20px;font-size:15px}
 
 footer{background:var(--deep);color:#B7C7D2;padding:64px 0 120px;font-size:15px}
 footer .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
-footer img{height:64px;width:auto;margin-bottom:12px}
+footer .wm{margin-bottom:18px}
 footer h4{color:#fff;font:600 17px var(--display);margin:0 0 10px}
 footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
 footer a{color:#DCE8F0}
@@ -146,7 +147,7 @@ footer a{color:#DCE8F0}
   .wide img{aspect-ratio:4/3}
   footer .wrap{grid-template-columns:minmax(0,1fr)}
   .sticky{display:block}
-  nav img{height:64px}
+  .wm{font-size:14px;letter-spacing:.28em}.wm em{font-size:11.5px;margin-top:7px}
   nav .btn{display:none}
 }
 @media (prefers-reduced-motion:reduce){
@@ -157,11 +158,11 @@ footer a{color:#DCE8F0}
 }
 </style>
 </head>
-<body>
+<body id="top">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="truecol" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0.93 0 0 0 0  0 1 0 0 0.005  0 0 1.1 0 0.02  0 0 0 1 0"/></filter></svg>
 
 <nav>
-  <img src="https://static.wixstatic.com/media/fceb57_1074623c5e69406caa7d194a85c23c1f~mv2.png" alt="CrossFit Esher">
+  <a class="wm" href="#top" aria-label="CrossFit Esher, home">CROSSFIT ESHER<em>Est. 2013 · Ember Lane</em></a>
   <a class="btn" href="#book">Book a meeting with a coach</a>
 </nav>
 
@@ -275,7 +276,7 @@ footer a{color:#DCE8F0}
 <footer>
   <div class="wrap">
     <div>
-      <img src="https://static.wixstatic.com/media/fceb57_1074623c5e69406caa7d194a85c23c1f~mv2.png" alt="CrossFit Esher">
+      <a class="wm" href="#top" aria-label="CrossFit Esher, home">CROSSFIT ESHER<em>Est. 2013 · Ember Lane</em></a>
       <p>The gym that looks after you.</p>
     </div>
     <div>
