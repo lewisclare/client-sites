@@ -330,6 +330,7 @@ h1,h2,h3{font-weight:800;letter-spacing:-.03em;line-height:1}
 .hero .scene.sign{display:none}
 .hero::before{z-index:1;background:linear-gradient(180deg,rgba(6,12,8,.55) 0%,rgba(6,12,8,.15) 30%,rgba(6,12,8,.25) 60%,rgba(6,12,8,.85) 100%)}
 .hero .lf{z-index:2}
+.hero .hero-edge{position:absolute;left:0;bottom:-1px;width:100%;min-height:120px;height:auto;object-fit:cover;z-index:2;pointer-events:none}
 @media (max-width:700px){.hero .photo-bg{object-position:42% 50%}}
 </style>
 </head>
@@ -350,7 +351,7 @@ h1,h2,h3{font-weight:800;letter-spacing:-.03em;line-height:1}
 
 <header class="hero" id="top">
   <div class="layer lb" data-depth=".18"><img class="scene back photo-bg" src="https://irp.cdn-website.com/2a40aa15/dms3rep/multi/opt/IMG_0161-1920w.jpeg" alt="A coach pressing a barbell overhead in front of the class at CrossFit Crawley" width="1920" height="930"><svg class="scene sign" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><text x="1016" y="731" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="800" font-size="9.5" fill="#1E2A3A">CROSSFIT</text></svg></div>
-  <div class="layer lf" data-depth="-.06"><img class="scene front" src="img/hero-front.webp" alt="" width="1600" height="1000"></div>
+  <img class="hero-edge" src="img/treeline-edge.webp" alt="" aria-hidden="true">
   <div class="copy">
   <h1><small>The best hour of your day is</small>in the woods</h1>
   <div class="foot">
