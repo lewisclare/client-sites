@@ -28,6 +28,11 @@ a{color:inherit}
 .rv{opacity:0;transform:translateY(16px);transition:opacity 1.1s cubic-bezier(.2,.7,.2,1),transform 1.1s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
 
+.more{display:inline-flex;align-items:baseline;gap:8px;align-self:flex-start}
+.more .ar{transition:transform .3s}
+.more:hover .ar{transform:translateX(4px)}
+.form{position:relative;max-width:620px;margin:0 auto;text-align:left;background:#fff;border-radius:24px;padding:clamp(16px,3vw,32px);box-shadow:0 30px 60px -34px rgba(31,78,81,.35);min-height:200px}
+html{scroll-padding-top:24px}
 /* hero */
 .hero{position:relative;min-height:100svh;display:flex;flex-direction:column;overflow:hidden}
 .sun{position:absolute;inset:0;pointer-events:none;background:radial-gradient(60% 55% at 88% 8%,rgba(255,236,200,.75),transparent 70%)}
@@ -146,7 +151,7 @@ footer .small{margin-top:48px;color:#9FB7B6;font-size:13px}
   <div class="copy">
    <h1>Feel like <em>you</em> again.</h1>
    <p class="line">Expert training for pregnancy, after birth, perimenopause and beyond, in Romiley.</p>
-   <a class="btn" href="https://www.mpowered.fitness/schedule#/appointment/r/1628?user=8911&amp;center=1789&amp;id=4120">Book a meeting with Marianna</a>
+   <a class="btn" href="#book">Book a meeting with Marianna</a>
   </div>
  </div>
 </section>
@@ -160,10 +165,10 @@ footer .small{margin-top:48px;color:#9FB7B6;font-size:13px}
  </div></div>
  <div>
   <h2 class="t rv">Wherever you are right now.</h2>
-  <div class="item rv" data-i="0"><div class="frame ph"><img src="/mpowered/img/expecting.jpg" alt="" style="object-position:50% 40%" loading="lazy"></div><h3>Expecting</h3><p class="line">Stay strong and comfortable through pregnancy, with training that changes as your bump does.</p><a class="more" href="/mpowered/pregnancy-exercise-stockport/">Pregnancy training</a></div>
-  <div class="item rv" data-i="1"><div class="frame ph"><img src="/mpowered/img/afterbirth.jpg" alt="" style="object-position:30% 45%" loading="lazy"></div><h3>After birth</h3><p class="line">Ease back in with mum and baby courses, small groups and a coach who knows postnatal bodies.</p><a class="more" href="/mpowered/postnatal-personal-trainer-stockport/">Postnatal training</a></div>
-  <div class="item rv" data-i="2"><div class="frame ph"><img src="/mpowered/img/peri.jpg" alt="" style="object-position:55% 60%" loading="lazy"></div><h3>Perimenopause</h3><p class="line">Build real strength in a group of four, with coaches who understand what&rsquo;s changing.</p><a class="more" href="/mpowered/classes/small-group-pt/">Small group training</a></div>
-  <div class="item rv" data-i="3"><div class="frame ph"><img src="/mpowered/img/over55.jpg" alt="" style="object-position:60% 55%" loading="lazy"></div><h3>55 and over</h3><p class="line">Stay strong, steady and independent, at a pace that suits you.</p><a class="more" href="/mpowered/classes/over-55s/">Training over 55</a></div>
+  <div class="item rv" data-i="0"><div class="frame ph"><img src="/mpowered/img/expecting.jpg" alt="" style="object-position:50% 40%" loading="lazy"></div><h3>Expecting</h3><p class="line">Stay strong and comfortable through pregnancy, with training that changes as your bump does.</p><a class="more" href="#book">Book a meeting to see if pregnancy training is right for you <span class="ar" aria-hidden="true">&rarr;</span></a></div>
+  <div class="item rv" data-i="1"><div class="frame ph"><img src="/mpowered/img/afterbirth.jpg" alt="" style="object-position:30% 45%" loading="lazy"></div><h3>After birth</h3><p class="line">Ease back in with mum and baby courses, small groups and a coach who knows postnatal bodies.</p><a class="more" href="#book">Book a meeting to see if postnatal training is right for you <span class="ar" aria-hidden="true">&rarr;</span></a></div>
+  <div class="item rv" data-i="2"><div class="frame ph"><img src="/mpowered/img/peri.jpg" alt="" style="object-position:55% 60%" loading="lazy"></div><h3>Perimenopause</h3><p class="line">Build real strength in a group of four, with coaches who understand what&rsquo;s changing.</p><a class="more" href="#book">Book a meeting to see if small group training is right for you <span class="ar" aria-hidden="true">&rarr;</span></a></div>
+  <div class="item rv" data-i="3"><div class="frame ph"><img src="/mpowered/img/over55.jpg" alt="" style="object-position:60% 55%" loading="lazy"></div><h3>55 and over</h3><p class="line">Stay strong, steady and independent, at a pace that suits you.</p><a class="more" href="#book">Book a meeting to see if training over 55 is right for you <span class="ar" aria-hidden="true">&rarr;</span></a></div>
   
   <div class="end"></div>
  </div>
@@ -173,7 +178,7 @@ footer .small{margin-top:48px;color:#9FB7B6;font-size:13px}
  <div class="rv">
   <h2>Looked after by <em>Marianna.</em></h2>
   <p class="line">Award winning personal trainer, pre and postnatal specialist and Mummy MOT Fit Pro. And a mum herself.</p>
-  <a class="more" href="https://www.mpowered.fitness/schedule#/appointment/r/1628?user=8911&amp;center=1789&amp;id=4120">Book a free consultation with Marianna</a>
+  <a class="more" href="#book">Book a free consultation with Marianna <span class="ar" aria-hidden="true">&rarr;</span></a>
  </div>
  <div class="frame rv"><img src="/mpowered/img/marianna.jpg" alt="Marianna in her studio, leaning on the bar of the rack"></div>
 </section>
@@ -203,7 +208,7 @@ footer .small{margin-top:48px;color:#9FB7B6;font-size:13px}
  </g></svg>
  <h2 class="rv">Let&rsquo;s find what&rsquo;s right for <em>you.</em></h2>
  <p class="line rv">Tell Marianna where you are, and she&rsquo;ll point you to the right class or plan.</p>
- <a class="btn" href="https://www.mpowered.fitness/schedule#/appointment/r/1628?user=8911&amp;center=1789&amp;id=4120">Book a meeting with Marianna</a>
+ <div class="form" id="book"><div data-gymgrow-form="mpoweredfitness-discovery-meeting"></div></div>
 </section>
 
 <footer id="footer">
@@ -217,7 +222,7 @@ footer .small{margin-top:48px;color:#9FB7B6;font-size:13px}
  </div>
  <p class="small">&copy; Mpowered Fitness Ltd</p>
 </footer>
-<div class="bar" id="bar"><a class="btn" href="https://www.mpowered.fitness/schedule#/appointment/r/1628?user=8911&amp;center=1789&amp;id=4120">Book a meeting with Marianna</a></div>
+<div class="bar" id="bar"><a class="btn" href="#book">Book a meeting with Marianna</a></div>
 <script>{
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.2});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
@@ -229,4 +234,5 @@ let hv=true,cv=false;const upd=()=>bar.classList.toggle('on',!hv&&!cv);
 const bo=new IntersectionObserver(es=>es.forEach(e=>{if(e.target===hero)hv=e.isIntersecting;else cv=e.isIntersecting;upd()}));
 bo.observe(hero);bo.observe(cl);
 }</script>
+<script src="https://revenueos.gymgrow.ai/embed.js" async></script>
 </body></html>
