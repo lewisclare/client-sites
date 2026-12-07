@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#310E14">
 <meta name="robots" content="noindex, nofollow">
 <title>KONCPT | Reformer Pilates in Ulverston, opening 2 January</title>
 <meta name="description" content="KONCPT is a new reformer Pilates studio in Ulverston. It opens on 2 January. Book your first 28 days online.">
@@ -11,7 +12,7 @@
 <style>
 :root{--ox:#310E14;--ox2:#3d161d;--cream:#EEEBDC;--paper:#F4F0E6;--plaster:#D9CFC2;--clay:#9C5B43;--ink:#2a1418;--mut:#6f5d5a}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;background:#310E14}
 body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%}
 h1,h2,h3{font-family:Marcellus,serif;font-weight:400;margin:0;text-wrap:balance;letter-spacing:.005em}
@@ -20,7 +21,7 @@ h2{font-size:clamp(32px,4.4vw,56px);line-height:1.06}
 h3{font-size:24px;line-height:1.2}
 p{margin:0 0 14px;max-width:58ch}
 .wrap{max-width:1200px;margin:0 auto;padding:0 max(5vw,20px)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--cream);color:var(--ox);border-radius:16px;padding:15px 24px;font:600 16px Inter,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .2s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--cream);color:var(--ox);border-radius:34px 34px 6px 6px;padding:17px 30px 14px;font:18px/1.2 Marcellus,serif;letter-spacing:.03em;text-decoration:none;border:0;cursor:pointer;transition:opacity .2s}
 .btn:hover{opacity:.88}
 .cta{margin-top:34px}
 .btn.dark{background:var(--ox);color:var(--cream)}
@@ -35,12 +36,14 @@ p{margin:0 0 14px;max-width:58ch}
 .top.solid{background:rgba(49,14,20,.94);backdrop-filter:blur(6px)}
 .top .brand{display:flex;align-items:center;gap:12px;color:inherit;text-decoration:none;font:20px Marcellus,serif;letter-spacing:.18em}
 .top .brand img{width:42px;height:42px;border-radius:10px}
-.top .btn{padding:11px 18px;font-size:15px}
+.top .btn{padding:12px 20px 9px;font-size:16px;border-radius:26px 26px 5px 5px}
 
 /* hero */
 .hero{background:var(--ox);color:var(--cream);padding:130px 0 170px;position:relative}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px;align-items:center}
-.hero p.lead{font-size:20px;color:#e3dccb;margin:22px 0 30px;max-width:44ch}
+.hero p.lead{font-size:20px;color:#e3dccb;margin:16px 0 0;max-width:40ch}
+.hero h1+p.lead{margin-top:26px}
+.hero .wrap>div>.btn{margin-top:32px}
 .hero .when{font:22px Bellefair,serif;color:#d8cbb6;margin-top:26px}
 .archbox{position:relative;justify-self:center;width:min(100%,440px)}
 .arch{border-radius:999px 999px 0 0;overflow:hidden;aspect-ratio:3/4}
@@ -128,12 +131,15 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
 footer a{color:var(--cream)}
 
 @media(max-width:860px){
- .hero{min-height:100svh;padding:92px 0 40px;display:flex;align-items:center}
+ .hero{min-height:100vh;min-height:100lvh;padding:92px 0 40px;display:flex;align-items:center}
  .hero .wrap{gap:28px;width:100%}
  .hero .when{display:none}
  .hero .wrap>div>.btn{margin-top:24px}
- .hero .archbox{width:min(58%,230px)}
- .hero p.lead{font-size:18px;margin:18px 0 0}
+ .hero .archbox{display:none}
+ .hero h1{font-size:44px}
+ .hero p.lead{font-size:19px}
+ .hero p.lead{font-size:18px;margin:12px 0 0;max-width:30ch}
+ .hero h1+p.lead{margin-top:22px}
  .hero-card{margin-top:24px}
  .team .wrap{grid-template-columns:1fr;gap:32px}.tarch{width:min(70vw,280px)}
  .hero .wrap,.end .wrap,.qs .wrap{grid-template-columns:1fr}
@@ -168,7 +174,9 @@ footer a{color:var(--cream)}
   <div class="wrap">
     <div>
       <h1>Be one of the first to join Ulverston's new Pilates studio</h1>
-      <p class="lead">KONCPT opens on 2 January. You'll do Pilates on a reformer, a sliding bed with springs that makes your muscles work without heavy weights. It's gentle enough for your first ever class, and hard enough if you already train.</p>
+      <p class="lead">KONCPT opens on 2 January.</p>
+      <p class="lead">You'll do Pilates on a reformer. It's a sliding bed with springs that makes your muscles work, without heavy weights.</p>
+      <p class="lead">It's gentle enough for your first ever class, and hard enough if you already train.</p>
       <a class="btn" href="#claim">Book your first 28 days</a>
     </div>
     <div class="archbox">
