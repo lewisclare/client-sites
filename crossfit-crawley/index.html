@@ -278,6 +278,51 @@ h1,h2,h3{font-weight:800;letter-spacing:-.03em;line-height:1}
   .hero .copy::before{display:none}
   .hero h1{top:-430px;font-size:13.5vw;line-height:1}
 }
+
+/* ===== improvements pass 07/12 ===== */
+:root{--dim:rgba(255,255,255,.88)}
+.label{color:rgba(255,255,255,.8);font-size:.84rem}
+.nav .logo img,footer img{filter:brightness(0) invert(1)}
+/* hero layers + parallax */
+.hero .layer{position:absolute;inset:-6% 0 0 0;will-change:transform}
+.hero .layer .scene{position:absolute;inset:0}
+.hero .lb{z-index:0}.hero .lf{z-index:2;inset:0 0 -8% 0}
+.hero .copy{opacity:var(--fade,1)}
+/* painted treeline edges carry the forest down the page */
+.photo .edge,.quote .edge{position:absolute;left:0;bottom:-1px;width:100%;height:auto;z-index:2;pointer-events:none;object-fit:cover;filter:none}
+.photo .edge{min-height:90px}
+.quote .edge.top{top:-1px;bottom:auto;transform:scaleY(-1);z-index:2}
+.c1 .photo::after,.c4 .big::after{background:linear-gradient(180deg,rgba(11,18,13,.35) 0%,transparent 25%)}
+/* tighter rhythm */
+.chapter{padding:80px 0}
+.c1{padding-top:0}
+.c2{padding-top:40px}
+.c4{padding:20px 0 90px}
+.times{padding:80px 0 60px}
+.quote{padding:170px 0 140px}
+/* progress: full width photo, quote laid over it */
+.c3{padding:40px 0 80px;position:relative}
+.c3 .photo.full{height:min(92vh,860px);margin:0}
+.c3 .photo.full::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(8,14,10,.82) 0%,rgba(8,14,10,.55) 40%,transparent 75%)}
+.c3 .wrap{position:absolute;left:0;right:0;top:50%;transform:translateY(-55%);z-index:3;display:block}
+.c3 .text{max-width:560px}
+.c3 .text p{color:var(--dim)}
+.c3 blockquote{font-size:2rem}
+@media (max-width:900px){.c3 .photo.full{height:auto;min-height:760px}.c3 .wrap{top:auto;bottom:110px;transform:none}.c3 .photo.full::after{background:linear-gradient(180deg,transparent 15%,rgba(8,14,10,.9) 60%)}}
+/* phone hero: one full screen scene, button inside */
+@media (max-width:700px){
+  .hero{height:100svh;min-height:640px;max-height:none;padding-top:0;margin-top:-76px}
+  .hero .layer .scene,.hero .scene{height:100%;width:100%;transform:none;aspect-ratio:auto;object-position:63% 50%}
+  .hero .copy{position:absolute;inset:auto 0 auto 0;top:36%;transform:none;display:flex;flex-direction:column;align-items:flex-start;padding:0 22px}
+  .hero .copy::before{display:block;width:140%;height:130%;left:30%}
+  .hero h1{position:static;font-size:12.5vw;text-align:left;padding:0;margin:0 0 18px}
+  .hero .foot{padding:0;text-align:left}
+  .hero .foot p{font-size:1.02rem;margin:0 0 20px;text-align:left}
+  .hero .foot .btn{display:inline-flex}
+  .hero .scene.sign{display:none}
+  .hero::before{background:linear-gradient(180deg,rgba(6,12,8,.4) 0%,transparent 18%,transparent 45%,rgba(6,12,8,.75) 100%)}
+  .chapter{padding:56px 0}
+}
 </style>
 </head>
 <body>
@@ -296,8 +341,8 @@ h1,h2,h3{font-weight:800;letter-spacing:-.03em;line-height:1}
 </nav>
 
 <header class="hero" id="top">
-  <img class="scene back" src="img/hero.jpg" alt="" width="1600" height="1000">
-  <svg class="scene sign" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><text x="1016" y="731" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="800" font-size="9.5" fill="#1E2A3A">CROSSFIT</text></svg>
+  <div class="layer lb" data-depth=".18"><img class="scene back" src="img/hero-back.jpg" alt="" width="1600" height="1000"><svg class="scene sign" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><text x="1016" y="731" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="800" font-size="9.5" fill="#1E2A3A">CROSSFIT</text></svg></div>
+  <div class="layer lf" data-depth="-.06"><img class="scene front" src="img/hero-front.webp" alt="" width="1600" height="1000"></div>
   <div class="copy">
   <h1><small>The best hour of your day is</small>in the woods</h1>
   <div class="foot">
@@ -310,7 +355,7 @@ h1,h2,h3{font-weight:800;letter-spacing:-.03em;line-height:1}
 <div class="trail-zone" id="trail-zone">
 
   <section class="chapter c1" id="people">
-    <figure class="photo reveal"><img src="https://irp.cdn-website.com/2a40aa15/dms3rep/multi/opt/CC+Hom+page+photo-1920w.jpg" alt="The whole CrossFit Crawley crew together in the gym" loading="lazy"><figcaption class="label">The CrossFit Crawley crew, Tilgate Forest</figcaption></figure>
+    <figure class="photo reveal"><img src="https://irp.cdn-website.com/2a40aa15/dms3rep/multi/opt/CC+Hom+page+photo-1920w.jpg" alt="The whole CrossFit Crawley crew together in the gym" loading="lazy"><img class="edge" src="img/treeline-edge.webp" alt="" aria-hidden="true"><figcaption class="label">The CrossFit Crawley crew, Tilgate Forest</figcaption></figure>
     <div class="wrap">
       <div class="text reveal">
         <h2>Your people are already here</h2>
@@ -338,18 +383,16 @@ h1,h2,h3{font-weight:800;letter-spacing:-.03em;line-height:1}
   </section>
 
   <section class="chapter c3" id="progress">
-    <div class="wrap">
-      <div class="text reveal">
+    <figure class="photo full"><img src="https://irp.cdn-website.com/2a40aa15/dms3rep/multi/opt/IMG_6840-1920w.jpeg" alt="A member hanging from the pull up bar" loading="lazy"><img class="edge" src="img/treeline-edge.webp" alt="" aria-hidden="true"></figure>
+    <div class="wrap"><div class="text reveal">
         <h2>You'll surprise yourself</h2>
         <p>Strength, fitness and confidence creep up on you. One week it's your first pull up. A few months later you're the one cheering on the new starter.</p>
         <blockquote>"What started as me nervously walking through the doors 20 weeks ago has now turned into training 5 days a week."<cite class="label">Emily, member</cite></blockquote>
-      </div>
-      <figure class="photo reveal"><img src="https://irp.cdn-website.com/2a40aa15/dms3rep/multi/opt/IMG_6840-1920w.jpeg" alt="A member hanging from the pull up bar" loading="lazy"></figure>
-    </div>
+      </div></div>
   </section>
 
   <section class="chapter c4" id="outside">
-    <figure class="photo big reveal"><img src="https://irp.cdn-website.com/2a40aa15/dms3rep/multi/opt/IMG_0563-1920w.jpeg" alt="Members together on a sandy outdoor court" loading="lazy"></figure>
+    <figure class="photo big reveal"><img src="https://irp.cdn-website.com/2a40aa15/dms3rep/multi/opt/IMG_0563-1920w.jpeg" alt="Members together on a sandy outdoor court" loading="lazy"><img class="edge" src="img/treeline-edge.webp" alt="" aria-hidden="true"></figure>
     <div class="wrap">
       <div class="panel text reveal">
         <h2>It's more fun out here</h2>
@@ -365,6 +408,7 @@ h1,h2,h3{font-weight:800;letter-spacing:-.03em;line-height:1}
   </section>
 
   <section class="quote" id="reviews">
+    <img class="edge top" src="img/treeline-edge.webp" alt="" aria-hidden="true">
     <img class="qbg" src="https://irp.cdn-website.com/2a40aa15/dms3rep/multi/IMG_1838.jpeg" alt="" loading="lazy">
     <div class="wrap reveal">
       <blockquote>"I am 59 years old, overweight, unfit and feel weak.<span>Come and join me and we'll be beginners together."</span></blockquote>
@@ -393,7 +437,7 @@ h1,h2,h3{font-weight:800;letter-spacing:-.03em;line-height:1}
     </div>
     <div class="stage">
       <img class="endscene" src="img/hut-end.jpg" alt="A watercolour of the CrossFit Crawley hut in Tilgate Forest" width="1600" height="640" loading="lazy">
-      <svg class="endscene" viewBox="0 0 1600 640" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><text x="757" y="392" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="800" font-size="54" fill="#1E2A3A">CROSSFIT</text><text x="757" y="414" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="16" letter-spacing="4" fill="#1E2A3A">CRAWLEY</text></svg>
+      <svg class="endscene" viewBox="0 0 1600 640" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><text x="757" y="392" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="800" font-size="40" fill="#1E2A3A">CROSSFIT</text><text x="757" y="414" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="16" letter-spacing="4" fill="#1E2A3A">CRAWLEY</text></svg>
     </div>
   </section>
 </div>
@@ -448,6 +492,9 @@ h1,h2,h3{font-weight:800;letter-spacing:-.03em;line-height:1}
 
   const sticky=document.getElementById('sticky'),book=document.querySelector('.book');
   const nav=document.querySelector('.nav');
+  const layers=[...document.querySelectorAll('.hero .layer')],hc=document.querySelector('.hero .copy'),reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function para(){if(reduce)return;const y=Math.min(scrollY,innerHeight);layers.forEach(l=>l.style.transform=`translate3d(0,${y*l.dataset.depth}px,0)`);if(hc)hc.style.setProperty('--fade',Math.max(0,1-y/(innerHeight*.6)))}
+  addEventListener('scroll',()=>requestAnimationFrame(para),{passive:true});
   function update(){nav.classList.toggle('top',scrollY<40);sticky.classList.toggle('hide',book.getBoundingClientRect().top<innerHeight*.85||scrollY<innerHeight*.6)}
   addEventListener('scroll',update,{passive:true});update();
 })();
