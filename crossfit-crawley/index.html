@@ -323,6 +323,14 @@ h1,h2,h3{font-weight:800;letter-spacing:-.03em;line-height:1}
   .hero::before{background:linear-gradient(180deg,rgba(6,12,8,.4) 0%,transparent 18%,transparent 45%,rgba(6,12,8,.75) 100%)}
   .chapter{padding:56px 0}
 }
+
+/* hero v5: the real gym, framed by the painted forest */
+.hero{background:#0B120D}
+.hero .photo-bg{object-position:50% 40%;filter:contrast(1.06) saturate(.92) brightness(.82)}
+.hero .scene.sign{display:none}
+.hero::before{z-index:1;background:linear-gradient(180deg,rgba(6,12,8,.55) 0%,rgba(6,12,8,.15) 30%,rgba(6,12,8,.25) 60%,rgba(6,12,8,.85) 100%)}
+.hero .lf{z-index:2}
+@media (max-width:700px){.hero .photo-bg{object-position:42% 50%}}
 </style>
 </head>
 <body>
@@ -341,7 +349,7 @@ h1,h2,h3{font-weight:800;letter-spacing:-.03em;line-height:1}
 </nav>
 
 <header class="hero" id="top">
-  <div class="layer lb" data-depth=".18"><img class="scene back" src="img/hero-back.jpg" alt="" width="1600" height="1000"><svg class="scene sign" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><text x="1016" y="731" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="800" font-size="9.5" fill="#1E2A3A">CROSSFIT</text></svg></div>
+  <div class="layer lb" data-depth=".18"><img class="scene back photo-bg" src="https://irp.cdn-website.com/2a40aa15/dms3rep/multi/opt/IMG_0161-1920w.jpeg" alt="A coach pressing a barbell overhead in front of the class at CrossFit Crawley" width="1920" height="930"><svg class="scene sign" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><text x="1016" y="731" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="800" font-size="9.5" fill="#1E2A3A">CROSSFIT</text></svg></div>
   <div class="layer lf" data-depth="-.06"><img class="scene front" src="img/hero-front.webp" alt="" width="1600" height="1000"></div>
   <div class="copy">
   <h1><small>The best hour of your day is</small>in the woods</h1>
