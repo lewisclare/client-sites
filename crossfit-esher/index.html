@@ -131,7 +131,7 @@ nav .btn:hover{background:rgba(255,255,255,.12)}
 .book{background:var(--paper);padding:clamp(80px,11vw,150px) 0}
 .book .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);grid-template-areas:'intro form' 'steps form';column-gap:clamp(32px,5vw,80px);align-items:start}
 .book h2{font-size:clamp(36px,4.2vw,58px);max-width:13ch}
-.book .form{align-self:stretch;display:flex;flex-direction:column;justify-content:center}.book .intro{grid-area:intro}.book .steps{grid-area:steps}.book .form{grid-area:form}
+.book .form{position:sticky;top:90px}.book .intro{grid-area:intro}.book .steps{grid-area:steps}.book .form{grid-area:form}
 .book .lead{color:var(--soft);max-width:44ch;margin:22px 0 32px}
 .book ol{margin:0;padding:0;list-style:none;counter-reset:s}
 .book li{counter-increment:s;padding:20px 0 20px 46px;position:relative;border-top:1px solid #E3E0DA}
@@ -140,7 +140,7 @@ nav .btn:hover{background:rgba(255,255,255,.12)}
 .book li span{color:var(--soft)}
 .where{margin-top:28px;padding:22px;border-radius:16px;background:var(--chalk);color:var(--ink)}
 .where a{color:var(--ink);text-decoration-color:var(--sea);text-decoration-thickness:2px;text-underline-offset:4px}
-.form{background:#141619;border-radius:20px;padding:clamp(20px,3.5vw,48px);min-height:560px}
+.form{background:#141619;border-radius:20px;padding:clamp(20px,3.5vw,44px);min-height:480px}
 
 footer{background:var(--deep);color:#B7C7D2;padding:64px 0 120px;font-size:15px}
 footer .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
@@ -164,7 +164,7 @@ footer a{color:#DCE8F0}
   .fits li{gap:8px}.you .photo{position:static;order:-1}
   .book .row{grid-template-areas:'intro' 'form' 'steps';row-gap:28px}
   .book .lead{margin-bottom:0}
-  .form{min-height:0}
+  .form{min-height:0}.book .form{position:static}
   .stack{margin-bottom:40px}
   .stack .b{right:4%;bottom:-10%;width:46%;border-width:6px}
   .day{grid-template-columns:minmax(0,1fr);gap:4px;padding:22px 0}
