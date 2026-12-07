@@ -21,9 +21,8 @@ a{color:inherit}
 .big i{font-family:var(--acc);font-style:italic;font-weight:800;color:transparent;-webkit-text-stroke:.025em var(--gold);letter-spacing:0;padding:0 .03em}
 .classes li b i,.form .t i{color:inherit;-webkit-text-stroke:0}
 .mono{font:400 12px/1.65 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--bone)}
-.btn{display:inline-flex;align-items:center;gap:12px;background:var(--gold);color:#17120a;font:600 15px/1 Inter;text-decoration:none;padding:15px 22px 15px 16px;border-radius:16px;transition:transform .25s,background .25s}
-.btn:before{content:"";width:26px;height:26px;border-radius:50%;background:#17120a url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Cpath d='M10 8l8 5-8 5z' fill='%23E9A23B'/%3E%3C/svg%3E") center/26px no-repeat;flex:none}
-.btn:hover{transform:translateY(-1px);background:#f0b55a}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--gold);color:#17120a;font:600 15px/1 Inter;text-decoration:none;padding:16px 24px;border-radius:12px;transition:background .2s}
+.btn:hover{background:#f0b55a}
 .btn:focus-visible{outline:2px solid var(--bone);outline-offset:4px}
 .photo{position:relative;overflow:hidden;background:#2a2620}
 .photo img{width:100%;height:100%;object-fit:cover;filter:saturate(1.06) contrast(1.04)}
@@ -80,6 +79,15 @@ a{color:inherit}
 .classes li span{color:var(--fog)}
 @media(max-width:700px){.classes li{grid-template-columns:1fr;gap:4px}}
 
+/* coaches */
+.coaches{padding:clamp(100px,12vw,170px) 0;border-top:1px solid var(--line)}
+.coaches h2{font-size:clamp(60px,9vw,150px)}
+.coaches .lead{color:#ddd6c9;font-size:19px;max-width:520px;margin:22px 0 46px}
+.crew{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:clamp(14px,2vw,26px);align-items:end}
+.crew figure{margin:0}.crew .ph{aspect-ratio:4/5;background:#1d1c18;border:1px dashed var(--line);display:grid;place-items:center;font:400 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--fog)}
+.crew figure:first-child .ph{aspect-ratio:4/5.6}
+.crew figcaption{padding-top:14px;display:flex;flex-direction:column}.crew b{font:800 30px/1 var(--head);text-transform:uppercase}.crew span{color:var(--fog);font-size:15px}
+@media(max-width:760px){.crew{grid-template-columns:1fr 1fr}.crew figure:first-child{grid-column:1/-1}}
 /* booking */
 .target{padding:clamp(110px,13vw,180px) 0;border-top:1px solid var(--line)}
 .target .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,6vw,90px);align-items:start}
@@ -110,6 +118,7 @@ footer ul{list-style:none;margin:12px 0 0;padding:0}footer li{margin:6px 0}
     <ul>
       <li><a href="#quote">The squad</a></li>
       <li><a href="#classes">Classes</a></li>
+      <li><a href="#coaches">Coaches</a></li>
       <li><a href="#base">Find us</a></li>
       <li class="cta"><a href="#target">Book a meeting</a></li>
     </ul>
@@ -134,7 +143,7 @@ footer ul{list-style:none;margin:12px 0 0;padding:0}footer li{margin:6px 0}
   <div class="photo"><img src="https://cdn.prod.website-files.com/66e20568b7917f40e0e6271a/66e824e34d4abc545a93f7d6_Community%20in%20Crewe%2C%20CHS.webp" alt="The CWone community together in the gym" loading="lazy"></div>
   <div class="wrap">
     <h2 class="big rise">Your squ<i>a</i>d<br>is waiting</h2>
-    <div class="side rise"><p class="mono">A group that knows your name by Wednesday, and notices when you miss a session.</p></div>
+    <div class="side rise"><p class="mono">Training on your own is hard to keep up. Here you train with a group who learn your name in the first week and notice when you miss a session.</p><a class="btn" href="#target">Book a meeting with a coach</a></div>
   </div>
 </section>
 
@@ -142,6 +151,7 @@ footer ul{list-style:none;margin:12px 0 0;padding:0}footer li{margin:6px 0}
   <div class="wrap reveal">
     <blockquote class="big">"I came to get fitter and ended up finding a group of people I <i>genuinely</i> care about."</blockquote>
     <p class="mono">Richard, CWone member. Rated 5.0 from 146 Google reviews.</p>
+    <p style="margin-top:28px"><a class="btn" href="#target">Book a meeting with a coach</a></p>
   </div>
 </section>
 
@@ -149,7 +159,7 @@ footer ul{list-style:none;margin:12px 0 0;padding:0}footer li{margin:6px 0}
   <div class="photo"><img src="https://cdn.prod.website-files.com/66e20568b7917f40e0e6271a/67713bc0091ce143b37760f1_IMG_8299.jpg" alt="A CWone coach working with a member" loading="lazy"></div>
   <div class="wrap">
     <h2 class="big rise">Every rep<br>c<i>o</i>ached</h2>
-    <div class="side rise"><p class="mono">A coach watches every lift and scales it to you, so your first session is doable.</p></div>
+    <div class="side rise"><p class="mono">New to the gym? A coach shows you every move and makes it easier, so your first session is doable. Already fit? The same coach pushes you further than you'd go on your own.</p><a class="btn" href="#target">Book a meeting with a coach</a></div>
   </div>
 </section>
 
@@ -157,7 +167,7 @@ footer ul{list-style:none;margin:12px 0 0;padding:0}footer li{margin:6px 0}
   <div class="photo"><img src="https://cdn.prod.website-files.com/66e20568b7917f40e0e6271a/68ab4af2bd73d0918cfea268_IMG_1177.JPG" alt="A member lifting in a strength class" loading="lazy"></div>
   <div class="wrap">
     <h2 class="big rise">Strong for<br>re<i>a</i>l life</h2>
-    <div class="side rise"><p class="mono">The shopping in one trip. Lifting the grandkids. The sofa when your mate moves house.</p></div>
+    <div class="side rise"><p class="mono">Get strong enough for everyday life: the shopping in one trip, picking up the grandkids, carrying the sofa when your mate moves house. Want more? We'll help you chase a new personal best.</p><a class="btn" href="#target">Book a meeting with a coach</a></div>
   </div>
 </section>
 
@@ -165,13 +175,13 @@ footer ul{list-style:none;margin:12px 0 0;padding:0}footer li{margin:6px 0}
   <div class="photo"><img src="https://cdn.prod.website-files.com/66e20568b7917f40e0e6271a/67712cea8e0dd25d85dcd057_IMG_5688.jpg" alt="Members of the Legends over 55s class" loading="lazy"></div>
   <div class="wrap">
     <h2 class="big rise">No one<br>left be<i>h</i>ind</h2>
-    <div class="side rise"><p class="mono">Any age, any fitness level. Never trained before? That's where most people start. Over 55? Our Legends class is strength, balance and a good laugh.</p></div>
+    <div class="side rise"><p class="mono">Any age, any fitness level. Never trained before? That's where most people start. Over 55? Our Legends class is strength, balance and a good laugh.</p><a class="btn" href="#target">Book a meeting with a coach</a></div>
   </div>
 </section>
 
 <section class="classes" id="classes">
   <div class="wrap">
-    <h2 class="big reveal">Choose y<i>o</i>ur unit</h2>
+    <h2 class="big reveal">Pick y<i>o</i>ur class</h2>
     <ul class="reveal">
       <li><b>Functional Fitness</b><span>Our main class. Strength, fitness and moves that make everyday life easier.</span></li>
       <li><b>Strength</b><span>Lifting, coached properly. Get stronger without getting hurt.</span></li>
@@ -183,14 +193,28 @@ footer ul{list-style:none;margin:12px 0 0;padding:0}footer li{margin:6px 0}
   </div>
 </section>
 
+<section class="coaches" id="coaches">
+  <div class="wrap">
+    <h2 class="big reveal">Meet your c<i>o</i>aches</h2>
+    <p class="lead reveal">The people who'll learn your name, check your form and cheer you through the last rep.</p>
+    <div class="crew reveal">
+      <figure><div class="ph">Photo to come</div><figcaption><b>Craig Williamson</b><span>Owner</span></figcaption></figure>
+      <figure><div class="ph">Photo to come</div><figcaption><b>Coach name</b><span>Role to come</span></figcaption></figure>
+      <figure><div class="ph">Photo to come</div><figcaption><b>Coach name</b><span>Role to come</span></figcaption></figure>
+    </div>
+    <p style="margin-top:40px" class="reveal"><a class="btn" href="#target">Book a meeting with a coach</a></p>
+  </div>
+</section>
+
 <section class="panel" id="base">
   <div class="photo"><img src="https://cdn.prod.website-files.com/66e20568b7917f40e0e6271a/66e824e07966c0e639bc7783_About%20Us%20in%20Crewe%2C%20CHS.webp" alt="Inside CWone Performance Centre" loading="lazy"></div>
   <div class="wrap">
-    <h2 class="big rise">Find the<br><i>B</i>ase</h2>
+    <h2 class="big rise">Find <i>u</i>s</h2>
     <div class="side rise">
       <p class="mono">Unit 1 to 3, Underwood Lane Business Park, Crewe CW1 3TJ. Round the corner from Bentley Motors.</p>
       <p class="mono">Mon to Fri 6am to 8pm. Sat and Sun mornings.</p>
       <p class="mono"><a href="https://maps.app.goo.gl/4wMR4emyQE9tiooz6" target="_blank" rel="noopener">Get directions</a> · 07545 758279</p>
+      <a class="btn" href="#target">Book a meeting with a coach</a>
     </div>
   </div>
 </section>
@@ -198,7 +222,7 @@ footer ul{list-style:none;margin:12px 0 0;padding:0}footer li{margin:6px 0}
 <section class="target" id="target">
   <div class="wrap grid">
     <div class="reveal">
-      <h2 class="big">Time on<br>tar<i>g</i>et</h2>
+      <h2 class="big">Come and<br>say hell<i>o</i></h2>
       <p class="lead">Your first step is a meeting with a coach. Come and see the gym, tell us what you're after and we'll plan the best way in. No experience needed, no obligation.</p>
     </div>
     <div class="form reveal">
