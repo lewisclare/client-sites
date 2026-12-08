@@ -2,325 +2,255 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0E0F0D">
 <title>CrossFit Crawley | Coached classes in Tilgate Forest</title>
-<meta name="description" content="Friendly coached CrossFit classes in a hut in Tilgate Forest, Crawley. For regular people who want to get fitter with friends cheering them on. Book a meeting with a coach.">
+<meta name="description" content="Coached group classes in a hut in Tilgate Forest, Crawley. For regular people who want to get fitter with friends cheering them on. Book a meeting with a coach.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Inter:wght@400;500;600&display=swap">
 <style>
-:root{
-  --forest:#16241B;--cream:#F3EFE4;--paper:#FBF8F0;--ink:#16241B;--soft:#4B5A50;
-  --lime:#E4ED42;--moss:#6E8B5B;--line:#DAD3C0;
-  --display:"Big Shoulders Display",Impact,sans-serif;--body:Inter,system-ui,sans-serif;
-}
+:root{--night:#0E0F0D;--coal:#161815;--chalk:#F4F1EA;--dim:rgba(244,241,234,.74);--line:rgba(244,241,234,.14);--display:Archivo,system-ui,sans-serif;--body:Inter,system-ui,sans-serif}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--cream) url(img/wc-paper.jpg) 0 0/800px repeat;color:var(--ink);font:400 1.0625rem/1.7 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+html{background:var(--night);scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:var(--chalk);font:400 1.06rem/1.65 var(--body);-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%}
 a{color:inherit}
-h1,h2,h3{font-family:var(--display);font-weight:900;letter-spacing:.005em;line-height:.95;margin:0;text-wrap:balance}
-h2{font-size:clamp(2.6rem,5.8vw,4.6rem)}
+h1,h2,h3{font-family:var(--display);font-weight:800;letter-spacing:-.03em;line-height:1.02;margin:0}
+h2{font-size:clamp(2.2rem,4.6vw,3.9rem)}
 p{margin:0 0 1em}
-.lime{color:var(--lime)}
-.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
-.btn{display:inline-flex;align-items:center;gap:.6em;background:var(--lime);color:var(--forest);font:700 1.05rem/1 var(--body);padding:1.05em 1.5em;border-radius:16px;text-decoration:none;border:0;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease;box-shadow:0 2px 0 rgba(0,0,0,.18)}
-.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.18)}
-.btn.dark{background:var(--forest);color:var(--cream)}
-.btn svg{width:18px;height:18px}
-
-/* painted sections: forest painting with watercolour edges */
-.painted{background:#2c4633 url(img/wc-forest.jpg) center/cover;color:var(--cream);
-  -webkit-mask-image:url(img/wc-mask-top.png),linear-gradient(#000,#000),url(img/wc-mask-bottom.png);
-  -webkit-mask-size:100% 80px,100% calc(100% - 158px),100% 80px;-webkit-mask-position:top,center,bottom;-webkit-mask-repeat:no-repeat;
-  mask-image:url(img/wc-mask-top.png),linear-gradient(#000,#000),url(img/wc-mask-bottom.png);
-  mask-size:100% 80px,100% calc(100% - 158px),100% 80px;mask-position:top,center,bottom;mask-repeat:no-repeat}
-.painted.no-top{-webkit-mask-image:linear-gradient(#000,#000),url(img/wc-mask-bottom.png);-webkit-mask-size:100% calc(100% - 79px),100% 80px;-webkit-mask-position:top,bottom;
-  mask-image:linear-gradient(#000,#000),url(img/wc-mask-bottom.png);mask-size:100% calc(100% - 79px),100% 80px;mask-position:top,bottom}
-.painted.no-bottom{-webkit-mask-image:url(img/wc-mask-top.png),linear-gradient(#000,#000);-webkit-mask-size:100% 80px,100% calc(100% - 79px);-webkit-mask-position:top,bottom;
-  mask-image:url(img/wc-mask-top.png),linear-gradient(#000,#000);mask-size:100% 80px,100% calc(100% - 79px);mask-position:top,bottom}
+.wrap{width:min(1180px,100% - 48px);margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--chalk);color:#0B0B0B;font:600 1rem/1 var(--body);padding:1.1em 1.6em;border-radius:16px;text-decoration:none;transition:opacity .2s}
+.btn:hover{opacity:.88}
+.cta{margin-top:36px}
 
 /* nav */
-.nav{position:sticky;top:0;z-index:50;background:rgba(243,239,228,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:24px}
-.nav .logo img{height:52px;width:auto}
-.nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;font-weight:600;font-size:.98rem}
-.nav ul a{text-decoration:none}
-.nav ul a:hover{color:var(--moss)}
-.nav .btn{padding:.85em 1.2em;font-size:.95rem}
-@media (max-width:900px){.nav ul{display:none}.nav .btn{display:none}}
+.nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s}
+.nav .wrap{display:flex;align-items:center;gap:32px;height:76px}
+.nav .logo img{height:42px;filter:brightness(0) invert(1)}
+.nav ul{display:flex;gap:28px;list-style:none;margin:0 0 0 auto;padding:0}
+.nav ul a{text-decoration:none;font-weight:500;font-size:.95rem}
+.nav .btn{padding:.85em 1.2em;font-size:.92rem}
+.nav.solid{background:rgba(14,15,13,.92);backdrop-filter:blur(10px)}
+@media (max-width:900px){.nav ul{display:none}.nav .btn{margin-left:auto}}
+@media (max-width:520px){.nav .btn{display:none}}
 
-/* hero: the painted forest, headline in the trees */
-.hero{position:relative;min-height:calc(100svh - 76px);display:grid;place-items:center;text-align:center;padding:80px 0 160px;overflow:hidden}
-.hero .inner{position:relative;z-index:2;max-width:980px;padding:0 24px}
-.hero h1{font-size:clamp(3.4rem,9.6vw,8.4rem);text-shadow:0 4px 30px rgba(10,20,12,.45)}
-.hero .sub{font-size:clamp(1.1rem,1.6vw,1.35rem);color:#E3E8DA;max-width:34em;margin:28px auto 36px;text-shadow:0 2px 14px rgba(10,20,12,.6)}
-.hero .stars{display:block;margin-top:22px;font-weight:600;color:#E3E8DA;font-size:.98rem}
-.hero .stars b{color:var(--lime);letter-spacing:2px;margin-right:6px}
-.hero .snap{position:absolute;z-index:1;width:clamp(170px,15vw,250px)}
-.hero .snap.s1{left:-40px;bottom:120px;--r:-7deg}
-.hero .snap.s2{right:-40px;top:60px;--r:6deg}
-@media (max-width:900px){.hero{padding:56px 0 150px}.hero .snap{display:none}}
-
-/* snapshots pinned with tape */
-.snap{background:#fff;padding:10px 10px 16px;box-shadow:0 14px 34px rgba(22,36,27,.25);transform:rotate(var(--r,0deg));transition:transform .5s ease}
-.snap img{width:100%;aspect-ratio:1/1.08;object-fit:cover}
-.snap::before{content:"";position:absolute;left:50%;top:-12px;width:90px;height:26px;transform:translateX(-50%) rotate(-3deg);background:rgba(228,237,66,.72);box-shadow:0 1px 2px rgba(0,0,0,.1)}
-.snap{position:relative}
-.snap:hover{transform:rotate(0deg) scale(1.03)}
-
-/* trail */
-.trail-zone{position:relative}
-#trail{position:absolute;left:0;top:0;width:100%;pointer-events:none;z-index:1;overflow:visible}
-#trail .dots{fill:none;stroke:var(--moss);stroke-opacity:.75;stroke-width:5;stroke-linecap:round;stroke-dasharray:0 16}
-#trail .runner{fill:var(--lime);stroke:var(--forest);stroke-width:3}
-.pin{width:24px;height:24px;border-radius:50%;background:var(--paper);border:4px solid var(--moss);margin-bottom:22px;transition:background .4s ease,transform .4s ease}
-.pin.on{background:var(--lime);border-color:var(--forest);transform:scale(1.2)}
-.clearing{position:relative;z-index:2;padding:110px 0}
-.clearing .text{max-width:470px;position:relative;z-index:3}
-.clearing .text p{font-size:1.15rem;color:var(--soft)}
-.clearing h2{margin-bottom:24px}
-.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
-.reveal.in{opacity:1;transform:none}
-
-/* photos that bleed off the page with a painted edge */
-.bleed{position:relative}
-.bleed img{width:100%;height:100%;object-fit:cover;
-  -webkit-mask:url(img/wc-photo-mask-a.png) center/100% 100% no-repeat;mask:url(img/wc-photo-mask-a.png) center/100% 100% no-repeat}
-.bleed.b img{-webkit-mask-image:url(img/wc-photo-mask-b.png);mask-image:url(img/wc-photo-mask-b.png)}
-
-.c1 .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}
-.c1 .bleed{margin-left:calc(-1 * max(24px,(100vw - 1180px)/2 + 24px) - 40px);height:620px}
-.c3 .wrap{display:grid;grid-template-columns:.75fr 1.25fr;gap:48px;align-items:center}
-.c3 .bleed{margin-right:calc(-1 * max(24px,(100vw - 1180px)/2 + 24px) - 40px);height:640px}
-.c3 blockquote{margin:28px 0 0;font:800 1.7rem/1.1 var(--display);color:var(--forest)}
-.c3 blockquote cite{display:block;font:600 .95rem/1.4 var(--body);color:var(--soft);margin-top:10px;font-style:normal}
-
-.c2 .wrap,.c4 .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
-.c4 .wrap{grid-template-columns:1.2fr .8fr}
-.c4 .text{order:2}
-.scatter{position:relative;height:600px}
-.scatter .snap{position:absolute;width:46%}
-.c2 .scatter .snap:nth-child(1){left:2%;top:4%;--r:-4deg;width:52%}
-.c2 .scatter .snap:nth-child(2){right:0;top:22%;--r:5deg}
-.c2 .scatter .snap:nth-child(3){left:20%;bottom:0;--r:-2deg;width:40%}
-.c4 .scatter .snap:nth-child(1){left:0;top:10%;--r:3deg;width:54%}
-.c4 .scatter .snap:nth-child(2){right:4%;top:0;--r:-5deg;width:40%}
-.c4 .scatter .snap:nth-child(3){right:10%;bottom:2%;--r:4deg;width:42%}
-.blot{position:absolute;z-index:-1;pointer-events:none;opacity:.75}
-.scatter .blot{inset:8% 4% 4% 6%;background:url(img/wc-blot-moss.webp) center/contain no-repeat}
-.c4 .scatter .blot{background-image:url(img/wc-blot-clay.webp)}
-
-@media (max-width:900px){
-  .clearing{padding:64px 0}
-  .c1 .wrap,.c2 .wrap,.c3 .wrap,.c4 .wrap{grid-template-columns:1fr;gap:32px}
-  .c1 .bleed,.c3 .bleed{margin:0 -24px;height:380px}
-  .c3 .text,.c1 .text{order:0}
-  .c3 .bleed{order:2}
-  .c4 .text{order:0}
-  .scatter{height:auto;display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:10px 4px}
-  .scatter .snap{position:relative;inset:auto!important;width:auto!important}
-  .scatter .snap:nth-child(3){grid-column:1/-1;width:70%!important;justify-self:center}
+/* hero */
+.hero{position:relative;min-height:100vh;min-height:100lvh;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:55% 40%;filter:brightness(1.02) contrast(1.05)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,9,8,.78) 0%,rgba(8,9,8,.42) 40%,rgba(8,9,8,0) 65%),linear-gradient(0deg,rgba(8,9,8,.6) 0%,rgba(8,9,8,0) 45%),linear-gradient(180deg,rgba(8,9,8,.5) 0,rgba(8,9,8,0) 16%)}
+.hero .copy{position:absolute;z-index:2;left:max(24px,calc((100% - 1180px)/2));bottom:9%;max-width:560px;padding-right:24px}
+.hero h1{font-size:clamp(3rem,5.6vw,5.4rem);margin-bottom:18px}
+.hero p{font-size:1.15rem;color:rgba(244,241,234,.9);max-width:440px;margin-bottom:28px}
+@media (max-width:700px){
+  .hero::after{background:linear-gradient(0deg,rgba(8,9,8,.88) 0%,rgba(8,9,8,.5) 42%,rgba(8,9,8,0) 70%),linear-gradient(180deg,rgba(8,9,8,.5) 0,rgba(8,9,8,0) 16%)}
+  .hero .copy{left:0;right:0;bottom:7%;padding:0 22px}
+  .hero h1{font-size:13vw}
+  .hero img{object-position:38% 50%}
 }
 
-/* giant quote: a whole lime section */
-.quote{position:relative;z-index:2;background:var(--lime);color:var(--forest);padding:150px 0;
-  -webkit-mask-image:url(img/wc-mask-top.png),linear-gradient(#000,#000),url(img/wc-mask-bottom.png);
-  -webkit-mask-size:100% 80px,100% calc(100% - 158px),100% 80px;-webkit-mask-position:top,center,bottom;-webkit-mask-repeat:no-repeat;
-  mask-image:url(img/wc-mask-top.png),linear-gradient(#000,#000),url(img/wc-mask-bottom.png);
-  mask-size:100% 80px,100% calc(100% - 158px),100% 80px;mask-position:top,center,bottom;mask-repeat:no-repeat}
-.quote blockquote{margin:0;font:900 clamp(2.4rem,5.6vw,5rem)/1 var(--display);max-width:1050px}
-.quote blockquote span{display:block;margin-top:.35em;font-weight:800;opacity:.85}
-.quote .who{margin-top:36px;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:baseline;font-weight:600}
-.quote .who b{font:900 1.8rem/1 var(--display)}
-.quote .who small{font-size:1rem;opacity:.8}
+/* reasons */
+.intro{padding:130px 0 40px}
+.intro h2{max-width:14ch}
+.reason{display:grid;grid-template-columns:1.15fr .85fr;gap:72px;align-items:center;padding:56px 0}
+.reason.flip{grid-template-columns:.85fr 1.15fr}
+.reason.flip .ph{order:2}
+.reason .ph{border-radius:20px;overflow:hidden;aspect-ratio:4/3;background:var(--coal)}
+.reason .ph img{width:100%;height:100%;object-fit:cover}
+.reason h3{font-size:clamp(1.8rem,3vw,2.6rem);margin-bottom:18px}
+.reason p{color:var(--dim);max-width:30em}
+.reason blockquote{margin:26px 0 0;padding:0 0 0 18px;border-left:2px solid var(--chalk);font:500 1.15rem/1.5 var(--body)}
+.reason blockquote cite{display:block;margin-top:8px;font-style:normal;font-size:.9rem;color:var(--dim)}
+.reasons .cta{padding:24px 0 110px}
+@media (max-width:820px){
+  .intro{padding:96px 0 16px}
+  .reason,.reason.flip{grid-template-columns:1fr;gap:28px;padding:36px 0}
+  .reason.flip .ph{order:0}
+  .reasons .cta{padding:16px 0 90px}
+}
 
-/* timetable on a painted wooden sign */
-.times{position:relative;z-index:2;padding:110px 0 80px;text-align:center}
-.times h2{margin-bottom:14px}
-.times .lead{color:var(--soft);font-size:1.15rem;max-width:560px;margin:0 auto 40px}
-.sign{position:relative;max-width:860px;margin:0 auto;background:url(img/wc-sign.webp) center/100% 100% no-repeat;padding:6% 7% 17%;text-align:left}
-.sign .row{display:grid;grid-template-columns:170px 1fr;gap:18px;align-items:baseline;padding:14px 0;border-bottom:2px dashed rgba(90,62,36,.35)}
-.sign .row:last-child{border-bottom:0}
-.sign .day{font:900 1.9rem/1 var(--display);color:#3B2A1A;white-space:nowrap}
-.sign .t{font:800 1.45rem/1.3 var(--display);color:#3B2A1A;word-spacing:.35em}
-.times .note{margin-top:20px;color:var(--soft)}
-@media (max-width:700px){.sign{padding:9% 8% 26%}.sign .row{grid-template-columns:1fr;gap:4px;padding:10px 0}.sign .day{font-size:1.6rem}.sign .t{font-size:1.2rem}}
+/* proof */
+.proof>img{width:100%;height:72vh;min-height:380px;object-fit:cover;object-position:50% 35%}
+.proof .wrap{padding:72px 0 0}
+.proof blockquote{margin:0;max-width:22ch;font:800 clamp(2rem,4.4vw,3.6rem)/1.08 var(--display);letter-spacing:-.025em}
+.proof .who{margin-top:26px;color:var(--dim)}
+.proof .who b{color:var(--chalk)}
+.stars{margin-top:6px;font-size:.95rem}
 
-/* the hut + booking */
-.hut{position:relative;z-index:2;padding:60px 0 0}
-.hut .head{text-align:center;max-width:680px;margin:0 auto}
-.hut .head p{color:var(--soft);font-size:1.15rem;margin-top:18px}
-.hut .paint{position:relative;max-width:1080px;margin:0 auto}
-.hut .paint img{width:100%;height:auto}
-.hut .door-dot{position:absolute;left:67.5%;top:61%;width:20px;height:20px;border-radius:50%;background:var(--lime);border:3px solid var(--forest);transform:translate(-50%,-50%) scale(0);transition:transform .5s cubic-bezier(.3,1.6,.5,1)}
-.hut .door-dot.on{transform:translate(-50%,-50%) scale(1)}
-.book{margin-top:-70px;padding:150px 0 120px;position:relative}
-.book .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:start}
-.book h2{margin-bottom:22px}
-.book p{color:#DCE3D3;font-size:1.12rem}
-.book .where{margin-top:30px;padding-top:22px;border-top:1px solid rgba(243,239,228,.25);font-size:1rem;color:#DCE3D3}
-.book .where b{color:var(--cream)}
-.book .form{background:#0F1A13;border-radius:24px;padding:28px;min-height:520px;box-shadow:0 20px 50px rgba(0,0,0,.35)}
-@media (max-width:900px){.book{margin-top:-30px;padding:110px 0 90px}.book .wrap{grid-template-columns:1fr;gap:28px}.book .form{padding:14px}}
+/* timetable */
+.times{padding:130px 0}
+.times .top{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:end;margin-bottom:56px}
+.times .top p{color:var(--dim);margin:0}
+.rows{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:220px 1fr;gap:24px;padding:24px 0;border-bottom:1px solid var(--line)}
+.row b{font-family:var(--display);font-weight:700;font-size:1.25rem}
+.row span{color:var(--dim);font-size:1.1rem}
+.times .note{margin-top:24px;color:var(--dim);font-size:.95rem}
+@media (max-width:820px){.times{padding:96px 0}.times .top{grid-template-columns:1fr;gap:18px;margin-bottom:36px}.row{grid-template-columns:1fr;gap:4px;padding:18px 0}}
 
-/* footer */
-footer{padding:120px 0 120px;font-size:.98rem;margin-top:-80px}
-footer .wrap{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:40px}
-footer img{height:64px;width:auto;filter:invert(1) brightness(1.6);margin-bottom:16px}
-footer h4{font:800 1.4rem/1 var(--display);color:var(--cream);margin:0 0 14px}
-footer p,footer li{color:#DCE3D3}
+/* coaches */
+.coaches{padding:0 0 130px}
+.coaches .head{max-width:620px;margin-bottom:48px}
+.coaches .head p{color:var(--dim);margin-top:18px}
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:980px}
+.coach .ph{border-radius:20px;overflow:hidden;aspect-ratio:4/5;background:var(--coal);display:grid;place-items:center;color:rgba(244,241,234,.35);font-size:.9rem}
+.coach .ph img{width:100%;height:100%;object-fit:cover}
+.coach h3{font-size:1.5rem;margin:18px 0 4px}
+.coach p{color:var(--dim);margin:0}
+@media (max-width:820px){.coaches{padding:0 0 96px}.team{grid-template-columns:1fr 1fr}.coach:last-child{grid-column:1/-1;max-width:calc(50% - 10px)}}
+
+/* book */
+.book{background:var(--coal);padding:120px 0}
+.book .wrap{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+.book p{color:var(--dim)}
+.book .where{margin-top:28px;padding-top:24px;border-top:1px solid var(--line);font-size:.98rem;color:var(--dim)}
+.book .where b{color:var(--chalk)}
+.book .form{border-radius:20px;overflow:hidden;min-height:420px}
+@media (max-width:820px){.book{padding:90px 0}.book .wrap{grid-template-columns:1fr;gap:36px}}
+
+footer{padding:72px 0 120px;font-size:.95rem;color:var(--dim)}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+footer img{height:56px;filter:brightness(0) invert(1);margin-bottom:16px}
+footer h4{color:var(--chalk);font:600 .95rem var(--body);margin:0 0 12px}
+footer ul{list-style:none;margin:0;padding:0;line-height:2}
 footer a{text-decoration:none}
-footer a:hover{color:var(--lime)}
-footer ul{list-style:none;padding:0;margin:0;line-height:2}
-@media (max-width:900px){footer .wrap{grid-template-columns:1fr}}
+@media (max-width:820px){footer .wrap{grid-template-columns:1fr}}
 
-/* sticky bar */
-.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:none}
-.sticky .btn{width:100%;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.3)}
-@media (max-width:900px){.sticky{display:block}#trail{display:none}}
-.sticky.hide{opacity:0;pointer-events:none;transition:opacity .3s}
+.sticky{position:fixed;left:16px;right:16px;bottom:max(16px,env(safe-area-inset-bottom));z-index:60;transition:transform .35s,opacity .35s}
+.sticky .btn{width:100%}
+.sticky.hide{transform:translateY(140%);opacity:0;pointer-events:none}
+@media (min-width:821px){.sticky{display:none}}
 
-@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+.js .up{opacity:0;transform:translateY(24px);transition:opacity 1s ease,transform 1s ease}
+.js .up.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .up{opacity:1;transform:none;transition:none}}
 </style>
 </head>
 <body>
+<script>document.documentElement.classList.add('js')</script>
 
-<nav class="nav">
+<nav class="nav" id="nav">
   <div class="wrap">
     <a class="logo" href="#top" aria-label="CrossFit Crawley home"><img src="https://irp.cdn-website.com/2a40aa15/dms3rep/multi/opt/logocrossfitcrawley-1920w.png" alt="CrossFit Crawley"></a>
     <ul>
-      <li><a href="#people">Why you'll love it</a></li>
-      <li><a href="#coaches">Coaches</a></li>
+      <li><a href="#why">Why you'll love it</a></li>
       <li><a href="#timetable">Timetable</a></li>
-      <li><a href="#book">Find the hut</a></li>
+      <li><a href="#coaches">Coaches</a></li>
+      <li><a href="#book">Find us</a></li>
     </ul>
     <a class="btn" href="#book">Book a meeting with a coach</a>
   </div>
 </nav>
 
-<header class="hero painted no-top" id="top">
-  <figure class="snap s1"><img src="https://irp.cdn-website.com/2a40aa15/dms3rep/multi/opt/IMG_9724-1920w.jpeg" alt="Members together in front of the CrossFit Crawley banner"></figure>
-  <figure class="snap s2"><img src="https://irp.cdn-website.com/2a40aa15/dms3rep/multi/opt/IMG_6762-1920w.jpeg" alt="Members chatting on the floor after a workout"></figure>
-  <div class="inner">
-    <h1>The best hour of your day is <span class="lime">in the woods</span></h1>
-    <p class="sub">Coached group classes in a hut in Tilgate Forest, for regular people who want to get fitter with friends cheering them on.</p>
-    <a class="btn" id="trail-start" href="#book">Book a meeting with a coach
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-    <span class="stars"><b>★★★★★</b>4.9 from 57 Google reviews</span>
+<header class="hero" id="top">
+  <img src="https://irp.cdn-website.com/2a40aa15/dms3rep/multi/opt/IMG_0161-1920w.jpeg" alt="A member pressing a barbell overhead during a class at CrossFit Crawley" width="1920" height="930">
+  <div class="copy">
+    <h1>The best hour of your day</h1>
+    <p>Coached group classes for regular people, in a hut in Tilgate Forest.</p>
+    <a class="btn" href="#book">Book a meeting with a coach</a>
   </div>
 </header>
 
-<div class="trail-zone" id="trail-zone">
-  <svg id="trail" aria-hidden="true"><defs><mask id="trail-mask" maskUnits="userSpaceOnUse"><path id="trail-reveal" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round"/></mask></defs><path class="dots" id="trail-path" mask="url(#trail-mask)"/><circle class="runner" id="runner" r="9" cx="-50" cy="-50"/></svg>
+<main>
+<section class="reasons" id="why">
+  <div class="wrap">
+    <div class="intro up"><h2>Why you'll love it here</h2></div>
 
-  <section class="clearing c1" id="people">
-    <div class="wrap">
-      <div class="bleed reveal"><img src="https://irp.cdn-website.com/2a40aa15/dms3rep/multi/opt/CC+Hom+page+photo-1920w.jpg" alt="The whole CrossFit Crawley crew together in the gym" loading="lazy"></div>
-      <div class="text reveal">
-        <div class="pin" data-pin></div>
-        <h2>Your people are already here</h2>
-        <p>Nobody here started fit. Our members are parents, office workers, beginners in their fifties and people who hadn't trained in years.</p>
+    <div class="reason up">
+      <div class="ph"><img src="https://irp.cdn-website.com/2a40aa15/dms3rep/multi/opt/CC+Hom+page+photo-1920w.jpg" alt="The CrossFit Crawley members together in the gym" loading="lazy"></div>
+      <div>
+        <h3>You'll train with friends</h3>
+        <p>Our members are parents, office workers, people starting again in their fifties and people chasing their next personal best.</p>
         <p>They'll learn your name on your first day and cheer you through your last rep.</p>
       </div>
     </div>
-  </section>
 
-  <section class="clearing c2" id="coaches">
-    <div class="wrap">
-      <div class="text reveal">
-        <div class="pin" data-pin></div>
-        <h2>Coaches who know your name</h2>
-        <p>Sean, John and Andrew coach every class, so you're never left guessing. Every workout is scaled to what you can do today.</p>
-        <p>New to it? You'll start with Roots: a few sessions one to one or in a group of up to three, so you learn the moves before you join a class.</p>
-      </div>
-      <div class="scatter reveal">
-        <span class="blot"></span>
-        <figure class="snap"><img src="https://irp.cdn-website.com/2a40aa15/dms3rep/multi/opt/IMG_9793-639w.png" alt="A coach talking members through a workout" loading="lazy"></figure>
-        <figure class="snap"><img src="https://irp.cdn-website.com/2a40aa15/dms3rep/multi/opt/IMG_0161-1920w.jpeg" alt="A coach leading a class" loading="lazy"></figure>
-        <figure class="snap"><img src="https://irp.cdn-website.com/2a40aa15/dms3rep/multi/opt/IMG_6815-2880w.jpeg" alt="A member lifting with a coach close by" loading="lazy"></figure>
+    <div class="reason flip up">
+      <div class="ph"><img src="https://irp.cdn-website.com/2a40aa15/dms3rep/multi/opt/IMG_9793-639w.png" alt="A coach watching members work through a class" loading="lazy"></div>
+      <div>
+        <h3>A coach is with you every class</h3>
+        <p>Every workout is changed to suit you today. If you're new, you'll learn each move one step at a time. If you're already fit, you'll be pushed further than you'd push yourself.</p>
+        <p>New members start with a few small sessions to learn the basics before joining a class.</p>
       </div>
     </div>
-  </section>
 
-  <section class="clearing c3" id="progress">
-    <div class="wrap">
-      <div class="text reveal">
-        <div class="pin" data-pin></div>
-        <h2>You'll surprise yourself</h2>
-        <p>Strength, fitness and confidence creep up on you. One week it's your first pull up. A few months later you're the one cheering on the new starter.</p>
+    <div class="reason up">
+      <div class="ph"><img src="https://irp.cdn-website.com/2a40aa15/dms3rep/multi/opt/IMG_6840-1920w.jpeg" alt="A member lifting her knees while hanging from the pull up bar" loading="lazy"></div>
+      <div>
+        <h3>You'll surprise yourself</h3>
+        <p>You'll get stronger and fitter week by week. One day it's your first pull up. A few months later you're cheering on the new starter.</p>
         <blockquote>"What started as me nervously walking through the doors 20 weeks ago has now turned into training 5 days a week."<cite>Emily, member</cite></blockquote>
       </div>
-      <div class="bleed b reveal"><img src="https://irp.cdn-website.com/2a40aa15/dms3rep/multi/opt/IMG_6840-1920w.jpeg" alt="A member hanging from the pull up bar" loading="lazy"></div>
     </div>
-  </section>
 
-  <section class="clearing c4" id="outside">
-    <div class="wrap">
-      <div class="text reveal">
-        <div class="pin" data-pin></div>
-        <h2>It's more fun out here</h2>
-        <p>Running routes start at the front door, Tilgate Park is your warm up, and there's nearly always something on with the crew outside class.</p>
-        <p>It's a gym, but it doesn't feel like one. More like a club in the woods where everyone's on your side.</p>
-        <a class="btn dark" href="#book">Book a meeting with a coach</a>
-      </div>
-      <div class="scatter reveal">
-        <span class="blot"></span>
-        <figure class="snap"><img src="https://irp.cdn-website.com/2a40aa15/dms3rep/multi/opt/IMG_0563-1920w.jpeg" alt="Members together on a sandy outdoor court" loading="lazy"></figure>
-        <figure class="snap"><img src="https://irp.cdn-website.com/2a40aa15/dms3rep/multi/IMG_4997-4d1e6838.jpeg" alt="Two members smiling outside the hut" loading="lazy"></figure>
-        <figure class="snap"><img src="https://irp.cdn-website.com/2a40aa15/dms3rep/multi/IMG_1838.jpeg" alt="Members outside the hut in Tilgate Forest" loading="lazy"></figure>
+    <div class="reason flip up">
+      <div class="ph"><img src="https://irp.cdn-website.com/2a40aa15/dms3rep/multi/opt/IMG_0563-1920w.jpeg" alt="CrossFit Crawley members on a day out at the beach" loading="lazy"></div>
+      <div>
+        <h3>The fun doesn't stop at the door</h3>
+        <p>Runs start at the front door and go straight into Tilgate Park.</p>
+        <p>There's nearly always something on with the members outside class too, like this day out at the beach.</p>
       </div>
     </div>
-  </section>
 
-  <section class="quote" id="reviews">
-    <div class="wrap reveal">
-      <blockquote>"I am 59 years old, overweight, unfit and feel weak.<span>Come and join me and we'll be beginners together."</span></blockquote>
-      <div class="who"><b>Darren</b><small>Joined CrossFit Crawley as a complete beginner</small><small>★★★★★ 4.9 from 57 Google reviews</small></div>
-    </div>
-  </section>
-
-  <section class="times" id="timetable">
-    <div class="wrap">
-      <h2 class="reveal">Classes that fit around your day</h2>
-      <p class="lead reveal">Every class is an hour, coached from start to finish. Members can add Open Gym to train in their own time.</p>
-      <div class="sign reveal" role="table" aria-label="Class times">
-        <div class="row" role="row"><span class="day" role="cell">Mon to Thu</span><span class="t" role="cell">6am · 7:15 · 8:30 · 9:35 · 5:30pm · 6:35pm</span></div>
-        <div class="row" role="row"><span class="day" role="cell">Friday</span><span class="t" role="cell">6am · 7:15 · 8:30 · 9:35 · 5:30pm</span></div>
-        <div class="row" role="row"><span class="day" role="cell">Saturday</span><span class="t" role="cell">7am · 8:15 · 9:30</span></div>
-        <div class="row" role="row"><span class="day" role="cell">Sunday</span><span class="t" role="cell">Rest day</span></div>
-      </div>
-      <p class="note">Visiting Crawley? Drop in for £14 a day.</p>
-    </div>
-  </section>
-
-  <section class="hut" id="book">
-    <div class="head reveal wrap">
-      <h2>Come and find the hut</h2>
-      <p>The trail ends here, at Hut 16 in Tilgate Forest.</p>
-    </div>
-    <div class="paint">
-      <img src="img/hut-watercolour.jpg" alt="A watercolour painting of the CrossFit Crawley hut among the trees in Tilgate Forest" width="1500" height="1000">
-      <span class="door-dot" id="door"></span>
-    </div>
-  </section>
-</div>
-
-<section class="book painted">
-  <div class="wrap">
-    <div>
-      <h2>Book a meeting with a coach</h2>
-      <p>Pick a time, come and meet a coach at the hut and tell us what you'd like to change. We'll show you round and plan the best way for you to start. No experience needed.</p>
-      <div class="where"><b>Hut 16, Tilgate Drive, Crawley RH10 5PH</b><br>Inside Tilgate Park, 2 minutes off the M23 at Pease Pottage.</div>
-    </div>
-    <div class="form">
-      <div data-gymgrow-form="crossfit-crawley-discovery-meeting"></div>
-    </div>
+    <div class="cta up"><a class="btn" href="#book">Book a meeting with a coach</a></div>
   </div>
 </section>
 
-<footer class="painted no-bottom">
+<section class="proof" id="reviews">
+  <img src="https://irp.cdn-website.com/2a40aa15/dms3rep/multi/IMG_1838.jpeg" alt="Members outside the hut in Tilgate Forest" loading="lazy">
+  <div class="wrap up">
+    <blockquote>"I am 59 years old, overweight, unfit and feel weak. Come and join me and we'll be beginners together."</blockquote>
+    <div class="who"><b>Darren</b>, member<div class="stars">★★★★★ &nbsp;4.9 from 57 Google reviews</div></div>
+    <div class="cta"><a class="btn" href="#book">Book a meeting with a coach</a></div>
+  </div>
+</section>
+
+<section class="times" id="timetable">
+  <div class="wrap">
+    <div class="top up">
+      <h2>Classes that fit around your day</h2>
+      <p>Every class lasts an hour and a coach runs it from start to finish. Members can also come in to train on their own at Open Gym.</p>
+    </div>
+    <div class="rows up">
+      <div class="row"><b>Monday to Thursday</b><span>6am, 7:15am, 8:30am, 9:35am, 5:30pm, 6:35pm</span></div>
+      <div class="row"><b>Friday</b><span>6am, 7:15am, 8:30am, 9:35am, 5:30pm</span></div>
+      <div class="row"><b>Saturday</b><span>7am, 8:15am, 9:30am</span></div>
+      <div class="row"><b>Sunday</b><span>Rest day</span></div>
+    </div>
+    <p class="note up">Visiting Crawley? Drop in for £14 a day.</p>
+    <div class="cta up"><a class="btn" href="#book">Book a meeting with a coach</a></div>
+  </div>
+</section>
+
+<section class="coaches" id="coaches">
+  <div class="wrap">
+    <div class="head up">
+      <h2>Meet your coaches</h2>
+      <p>The same friendly faces coach every class, so they'll know what you're working on and how far you've come.</p>
+    </div>
+    <div class="team up">
+      <div class="coach"><div class="ph"><img src="https://irp.cdn-website.com/2a40aa15/dms3rep/multi/opt/rsw_365h_365cg_true-1-640w.webp" alt="Coach Sean" loading="lazy"></div><h3>Sean</h3><p>Owner and head coach</p></div>
+      <div class="coach"><div class="ph"><img src="https://irp.cdn-website.com/2a40aa15/dms3rep/multi/opt/rsw_365h_365cg_true-4+%281%29-640w.webp" alt="Coach John" loading="lazy"></div><h3>John</h3><p>Coach</p></div>
+      <div class="coach"><div class="ph">Photo coming</div><h3>Andrew</h3><p>Coach</p></div>
+    </div>
+    <div class="cta up"><a class="btn" href="#book">Book a meeting with a coach</a></div>
+  </div>
+</section>
+
+<section class="book" id="book">
+  <div class="wrap">
+    <div class="up">
+      <h2>Book a meeting with a coach</h2>
+      <p style="margin-top:20px">Pick a time to meet a coach at the hut. Tell us what you'd like to change and we'll show you around and plan the best way for you to start.</p>
+      <div class="where"><b>Hut 16, Tilgate Drive, Crawley RH10 5PH</b><br>Inside Tilgate Park, two minutes off the M23 at Pease Pottage.</div>
+    </div>
+    <div class="form"><div data-gymgrow-form="crossfit-crawley-discovery-meeting"></div></div>
+  </div>
+</section>
+</main>
+
+<footer>
   <div class="wrap">
     <div>
       <img src="https://irp.cdn-website.com/2a40aa15/dms3rep/multi/opt/logocrossfitcrawley-1920w.png" alt="CrossFit Crawley">
@@ -338,7 +268,7 @@ footer ul{list-style:none;padding:0;margin:0;line-height:2}
     <div>
       <h4>Opening hours</h4>
       <ul>
-        <li>Mon to Fri: 6am to 11am, 5pm to 7:35pm</li>
+        <li>Monday to Friday: 6am to 11am, 5pm to 7:35pm</li>
         <li>Saturday: 7am to 11am</li>
         <li>Sunday: closed</li>
       </ul>
@@ -346,62 +276,25 @@ footer ul{list-style:none;padding:0;margin:0;line-height:2}
   </div>
 </footer>
 
-<div class="sticky" id="sticky"><a class="btn" href="#book">Book a meeting with a coach</a></div>
+<div class="sticky hide" id="sticky"><a class="btn" href="#book">Book a meeting with a coach</a></div>
 
-<script src="https://revenueos.gymgrow.ai/embed.js" async></script>
 <script>
 (function(){
-  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-
-  const zone=document.getElementById('trail-zone'),svg=document.getElementById('trail'),path=document.getElementById('trail-path'),
-        reveal=document.getElementById('trail-reveal'),runner=document.getElementById('runner'),door=document.getElementById('door'),
-        start=document.getElementById('trail-start'),pins=[...document.querySelectorAll('[data-pin]')],
-        sticky=document.getElementById('sticky'),book=document.querySelector('.book');
-  let len=0,pinLens=[];
-  function rel(el,fx,fy){const z=zone.getBoundingClientRect(),r=el.getBoundingClientRect();return [r.left-z.left+r.width*fx,r.top-z.top+r.height*fy]}
-  function lenAtY(y){let lo=0,hi=len;for(let i=0;i<24;i++){const m=(lo+hi)/2;path.getPointAtLength(m).y<y?lo=m:hi=m}return lo}
-  function build(){
-    if(getComputedStyle(svg).display==='none'){len=0;door.classList.add('on');pins.forEach(p=>p.classList.add('on'));return}
-    const zr=zone.getBoundingClientRect(),H=zone.scrollHeight;
-    svg.setAttribute('width',zr.width);svg.setAttribute('height',H);svg.setAttribute('viewBox',`0 0 ${zr.width} ${H}`);
-    const w=zr.width,st=rel(start,.5,1);
-    let s=`M${st[0]},${st[1]}`,cur=st;
-    const vc=(x1,y1)=>{const [x0,y0]=cur,my=y1-y0;s+=` C${x0},${y0+my*.55} ${x1},${y1-my*.55} ${x1},${y1}`;cur=[x1,y1]};
-    pins.forEach(p=>{
-      const [px,py]=rel(p,.5,.5),t=p.parentElement,tb=rel(t,0,1)[1],gx=Math.max(18,rel(t,0,0)[0]-46);
-      vc(px,py);
-      // leave the pin sideways into the gutter left of the copy, run down it, so the dots never cross the words
-      s+=` C${px-30},${py} ${gx},${py+10} ${gx},${py+60} L${gx},${tb+30}`;cur=[gx,tb+30];
-    });
-    const d=rel(door,.5,.5),last=cur;
-    vc(w*.06,last[1]+(d[1]-last[1])*.42);
-    vc(w*.94,last[1]+(d[1]-last[1])*.72);
-    vc(d[0],d[1]);
-    path.setAttribute('d',s);reveal.setAttribute('d',s);
-    len=path.getTotalLength();reveal.style.strokeDasharray=len;
-    pinLens=pins.map(p=>lenAtY(rel(p,.5,.5)[1]));
-    update();
+  var nav=document.getElementById('nav'),sticky=document.getElementById('sticky'),hero=document.getElementById('top'),book=document.getElementById('book');
+  function onScroll(){
+    var y=window.scrollY,h=hero.offsetHeight;
+    nav.classList.toggle('solid',y>h-80);
+    var b=book.getBoundingClientRect();
+    sticky.classList.toggle('hide',y<h*0.6||(b.top<window.innerHeight&&b.bottom>0));
   }
-  function update(){
-    sticky.classList.toggle('hide',book.getBoundingClientRect().top<innerHeight*.85);
-    if(!len)return;
-    const target=innerHeight*.62-zone.getBoundingClientRect().top;
-    const l=reduce?len:Math.max(0,Math.min(len,lenAtY(target)));
-    reveal.style.strokeDashoffset=len-l;
-    const p=path.getPointAtLength(l);runner.setAttribute('cx',p.x);runner.setAttribute('cy',p.y);
-    runner.style.opacity=l>2&&l<len-2?1:0;
-    pins.forEach((pin,i)=>pin.classList.toggle('on',l>=pinLens[i]-4));
-    door.classList.toggle('on',l>=len-4);
-  }
-  let raf=0;addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(()=>{raf=0;update()})},{passive:true});
-  let rt;function rebuild(){clearTimeout(rt);rt=setTimeout(build,60)}
-  addEventListener('resize',rebuild);addEventListener('load',build);
-  if(document.fonts)document.fonts.ready.then(build);
-  document.querySelectorAll('img').forEach(i=>i.complete||i.addEventListener('load',rebuild));
-  build();
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+  var els=document.querySelectorAll('.up');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(e){io.observe(e)});
+  setTimeout(function(){els.forEach(function(e){e.classList.add('in')})},4000);
 })();
 </script>
+<script src="https://revenueos.gymgrow.ai/embed.js" async></script>
 </body>
 </html>
