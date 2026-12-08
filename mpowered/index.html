@@ -235,5 +235,7 @@ let hv=true,cv=false;const upd=()=>bar.classList.toggle('on',!hv&&!cv);
 const bo=new IntersectionObserver(es=>es.forEach(e=>{if(e.target===hero)hv=e.isIntersecting;else cv=e.isIntersecting;upd()}));
 bo.observe(hero);bo.observe(cl);
 }</script>
-<script src="https://revenueos.gymgrow.ai/embed.js" async></script>
+<script src="https://revenueos.gymgrow.ai/embed.js" data-gymgrow-chat="mpowered-fitness" async></script>
+<style>/* GymGrow website chat: keep the chat button clear of the phone booking bar */
+@media (max-width:820px){iframe[title="Chat"][style*="width: 76px"]{bottom:calc(92px + env(safe-area-inset-bottom,0px))!important}}</style>
 </body></html>
