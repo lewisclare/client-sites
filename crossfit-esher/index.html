@@ -371,7 +371,7 @@ footer a{color:#DCE8F0}
 
 <div class="sticky" id="sticky"><a class="btn" href="#book">Book a meeting with a coach</a></div>
 
-<script src="https://revenueos.gymgrow.ai/embed.js" async></script>
+<script src="https://revenueos.gymgrow.ai/embed.js" data-gymgrow-chat="crossfit-esher" async></script>
 <script>
 {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -409,5 +409,7 @@ footer a{color:#DCE8F0}
   new IntersectionObserver(([e]) => { atBook = e.isIntersecting; upd(); }).observe(book);
 }
 </script>
+<style>/* GymGrow website chat: keep the chat button clear of the phone booking bar */
+@media (max-width:820px){iframe[title="Chat"][style*="width: 76px"]{bottom:calc(92px + env(safe-area-inset-bottom,0px))!important}}</style>
 </body>
 </html>

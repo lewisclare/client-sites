@@ -455,7 +455,7 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:1rem 2rem;justify-content:spac
       <div class="form-card">
         <!-- GymGrow discovery meeting form -->
         <div data-gymgrow-form="mindful-personal-training-discovery-meeting" id="gg-form"></div>
-        <script src="https://revenueos.gymgrow.ai/embed.js" async></script>
+        <script src="https://revenueos.gymgrow.ai/embed.js" data-gymgrow-chat="mindful-personal-training-at-coach" async></script>
         <div class="form-fallback" id="gg-fallback" hidden>
           <p>The booking form isn't loading right now. Call Helen on 07782 215610, or message her with the WhatsApp button, and she'll book you in.</p>
         </div>
@@ -528,5 +528,8 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:1rem 2rem;justify-content:spac
 })();
 </script>
 
+<style>/* GymGrow website chat: sit above the WhatsApp button (and the phone booking bar) */
+iframe[title="Chat"][style*="width: 76px"]{bottom:calc(86px + env(safe-area-inset-bottom,0px))!important}
+body.mob-bar iframe[title="Chat"][style*="width: 76px"]{bottom:calc(150px + env(safe-area-inset-bottom,0px))!important}</style>
 </body>
 </html>
