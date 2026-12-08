@@ -455,7 +455,9 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:1rem 2rem;justify-content:spac
       <div class="form-card">
         <!-- GymGrow discovery meeting form -->
         <div data-gymgrow-form="mindful-personal-training-discovery-meeting" id="gg-form"></div>
-        <script src="https://revenueos.gymgrow.ai/embed.js" data-gymgrow-chat="mindful-personal-training-at-coach" async></script>
+        <style>/* GymGrow website chat: no dark box round the chat button */
+iframe[title="Chat"]{color-scheme:dark!important}</style>
+<script src="https://revenueos.gymgrow.ai/embed.js" data-gymgrow-chat="mindful-personal-training-at-coach" async></script>
         <div class="form-fallback" id="gg-fallback" hidden>
           <p>The booking form isn't loading right now. Call Helen on 07782 215610, or message her with the WhatsApp button, and she'll book you in.</p>
         </div>
