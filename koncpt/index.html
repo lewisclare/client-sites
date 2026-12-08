@@ -40,36 +40,37 @@ p{margin:0 0 14px;max-width:58ch}
 .top .btn{font-size:18px;padding:2px 2px 11px}
 
 /* hero */
-.hero{background:var(--ox);color:var(--cream);padding:130px 0 170px;position:relative}
+.hero{background:var(--ox);color:var(--cream);padding:140px 0 150px;position:relative}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px;align-items:center}
-.hero p.lead{font-size:20px;color:#e3dccb;margin:16px 0 0;max-width:40ch}
+.hero p.lead{font-size:20px;color:#e3dccb;margin:16px 0 0;max-width:34ch}
 .hero h1+p.lead{margin-top:26px}
 .hero .wrap>div>.btn{margin-top:32px}
 .hero .when{font:22px Bellefair,serif;color:#d8cbb6;margin-top:26px}
 .archbox{position:relative;justify-self:center;width:min(100%,440px)}
 .arch{border-radius:999px 999px 0 0;overflow:hidden;aspect-ratio:3/4}
-.arch img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05)}
-.walker{position:absolute;right:-18%;bottom:-4%;width:30%;color:var(--cream)}
+.arch img{width:100%;height:100%;object-fit:cover;filter:saturate(.8) contrast(1.02)}
+.walker{position:absolute;right:-18%;bottom:-4%;width:30%;color:var(--cream);z-index:6}
 
 /* checkout card */
-.checkout{background:var(--paper);color:var(--ink);border-radius:24px;box-shadow:0 30px 60px -20px rgba(30,5,10,.45);padding:30px;max-width:560px}
-.hero-card{position:relative;z-index:5;margin:-120px auto 0;width:calc(100% - 40px)}
+.checkout{background:var(--paper);color:var(--ink);border-radius:18px;padding:34px 34px 28px;max-width:520px}
+.cardband{background:var(--ox);padding:0 0 40px}
+.hero-card{position:relative;z-index:5;margin:-90px auto 0;width:calc(100% - 40px)}
 .checkout h3{font-size:30px;margin-bottom:6px}
 .checkout .sub{color:var(--mut);margin-bottom:18px}
-.stand{border:2px dashed #c9b9a8;border-radius:16px;padding:18px;background:#fbf8f1}
-.opt{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #e6ddd0;font-size:16px}
+.stand{border-top:1px solid #e0d6c8;padding-top:6px}
+.opt{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:16px 0;border-bottom:1px solid #e0d6c8;font-size:16px}
 .opt:last-of-type{border-bottom:0}
-.opt b{font-weight:600}.opt span{color:var(--mut)}
-.pay{margin-top:18px;color:var(--ox)}
-.note{font-size:13px;color:var(--mut);margin-top:12px}
+.opt b{font-weight:500;flex:1}.opt span{color:var(--mut);font:20px Bellefair,serif;white-space:nowrap}
+.pay{margin-top:24px;color:var(--ox)}
+.note{font-size:12px;color:#a2938c;margin:18px 0 0}
 
 /* step through scene */
-.scene{height:230vh;position:relative;background:var(--ox)}
+.scene{height:190vh;position:relative;background:var(--ox)}
 .scene .pin{position:sticky;top:0;height:100vh;overflow:hidden;display:grid;place-items:center}
 .scene .hole{position:absolute;inset:0}
 .scene .hole img{width:100%;height:100%;object-fit:cover}
-.scene .say{position:relative;z-index:3;text-align:center;color:var(--cream);padding:0 24px;opacity:0;transform:translateY(20px)}
-.scene .say h2{font-size:clamp(36px,5.6vw,72px);text-shadow:0 2px 30px rgba(20,4,8,.55)}
+.scene .say{position:relative;z-index:3;max-width:560px;text-align:center;color:var(--cream);padding:0 24px;opacity:0;transform:translateY(20px)}
+.scene .say h2{font-size:clamp(36px,4.4vw,56px);text-shadow:0 2px 30px rgba(20,4,8,.55)}
 .scene .say p{margin:14px auto 0;font-size:19px;max-width:40ch;text-shadow:0 1px 18px rgba(20,4,8,.7)}
 .scene .shade{position:absolute;inset:0;background:linear-gradient(rgba(49,14,20,.55),rgba(49,14,20,.82));z-index:2;opacity:0}
 .scene .bed{position:absolute;z-index:3;bottom:6vh;left:50%;width:min(320px,60vw);transform:translateX(-50%);color:var(--cream);opacity:0}
@@ -83,7 +84,7 @@ p{margin:0 0 14px;max-width:58ch}
 .pose{position:absolute;inset:18% 12% 8%;opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}
 .pose.on{opacity:1;transform:none}
 .pose svg{position:absolute;inset:0;width:100%;height:100%}
-.wk{min-height:78vh;display:flex;flex-direction:column;justify-content:center}
+.wk{min-height:66vh;display:flex;flex-direction:column;justify-content:center}
 .wk p{font-size:19px;margin-top:18px}
 .wk .feel{font:26px/1.3 Bellefair,serif;margin-top:6px;color:#5a3a3a}
 .wk .mini{display:none}
@@ -92,10 +93,10 @@ p{margin:0 0 14px;max-width:58ch}
 .words{position:relative;background:var(--paper);padding:110px 0 0;overflow:hidden}
 .words blockquote{margin:0;font:clamp(34px,5vw,66px)/1.12 'Gilda Display',serif;color:var(--ox);max-width:18ch;text-wrap:balance}
 .words cite{display:block;font:500 15px Inter,sans-serif;font-style:normal;color:var(--mut);margin-top:20px}
-.strip{display:grid;grid-template-columns:1.2fr 1fr 1.2fr;gap:16px;margin-top:70px;margin-right:-8vw;margin-left:8vw}
+.strip{display:grid;grid-template-columns:1fr 1fr 1fr;gap:28px;margin:80px auto 0;max-width:1200px;padding:0 max(5vw,20px) 20px}
 .strip .sa{position:relative;display:block;align-self:start}
-.strip img{display:block;width:100%;height:min(62vh,560px);object-fit:cover;border-radius:999px 999px 0 0}
-.strip .sa:nth-child(2){margin-top:60px}
+.strip img{display:block;width:100%;aspect-ratio:4/5;height:auto;object-fit:cover;border-radius:999px 999px 0 0}
+.strip .sa:nth-child(2){margin-top:70px}
 .crayon-edge{position:absolute;left:-7px;top:-7px;width:calc(100% + 14px);height:calc(100% + 14px);pointer-events:none;overflow:visible;z-index:3;color:#6b3a40}
 .draw svg.crayon-edge,.wk .mini svg.crayon-edge{position:absolute;width:calc(100% + 14px);height:calc(100% + 14px);filter:url(#rough)}
 .crayon-edge{filter:url(#rough)}
@@ -103,10 +104,11 @@ p{margin:0 0 14px;max-width:58ch}
 /* instructor */
 .team{background:var(--paper);padding:20px 0 110px}
 .team .wrap{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:64px;align-items:center}
-.tarch{position:relative;aspect-ratio:3/4;max-width:340px;background:var(--plaster);border-radius:999px 999px 0 0;display:grid;place-items:center;color:var(--mut);font-size:14px;text-align:center;padding:20px}
+.tarch{position:relative;aspect-ratio:3/4;max-width:340px;background:var(--plaster);border-radius:999px 999px 0 0;color:var(--ox)}
+.tarch .cap{position:absolute;left:0;right:0;top:55%;text-align:center;font:20px Bellefair,serif;color:var(--mut)}
 .team h2{color:var(--ox);font-size:clamp(32px,4vw,52px)}
 .team p{font-size:19px;margin-top:18px;max-width:46ch}
-.team .ph{color:var(--mut);font-size:16px}
+.team .ph{color:var(--mut);font-size:15px;font-style:italic;border-left:2px solid var(--plaster);padding-left:14px}
 .wk-cta{margin:0 0 60px}
 
 /* questions */
@@ -137,21 +139,24 @@ footer a{color:var(--cream)}
  .hero .when{display:none}
  .hero .wrap>div>.btn{margin-top:24px}
  .hero h1{font-size:36px;line-height:1.08}
- .hero .archbox{display:block;position:absolute;right:6vw;bottom:4vh;width:0}
- .hero .archbox .arch{display:none}
- .hero .walker{position:absolute;right:0;bottom:0;width:64px}
+ .hero .wrap{display:flex;flex-direction:column-reverse;align-items:flex-start}
+ .hero .archbox{width:52vw;max-width:240px;justify-self:auto;margin:0 0 4px 2px}
+ .hero .walker{right:-38%;bottom:-2%;width:30%}
  .hero{position:relative}
  .hero p.lead{font-size:19px}
  .hero p.lead{font-size:18px;margin:12px 0 0;max-width:30ch}
- .hero h1+p.lead{margin-top:22px}
- .hero-card{margin-top:24px}
- .team .wrap{grid-template-columns:1fr;gap:32px}.tarch{width:min(70vw,280px)}
+ .hero h1+p.lead{margin-top:18px}
+ .hero-card{margin-top:0}
+ .checkout{padding:28px 24px 22px}
+ .qd{height:200px;max-width:120px;margin-top:24px}
+ .team .wrap{grid-template-columns:1fr;gap:36px}.tarch{width:min(60vw,240px)}
  .hero .wrap,.end .wrap,.qs .wrap{grid-template-columns:1fr}
  .archbox{width:min(80%,340px)}
  .walker{right:-14%;width:34%}
- .weeks-grid{grid-template-columns:1fr;gap:0}.stage{display:none}.wk{min-height:0;padding:40px 0}.wk .mini{display:block;color:var(--ox);background:var(--plaster);border-radius:999px 999px 0 0;position:relative;width:min(70vw,260px);height:300px;padding:50px 30px 20px;margin-bottom:20px}.wk .mini svg{width:100%;height:100%;display:block}
- .strip{grid-template-columns:1fr 1fr;margin-left:5vw}
+ .weeks-grid{grid-template-columns:1fr;gap:0}.stage{display:none}.wk{min-height:0;padding:40px 0}.wk .mini{display:block;color:var(--ox);background:var(--plaster);border-radius:999px 999px 0 0;position:relative;width:150px;height:184px;padding:34px 20px 14px;margin-bottom:26px}.wk .mini svg{width:100%;height:100%;display:block}
+ .strip{grid-template-columns:1fr 1fr;gap:16px;margin-top:56px}
  .strip .sa:nth-child(3){display:none}
+ .strip .sa:nth-child(2){margin-top:44px}
  .end .checkout{justify-self:stretch}
  .top .brand span{display:none}
 }
@@ -178,24 +183,22 @@ footer a{color:var(--cream)}
   <div class="wrap">
     <div>
       <h1>Be one of the first to join Ulverston's new Pilates studio</h1>
-      <p class="lead">KONCPT opens on 2 January.</p>
-      <p class="lead">You'll do Pilates on a reformer. It's a sliding bed with springs that makes your muscles work, without heavy weights.</p>
-      <p class="lead">It's gentle enough for your first ever class, and hard enough if you already train.</p>
+      <p class="lead">We open on 2 January. It's gentle enough for your first ever class, and hard enough if you already train.</p>
       <a class="btn" href="#claim">Book your first 28 days</a>
     </div>
     <div class="archbox">
-      <div class="arch"><img src="img/plaster-room.jpg" alt="Inside KONCPT while it's being built: plaster walls and linen lamps"></div>
+      <div class="arch"><img src="img/garden.jpg" alt="A woman with a KONCPT tote bag in a garden near Ulverston"></div>
       <div class="walker draw"><svg aria-hidden="true"><use width="100%" height="100%" href="#fig-walk"/></svg></div>
     </div>
   </div>
 </section>
 
-<div class="wrap" style="padding:0"><div class="checkout hero-card" id="claim">
+<div class="cardband"><div class="checkout hero-card" id="claim">
   <h3>Your first 28 days</h3>
   <p class="sub">Your 28 days start on 2 January, the day we open.</p>
   <div class="stand">
-    <div class="opt"><b>Your first 28 days</b><span>Price from Lewis</span></div>
-    <div class="opt"><b>After that, your monthly membership</b><span>Price from Lewis</span></div>
+    <div class="opt"><b>Your first 28 days</b><span>£ to confirm</span></div>
+    <div class="opt"><b>After that, your monthly membership</b><span>£ to confirm</span></div>
     <button class="btn pay" type="button">Checkout opens here</button>
   </div>
   <p class="note">Preview only: the GrowHQ checkout drops into this card.</p>
@@ -203,7 +206,7 @@ footer a{color:var(--cream)}
 
 <section class="scene" id="scene" aria-label="Step inside KONCPT">
   <div class="pin">
-    <div class="hole" id="hole"><img id="holeimg" src="img/lamps.jpg" alt="Linen lamps going up inside the KONCPT studio"></div>
+    <div class="hole" id="hole"><img id="holeimg" src="img/plaster-room.jpg" alt="Inside the KONCPT studio: plaster walls and linen lamps"></div>
     <div class="shade" id="shade"></div>
     <div class="say" id="say">
       <h2>Only six people in each class</h2>
@@ -216,16 +219,16 @@ footer a{color:var(--cream)}
 
 <section class="weeks" aria-label="Your first 28 days"><div class="wrap weeks-grid">
 <div class="stage draw"><div class="stage-arch"><div class="pose on" data-i="0"><svg aria-hidden="true"><use width="100%" height="100%" href="#fig-reformer"/></svg></div><div class="pose" data-i="1"><svg aria-hidden="true"><use width="100%" height="100%" href="#fig-chat"/></svg></div><div class="pose" data-i="2"><svg aria-hidden="true"><use width="100%" height="100%" href="#fig-stretch"/></svg></div><div class="pose" data-i="3"><svg aria-hidden="true"><use width="100%" height="100%" href="#fig-walk"/></svg></div></div></div>
-<div class="wks"><div class="wk" data-i="0"><div class="mini draw"><svg aria-hidden="true"><use width="100%" height="100%" href="#fig-reformer"/></svg></div><h2>Week 1: you learn how the reformer works</h2><p>Classes are small and calm, and your instructor learns your name. Everyone in your first class is new too, so nobody's watching you.</p><p class="feel">You'll leave thinking, that wasn't scary at all.</p></div><div class="wk" data-i="1"><div class="mini draw"><svg aria-hidden="true"><use width="100%" height="100%" href="#fig-chat"/></svg></div><h2>Week 2: you start to know people</h2><p>You'll see the same faces at the same class times each week. Some will stay for a coffee afterwards.</p><p class="feel">You'll have someone to say hello to when you walk in.</p></div><div class="wk" data-i="2"><div class="mini draw"><svg aria-hidden="true"><use width="100%" height="100%" href="#fig-stretch"/></svg></div><h2>Week 3: you feel stronger</h2><p>Pilates works the deep muscles in your tummy and back. Standing up straight, carrying the shopping or lifting your kids starts to feel a bit easier. If you already train, your instructor makes the springs heavier so you keep being pushed.</p><p class="feel">And you won't feel wrecked the next day.</p></div><div class="wk" data-i="3"><div class="mini draw"><svg aria-hidden="true"><use width="100%" height="100%" href="#fig-walk"/></svg></div><h2>Week 4: you look forward to it</h2><p>A couple of classes a week that are just for you. Put your phone away and forget your to do list for a while.</p></div><p class="cta wk-cta"><a class="btn dark" href="#claim">Book your first 28 days</a></p></div></div></section>
+<div class="wks"><div class="wk" data-i="0"><div class="mini draw"><svg aria-hidden="true"><use width="100%" height="100%" href="#fig-reformer"/></svg></div><h2>Week 1: you learn how the reformer works</h2><p>A reformer is a sliding bed with springs. It makes your muscles work without heavy weights. Everyone in your first class is new too, so nobody's watching you.</p><p class="feel">You'll leave thinking, that wasn't scary at all.</p></div><div class="wk" data-i="1"><div class="mini draw"><svg aria-hidden="true"><use width="100%" height="100%" href="#fig-chat"/></svg></div><h2>Week 2: you start to know people</h2><p>You'll see the same faces at the same class times each week. Some will stay for a coffee afterwards.</p><p class="feel">You'll have someone to say hello to when you walk in.</p></div><div class="wk" data-i="2"><div class="mini draw"><svg aria-hidden="true"><use width="100%" height="100%" href="#fig-stretch"/></svg></div><h2>Week 3: you feel stronger</h2><p>Pilates works the deep muscles in your tummy and back. Standing up straight, carrying the shopping or lifting your kids starts to feel a bit easier. If you already train, your instructor makes the springs heavier so you keep being pushed.</p><p class="feel">And you won't feel wrecked the next day.</p></div><div class="wk" data-i="3"><div class="mini draw"><svg aria-hidden="true"><use width="100%" height="100%" href="#fig-walk"/></svg></div><h2>Week 4: you look forward to it</h2><p>A couple of classes a week that are just for you. Put your phone away and forget your to do list for a while.</p></div><p class="cta wk-cta"><a class="btn dark" href="#claim">Book your first 28 days</a></p></div></div></section>
 
 
 <section class="team" aria-label="Meet your instructor">
   <div class="wrap">
-    <div class="tarch"><span>Photo of Hannah to come</span></div>
+    <div class="tarch"><span class="cap">Hannah's photo goes here</span></div>
     <div>
       <h2>Meet Hannah, who started KONCPT</h2>
       <p>Hannah Travis also runs Summit Training, a gym in Ulverston. She built KONCPT so women in the town have a calm place to get stronger.</p>
-      <p class="ph">[Placeholder: Hannah's Pilates training and the other instructors, with photos. Words from Hannah.]</p>
+      <p class="ph">Placeholder: Hannah's Pilates training and the other instructors, with photos and words from Hannah.</p>
       <p class="cta"><a class="btn dark" href="#claim">Book your first 28 days</a></p>
     </div>
   </div>
@@ -237,9 +240,9 @@ footer a{color:var(--cream)}
     <p class="cta"><a class="btn dark" href="#claim">Book your first 28 days</a></p>
   </div>
   <div class="strip">
-    <span class="sa"><img src="img/garden.jpg" alt="A woman with a KONCPT tote in a Lakeland garden"></span>
     <span class="sa"><img src="img/bike-tote.jpg" alt="A bike with hydrangeas in the basket and the KONCPT tote"></span>
-    <span class="sa"><img src="img/plaster-room.jpg" alt="The KONCPT studio being built"></span>
+    <span class="sa"><img src="img/coming-soon-drawing.jpg" style="object-position:37% 50%" alt="KONCPT's own drawing of a woman walking in with a coffee and a mat"></span>
+    <span class="sa"><img src="img/lamps.jpg" alt="Linen lamps going up inside the KONCPT studio" style="object-position:50% 20%"></span>
   </div>
 </section>
 
@@ -271,8 +274,8 @@ footer a{color:var(--cream)}
       <h3>Your first 28 days</h3>
       <p class="sub">Your 28 days start on 2 January, the day we open.</p>
       <div class="stand">
-        <div class="opt"><b>Your first 28 days</b><span>Price from Lewis</span></div>
-        <div class="opt"><b>After that, your monthly membership</b><span>Price from Lewis</span></div>
+        <div class="opt"><b>Your first 28 days</b><span>£ to confirm</span></div>
+        <div class="opt"><b>After that, your monthly membership</b><span>£ to confirm</span></div>
         <button class="btn pay" type="button">Checkout opens here</button>
       </div>
       <p class="note">Preview only: the GrowHQ checkout drops into this card.</p>
@@ -294,12 +297,12 @@ footer a{color:var(--cream)}
     const p=clamp(-r.top/total,0,1);
     const g=clamp(p/0.65,0,1),e=1-Math.pow(1-g,3);
     const W=innerWidth,H=innerHeight;
-    const w0=Math.min(W*0.42,300),h0=w0*1.33;
-    const wt=Math.min(W*0.94,1180),ht=H*0.9;const w=w0+(wt-w0)*e,h=h0+(ht-h0)*e;
-    const x=(W-w)/2,y=H-h;
+    const w0=Math.min(W*0.5,320),h0=w0*1.33;
+    const wt=Math.min(W-40,640),ht=H*0.86;const w=w0+(wt-w0)*e,h=h0+(ht-h0)*e;
+    const x=(W-w)/2,y=H-h-H*0.04*e;
     const rad=Math.min(w/2,h);
     hole.style.clipPath=`inset(${y}px ${W-x-w}px ${H-y-h}px ${x}px round ${rad}px ${rad}px 0 0)`;
-    img.style.filter=`grayscale(${1-g}) contrast(${1.05-0.05*g})`;
+    img.style.filter=`brightness(${0.75+0.25*g})`;
     img.style.transform=`scale(${1.15-0.15*e})`;
     const t=clamp((p-0.55)/0.25,0,1);
     say.style.opacity=t;say.style.transform=`translateY(${20*(1-t)}px)`;
