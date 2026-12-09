@@ -6,7 +6,7 @@
 <title>MOVA Intro Offer</title>
 <meta name="robots" content="noindex,nofollow">
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Your first 4 reformer Pilates classes at MOVA Studios, Acomb, York, for £35. Made for beginners. No contract.">
+<meta name="description" content="Your first 4 reformer Pilates classes at MOVA Studios, Acomb, York, for £35. Any style, a 30 minute chat with Ruby, no contract.">
 <!-- Google Tag Manager (MOVA's existing container) -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -109,28 +109,33 @@ p{margin:0}
 .form-slot.sent .done{display:flex}
 .form-slot.sent .done path{animation:draw 1.2s var(--ease) forwards}
 
-/* month */
-.month{overflow-x:clip;padding-block:clamp(90px,11vw,150px) clamp(70px,9vw,120px)}
-.month .head{display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;margin-bottom:clamp(50px,6vw,80px)}
-.month h2{font-size:clamp(42px,5.4vw,68px);line-height:1.02}
-.month h2 em{color:var(--mauve-ink)}
-.month .head p{color:var(--soft);max-width:40ch}
-.weeks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,2.4vw,34px);position:relative}
-.thread{position:absolute;left:0;right:0;top:0;width:100%;height:100%;pointer-events:none;overflow:visible}
-.thread path{fill:none;stroke-linecap:round}
-.thread .ghost{stroke:rgba(232,149,106,.4);stroke-width:2;stroke-dasharray:1 8}
-.thread .live{stroke:var(--clay);stroke-width:3.5}
-.wk{display:flex;flex-direction:column;gap:14px;position:relative;z-index:2}
-.wk:nth-child(odd){margin-top:70px}
-.wk .pic{aspect-ratio:3/4;border-radius:999px 999px 20px 20px;overflow:hidden;filter:saturate(.5) brightness(1.04);transform:scale(.96);transition:filter 1s var(--ease),transform 1s var(--ease)}
-.wk.on .pic{filter:none;transform:none}
-.wk .pic img{width:100%;height:100%;object-fit:cover}
-.wk .n{font-family:var(--display);font-style:italic;font-size:22px;color:var(--mauve-ink)}
-.wk h3{font-size:clamp(26px,2.3vw,30px);line-height:1.1}
-.wk p{font-size:16px;color:var(--soft)}
-.knot{width:18px;height:18px;border-radius:50%;border:2px solid var(--ink);background:var(--cream);transition:background-color .6s,transform .6s var(--ease)}
-.wk.on .knot{background:var(--clay);transform:scale(1.15)}
-.again{display:flex;justify-content:center;margin-top:clamp(50px,6vw,80px)}
+/* what you get: one arched photo, the five things strung on a clay thread, then the small print in plain words */
+.get{padding-block:clamp(90px,11vw,150px) clamp(70px,9vw,120px)}
+.get .grid{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:clamp(40px,7vw,110px);align-items:start}
+.get .photo{position:sticky;top:40px;aspect-ratio:3/4;border-radius:999px 999px 24px 24px;overflow:hidden;box-shadow:0 40px 80px -48px rgba(36,33,61,.55)}
+.get .photo img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.get h2{font-size:clamp(42px,5.2vw,66px);line-height:1.02}
+.get h2 em{color:var(--mauve-ink)}
+.list{list-style:none;margin:clamp(30px,4vw,44px) 0 0;padding:0 0 0 34px;position:relative}
+.list::before{content:"";position:absolute;left:8px;top:14px;bottom:30px;width:2px;background:var(--clay);border-radius:2px;transform-origin:top;transform:scaleY(var(--p,1));transition:transform .2s linear}
+.list li{position:relative;padding:0 0 26px}
+.list li::before{content:"";position:absolute;left:-34px;top:9px;width:18px;height:18px;border-radius:50%;border:2px solid var(--ink);background:var(--cream);transition:background-color .6s,border-color .6s,transform .6s var(--ease)}
+.list li.on::before{background:var(--clay);border-color:var(--clay);transform:scale(1.1)}
+.list h3{font-size:clamp(26px,2.4vw,31px);line-height:1.15}
+.list p{font-size:17px;color:var(--soft);margin-top:4px;max-width:44ch}
+.terms{margin-top:clamp(28px,4vw,40px);background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:clamp(24px,3vw,36px)}
+.terms h3{font-size:clamp(26px,2.4vw,30px);line-height:1.1;margin-bottom:14px}
+.terms ul{margin:0;padding:0 0 0 1.1em;display:flex;flex-direction:column;gap:8px;font-size:16px;color:var(--soft)}
+.terms li::marker{color:var(--clay)}
+.terms b{font-weight:500;color:var(--ink)}
+.terms a{color:var(--ink)}
+.terms .full{margin-top:14px;font-size:14px;color:var(--soft)}
+.get .again{margin-top:clamp(30px,4vw,44px)}
+
+/* hero: what's included, one quiet line */
+.incl{list-style:none;margin:26px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px 22px;font-size:16px;color:rgba(250,243,230,.82)}
+.incl li{display:flex;align-items:center;gap:9px}
+.incl li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--clay)}
 
 /* voices */
 .voices{padding-block:clamp(70px,9vw,120px);background:var(--paper)}
@@ -176,9 +181,8 @@ details p{padding:0 0 24px;max-width:60ch;color:var(--soft)}
   .arch{display:none}
   .arches{display:none}
   .hero .wrap{gap:26px}
-  .weeks{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:48px}
-  .wk:nth-child(odd){margin-top:0}
-  .wk:nth-child(even){margin-top:60px}
+  .get .grid{grid-template-columns:minmax(0,1fr)}
+  .get .photo{position:relative;top:0;max-width:340px;aspect-ratio:4/3;border-radius:999px 999px 20px 20px}
   .quotes{grid-template-columns:minmax(0,1fr)}
   .final .inner{grid-template-columns:minmax(0,1fr)}
 }
@@ -195,15 +199,13 @@ details p{padding:0 0 24px;max-width:60ch;color:var(--soft)}
   .crown{padding:40px 0 0}
   .crown svg{width:52%}
   .row2{grid-template-columns:minmax(0,1fr)}
-  .weeks{grid-template-columns:minmax(0,1fr);row-gap:40px}
-  .wk:nth-child(n){margin-top:0;margin-left:34px;display:grid;grid-template-columns:minmax(0,120px) minmax(0,1fr);gap:4px 18px;align-items:start}
-  .wk .pic{grid-row:1/span 4;grid-column:1}
-  .wk .knot{position:absolute;left:-34px;top:40px}
-  .wk .n,.wk h3,.wk p{grid-column:2}
+  .incl{display:none}
+  .get .photo{display:none}
+  .list p{font-size:16px}
   .bar{display:block}
   .foot{padding-bottom:110px}
 }
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.wk .pic{filter:none;transform:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 
 </head>
@@ -217,7 +219,7 @@ details p{padding:0 0 24px;max-width:60ch;color:var(--soft)}
       <h1>Your first 4 reformer classes, <span class="price">£35</span></h1>
       <p class="sub">New to reformer, coming back after a break, or just ready to feel stronger and more mobile?</p>
       <a class="proof" href="https://www.google.com/maps/search/?api=1&amp;query=MOVA+Studios+York" target="_blank" rel="noopener"><span class="stars">★★★★★</span><span>Rated 5.0 on Google in York</span></a>
-      <div class="arches" aria-hidden="true"><img src="img/0388.jpg" alt=""><img src="img/0359.jpg" alt=""><img src="img/0505.jpg" alt=""></div>
+      <ul class="incl"><li>4 classes, any style</li><li>A 30 minute chat with Ruby</li><li>No contract</li></ul>
     </div>
     <div class="pass"><div class="claim" id="claim">
       <div class="crown" aria-hidden="true"><svg viewBox="0 0 300 100"><path class="tr" pathLength="1" d="M10 92 C 80 14, 220 14, 290 92"/><circle class="k" style="--i:0" cx="43.1" cy="63.8" r="7"/><circle class="k" style="--i:1" cx="112.4" cy="36.9" r="7"/><circle class="k" style="--i:2" cx="187.6" cy="36.9" r="7"/><circle class="k" style="--i:3" cx="256.9" cy="63.8" r="7"/></svg></div>
@@ -228,20 +230,30 @@ details p{padding:0 0 24px;max-width:60ch;color:var(--soft)}
   </div>
 </section>
 
-<section class="month linen" id="month">
-  <div class="wrap">
-    <div class="head">
-      <h2>Your first month, <em>week by week</em></h2>
-      <p>Most people come once a week. Here's what usually happens.</p>
+<section class="get" id="get">
+  <div class="wrap grid">
+    <div class="photo"><img src="img/0359.jpg" alt="A MOVA teacher helping a member on the reformer" loading="lazy"></div>
+    <div>
+      <h2>Everything you get <em>for £35</em></h2>
+      <ol class="list" id="list">
+        <li><h3>4 reformer classes</h3><p>Pick any 4 classes on the timetable, in any style.</p></li>
+        <li><h3>A free 30 minute chat with Ruby</h3><p>Once you've bought, you'll get an email to book it in. You'll talk about what you want to get out of it.</p></li>
+        <li><h3>28 days that start at your first class</h3><p>Not the day you buy, so there's no rush to book.</p></li>
+        <li><h3>Small classes</h3><p>Never more than 9 people in a class.</p></li>
+        <li><h3>Unused classes roll over</h3><p>Any you don't use carry over to the next month while your membership is on.</p></li>
+      </ol>
+      <div class="terms">
+        <h3>Good to know before you claim</h3>
+        <ul>
+          <li>After your first 28 days, you'll carry on at <b>£79 for 4 classes every 28 days</b>.</li>
+          <li><b>No minimum term.</b> To cancel, email <a href="mailto:hello@movastudios.co.uk">hello@movastudios.co.uk</a> at least 7 days before your next payment.</li>
+          <li>For people new to MOVA only. One per person.</li>
+          <li>You book and manage your classes in the Momence app.</li>
+        </ul>
+        <p class="full">Full <a href="https://movastudios.co.uk/terms-and-conditions/">terms and conditions</a>.</p>
+      </div>
+      <div class="again"><a class="btn" href="#claim">Claim my 4 classes <span class="ar">→</span></a></div>
     </div>
-    <div class="weeks" id="weeks">
-      <svg class="thread" id="thread" aria-hidden="true"><path class="ghost" id="ghost" d=""/><path class="live" id="live" d=""/></svg>
-      <div class="wk"><span class="knot"></span><div class="pic"><img src="img/0359.jpg" alt="A MOVA teacher helping a member on the reformer" loading="lazy"></div><span class="n">Week one</span><h3>You're shown everything</h3><p>Your teacher sets up your reformer and talks you through every move.</p></div>
-      <div class="wk"><span class="knot"></span><div class="pic"><img src="img/0351.jpg" alt="A member stretching on a reformer" loading="lazy"></div><span class="n">Week two</span><h3>It starts to click</h3><p>The moves feel familiar, so you stop thinking and start enjoying it.</p></div>
-      <div class="wk"><span class="knot"></span><div class="pic"><img src="img/0505.jpg" alt="A member squatting with a ball on the reformer" loading="lazy"></div><span class="n">Week three</span><h3>You feel the difference</h3><p>You're standing taller and already looking forward to the next one.</p></div>
-      <div class="wk"><span class="knot"></span><div class="pic"><img src="img/MOVA-65-scaled.jpg" alt="A MOVA teacher leading a small class" loading="lazy"></div><span class="n">Week four</span><h3>It feels like yours</h3><p>You know the teachers, they know you, and you've got a favourite class.</p></div>
-    </div>
-    <div class="again"><a class="btn" href="#claim">Claim my 4 classes <span class="ar">→</span></a></div>
   </div>
 </section>
 
@@ -260,7 +272,6 @@ details p{padding:0 0 24px;max-width:60ch;color:var(--soft)}
   <div class="wrap">
     <h2>Before your first class</h2>
     <details><summary>I've never done Pilates. Is that OK?</summary><p>Yes. Most people who claim this offer have never been on a reformer. Your teacher explains the machine and shows you each move, and you can go at your own pace.</p></details>
-    <details><summary>What happens after my 4 classes?</summary><p>If you love it, you carry on with MOVA Flex at £79 for 4 classes every 28 days. There's no contract. If it's not for you, email hello@movastudios.co.uk at least 7 days before your next payment.</p></details>
     <details><summary>I have an injury, or I'm pregnant. Can I still come?</summary><p>Tell your teacher before class and they'll adapt the moves for you. If you're not sure, check with your GP or physio first.</p></details>
     <details><summary>Where are you?</summary><p>First Floor, Hargrave House, Lavender Grove, Acomb, York YO26 5RX. You can park right outside.</p></details>
   </div>
@@ -305,32 +316,18 @@ iframe[title="Chat"]{color-scheme:dark!important}</style>
     });
   });
   var bar=document.getElementById('bar'),claim=document.getElementById('claim'),fin=document.querySelector('.final .card');
-  var weeks=document.getElementById('weeks'),svg=document.getElementById('thread'),ghost=document.getElementById('ghost'),live=document.getElementById('live');
-  var items=[].slice.call(weeks.querySelectorAll('.wk')),len=0,pts=[];
+  var list=document.getElementById('list'),items=[].slice.call(list.querySelectorAll('li'));
   var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function build(){
-    var b=weeks.getBoundingClientRect();svg.setAttribute('viewBox','0 0 '+b.width+' '+b.height);
-    pts=items.map(function(w){var k=w.querySelector('.knot').getBoundingClientRect();return [k.left+k.width/2-b.left,k.top+k.height/2-b.top];});
-    var vertical=pts[1][0]-pts[0][0]<40;
-    var d='M'+pts[0][0]+' '+pts[0][1];
-    for(var i=1;i<pts.length;i++){var a=pts[i-1],c=pts[i];
-      if(vertical){var s=(i%2?14:-14);d+=' C'+(a[0]+s)+' '+(a[1]+(c[1]-a[1])*.35)+' '+(c[0]-s)+' '+(a[1]+(c[1]-a[1])*.65)+' '+c[0]+' '+c[1];}
-      else{var dx=c[0]-a[0];d+=' C'+(a[0]+dx*.45)+' '+(a[1]-60)+' '+(c[0]-dx*.45)+' '+(c[1]+60)+' '+c[0]+' '+c[1];}}
-    ghost.setAttribute('d',d);live.setAttribute('d',d);len=live.getTotalLength();live.style.strokeDasharray=len;tick();
-  }
   function tick(){
     var vh=window.innerHeight;
     if(bar){var cb=claim.getBoundingClientRect(),fb=fin.getBoundingClientRect();bar.classList.toggle('show',cb.bottom<0&&fb.top>vh);}
-    if(!len)return;
-    var b=weeks.getBoundingClientRect();
-    var p=reduce?1:Math.max(0,Math.min(1,(vh*.75-b.top)/(b.height*.9)));
-    live.style.strokeDashoffset=len*(1-p);
-    items.forEach(function(w,i){w.classList.toggle('on',reduce||p>=i/(items.length-1)-0.02);});
+    var b=list.getBoundingClientRect();
+    var p=reduce?1:Math.max(0,Math.min(1,(vh*.7-b.top)/(b.height*.85)));
+    list.style.setProperty('--p',p.toFixed(3));
+    items.forEach(function(li,i){li.classList.toggle('on',reduce||p>=i/(items.length-1)-0.02);});
   }
   var raf=0;window.addEventListener('scroll',function(){if(!raf)raf=requestAnimationFrame(function(){raf=0;tick();});},{passive:true});
-  window.addEventListener('resize',build);window.addEventListener('load',build);
-  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(build);
-  build();
+  window.addEventListener('resize',tick);tick();
 })();
 </script>
 
