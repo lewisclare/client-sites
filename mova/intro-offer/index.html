@@ -112,7 +112,10 @@ p{margin:0}
 /* what you get: one arched photo, the five things strung on a clay thread, then the small print in plain words */
 .get{padding-block:clamp(90px,11vw,150px) clamp(70px,9vw,120px)}
 .get .grid{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:clamp(40px,7vw,110px);align-items:start}
-.get .photo{position:sticky;top:40px;aspect-ratio:3/4;border-radius:999px 999px 24px 24px;overflow:hidden;box-shadow:0 40px 80px -48px rgba(36,33,61,.55)}
+.ruby{margin:0;position:sticky;top:40px}
+.ruby figcaption{margin-top:16px;font-size:15px;color:var(--soft);text-align:center}
+.ruby figcaption b{font-weight:500;color:var(--ink)}
+.get .photo{aspect-ratio:3/4;border-radius:999px 999px 24px 24px;overflow:hidden;box-shadow:0 40px 80px -48px rgba(36,33,61,.55)}
 .get .photo img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
 .get h2{font-size:clamp(42px,5.2vw,66px);line-height:1.02}
 .get h2 em{color:var(--mauve-ink)}
@@ -123,9 +126,9 @@ p{margin:0}
 .list li.on::before{background:var(--clay);border-color:var(--clay);transform:scale(1.1)}
 .list h3{font-size:clamp(26px,2.4vw,31px);line-height:1.15}
 .list p{font-size:17px;color:var(--soft);margin-top:4px;max-width:44ch}
-.terms{margin-top:clamp(28px,4vw,40px);background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:clamp(24px,3vw,36px)}
-.terms h3{font-size:clamp(26px,2.4vw,30px);line-height:1.1;margin-bottom:14px}
-.terms ul{margin:0;padding:0 0 0 1.1em;display:flex;flex-direction:column;gap:8px;font-size:16px;color:var(--soft)}
+.terms{margin-top:clamp(40px,5vw,56px);padding-top:24px;border-top:1px solid var(--line)}
+.terms h3{font-family:var(--body);font-size:15px;font-weight:500;margin-bottom:10px}
+.terms ul{margin:0;padding:0 0 0 1.1em;display:flex;flex-direction:column;gap:6px;font-size:15px;color:var(--soft)}
 .terms li::marker{color:var(--clay)}
 .terms b{font-weight:500;color:var(--ink)}
 .terms a{color:var(--ink)}
@@ -182,7 +185,8 @@ details p{padding:0 0 24px;max-width:60ch;color:var(--soft)}
   .arches{display:none}
   .hero .wrap{gap:26px}
   .get .grid{grid-template-columns:minmax(0,1fr)}
-  .get .photo{position:relative;top:0;max-width:340px;aspect-ratio:4/3;border-radius:999px 999px 20px 20px}
+  .ruby{position:relative;top:0}
+  .get .photo{max-width:340px;aspect-ratio:4/3;border-radius:999px 999px 20px 20px}
   .quotes{grid-template-columns:minmax(0,1fr)}
   .final .inner{grid-template-columns:minmax(0,1fr)}
 }
@@ -200,7 +204,7 @@ details p{padding:0 0 24px;max-width:60ch;color:var(--soft)}
   .crown svg{width:52%}
   .row2{grid-template-columns:minmax(0,1fr)}
   .incl{display:none}
-  .get .photo{display:none}
+  .ruby{display:none}
   .list p{font-size:16px}
   .bar{display:block}
   .foot{padding-bottom:110px}
@@ -232,26 +236,16 @@ details p{padding:0 0 24px;max-width:60ch;color:var(--soft)}
 
 <section class="get" id="get">
   <div class="wrap grid">
-    <div class="photo"><img src="img/0359.jpg" alt="A MOVA teacher helping a member on the reformer" loading="lazy"></div>
+    <figure class="ruby"><div class="photo"><img src="img/0359.jpg" alt="Ruby helping a member on the reformer" loading="lazy"></div><figcaption><b>Ruby</b>, founder of MOVA Studios. Reformer and mat Pilates teacher.</figcaption></figure>
     <div>
       <h2>Everything you get <em>for £35</em></h2>
       <ol class="list" id="list">
         <li><h3>4 reformer classes</h3><p>Pick any 4 classes on the timetable, in any style.</p></li>
-        <li><h3>A check in with Ruby after your second class</h3><p>A free 30 minute chat to see how you're getting on and how to get even more from your classes.</p></li>
+        <li><h3>A check in with Ruby after your second class</h3><p>A free 30 minute chat with Ruby, MOVA's founder, to see how you're getting on and how to get even more from your classes.</p></li>
         <li><h3>28 days that start at your first class</h3><p>Not the day you buy, so there's no rush to book.</p></li>
         <li><h3>Small classes</h3><p>Never more than 9 people in a class.</p></li>
         <li><h3>Unused classes roll over</h3><p>Any you don't use carry over to the next month while your membership is on.</p></li>
       </ol>
-      <div class="terms">
-        <h3>Good to know before you claim</h3>
-        <ul>
-          <li>After your first 28 days, you'll carry on at <b>£79 for 4 classes every 28 days</b>.</li>
-          <li><b>No minimum term.</b> To cancel, email <a href="mailto:hello@movastudios.co.uk">hello@movastudios.co.uk</a> at least 7 days before your next payment.</li>
-          <li>For people new to MOVA only. One per person.</li>
-          <li>You book and manage your classes in the Momence app.</li>
-        </ul>
-        <p class="full">Full <a href="https://movastudios.co.uk/terms-and-conditions/">terms and conditions</a>.</p>
-      </div>
       <div class="again"><a class="btn" href="#claim">Claim my 4 classes <span class="ar">→</span></a></div>
     </div>
   </div>
@@ -274,6 +268,16 @@ details p{padding:0 0 24px;max-width:60ch;color:var(--soft)}
     <details><summary>I've never done Pilates. Is that OK?</summary><p>Yes. Most people who claim this offer have never been on a reformer. Your teacher explains the machine and shows you each move, and you can go at your own pace.</p></details>
     <details><summary>I have an injury, or I'm pregnant. Can I still come?</summary><p>Tell your teacher before class and they'll adapt the moves for you. If you're not sure, check with your GP or physio first.</p></details>
     <details><summary>Where are you?</summary><p>First Floor, Hargrave House, Lavender Grove, Acomb, York YO26 5RX. You can park right outside.</p></details>
+  <div class="terms">
+        <h3>The small print</h3>
+        <ul>
+          <li>After your first 28 days, you'll carry on at <b>£79 for 4 classes every 28 days</b>.</li>
+          <li><b>No minimum term.</b> To cancel, email <a href="mailto:hello@movastudios.co.uk">hello@movastudios.co.uk</a> at least 7 days before your next payment.</li>
+          <li>For people new to MOVA only. One per person.</li>
+          <li>You book and manage your classes in the Momence app.</li>
+        </ul>
+        <p class="full">Full <a href="https://movastudios.co.uk/terms-and-conditions/">terms and conditions</a>.</p>
+      </div>
   </div>
 </section>
 
