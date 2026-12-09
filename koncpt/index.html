@@ -208,7 +208,7 @@ footer a{color:var(--cream)}
 
 <header class="top" id="top">
   <a class="brand" href="#"><img src="img/logo.jpg" alt="KONCPT"><span>KONCPT</span></a>
-  <a class="btn" href="#claim">Get your 28 days</a>
+  <a class="btn" href="#claim">Get 28 days for £197</a>
 </header>
 
 <section class="hero">
@@ -217,7 +217,7 @@ footer a{color:var(--cream)}
       <h1>Your first 28 days of Pilates for £197</h1>
       <p class="lead">Feel stronger and calmer at Ulverston's new Pilates studio.</p>
       <p class="lead">KONCPT opens on 2 January.</p>
-      <a class="btn" href="#claim">Get your 28 days for £197</a>
+      <a class="btn" href="#claim">Get 28 days of Pilates for £197</a>
     </div>
     <div class="archbox">
       <div class="arch"><img src="img/garden.jpg" alt="A woman with a KONCPT tote bag in a garden near Ulverston"></div>
@@ -258,7 +258,7 @@ footer a{color:var(--cream)}
       <div class="reason"><h3>Your instructor has time to help you</h3><p>There are only six people in each class, so your instructor can watch you and show you how to do each move properly.</p></div>
       <div class="reason"><h3>It works whether you're new or already fit</h3><p>If you've never done Pilates, your first class is for beginners. If you already exercise, your instructor can make the springs harder to push, so it's a challenge.</p></div>
       <div class="reason"><h3>You'll know people by week two</h3><p>You'll see the same people in your class each week. Some stay for a coffee afterwards.</p></div>
-      <p class="cta"><a class="btn" href="#claim">Get your 28 days for £197</a></p>
+      <p class="cta"><a class="btn" href="#claim">Get 28 days of Pilates for £197</a></p>
     </div>
   </div>
 </section>
@@ -272,7 +272,7 @@ footer a{color:var(--cream)}
       <li><b>Week 3</b><span>You feel stronger. Carrying the shopping or picking up your kids feels a bit easier.</span></li>
       <li><b>Week 4</b><span>You look forward to your classes. They're time in your week that's just for you.</span></li>
     </ol>
-    <p class="cta"><a class="btn dark" href="#claim">Get your 28 days for £197</a></p>
+    <p class="cta"><a class="btn dark" href="#claim">Get 28 days of Pilates for £197</a></p>
   </div>
 </section>
 
@@ -283,7 +283,7 @@ footer a{color:var(--cream)}
       <h2>Meet Hannah, who started KONCPT</h2>
       <p>Hannah Travis also runs Summit Training, a gym in Ulverston. She opened KONCPT so women in Ulverston have a calm place to get stronger.</p>
       <p class="ph">Placeholder: Hannah's Pilates training and the other instructors, with photos and words from Hannah.</p>
-      <p class="cta"><a class="btn dark" href="#claim">Get your 28 days for £197</a></p>
+      <p class="cta"><a class="btn dark" href="#claim">Get 28 days of Pilates for £197</a></p>
     </div>
   </div>
 </section>
@@ -300,7 +300,7 @@ footer a{color:var(--cream)}
       <details><summary>I'm pregnant or recently had a baby</summary><p>Tell us when you book, and we'll help you pick the right classes. Ask your midwife or doctor if it's OK first, especially in the first weeks after the birth.</p></details>
       <details><summary>I already train. Will it be hard enough?</summary><p>Yes. Your instructor can make the springs on the reformer harder to push, which makes the same move much tougher. Tell them you want it harder and they'll make it harder.</p></details>
       <details><summary>What do I wear and bring?</summary><p>Comfy clothes you can move in, and grip socks (socks with rubber dots underneath so you don't slip). Bring a water bottle. That's it.</p></details>
-      <p class="cta"><a class="btn dark" href="#claim">Get your 28 days for £197</a></p>
+      <p class="cta"><a class="btn dark" href="#claim">Get 28 days of Pilates for £197</a></p>
     </div>
   </div>
 </section>
@@ -357,6 +357,9 @@ footer a{color:var(--cream)}
     for(let i=0;i<=n*0.3;i++){const t=i/(n*0.3);push(7,base-t*side,-1,0);}
     for(let i=1;i<=n*0.4;i++){const a=Math.PI-i/(n*0.4)*Math.PI;push(cx+R*Math.cos(a),base-side-R*Math.sin(a),Math.cos(a),-Math.sin(a));}
     for(let i=1;i<=n*0.3;i++){const t=i/(n*0.3);push(w+7,base-side+t*side,1,0);}
+    // along the bottom, back to the start
+    const nb=Math.max(6,Math.round(w/30));
+    for(let i=1;i<=nb;i++){const t=i/nb;push(w+7-t*w,base,0,1);}
     return pts;
   }
   const toPath=p=>{let d='M'+p[0][0].toFixed(1)+' '+p[0][1].toFixed(1);for(let i=1;i<p.length-1;i++){const mx=(p[i][0]+p[i+1][0])/2,my=(p[i][1]+p[i+1][1])/2;d+=' Q'+p[i][0].toFixed(1)+' '+p[i][1].toFixed(1)+' '+mx.toFixed(1)+' '+my.toFixed(1);}return d;};
