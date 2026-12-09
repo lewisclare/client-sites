@@ -129,6 +129,7 @@ details p{padding-bottom:16px;color:#4b3a37}
 .end{background:var(--ox);color:var(--cream);padding:110px 0 60px;position:relative;overflow:hidden}
 .end .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:60px;align-items:center}
 .end p{color:#e3dccb;font-size:19px}
+.end .checkout p{font-size:15px}.end .checkout .sub,.end .checkout .unsure{color:var(--mut)}.end .checkout .note{color:#a2938c;font-size:12px}
 .end .bike{color:var(--cream);width:min(300px,80%);margin-top:40px}
 .end .checkout{justify-self:end;width:100%}
 footer{background:var(--ox);color:#bfae9e;border-top:1px solid #4a2128;padding:28px 0;font-size:14px}
@@ -163,6 +164,35 @@ footer a{color:var(--cream)}
  .top .brand span{display:none}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.scene{height:auto}.scene .pin{position:relative;height:90vh}.scene .say,.scene .bed,.scene .shade{opacity:1;transform:none}}
+
+/* funnel layout 09/12 */
+.get{background:var(--paper);padding:110px 0}
+.get-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:70px;align-items:start}
+.get h2{color:var(--ox);margin-bottom:30px}
+.gitem{display:grid;grid-template-columns:110px 1fr;gap:26px;align-items:center;padding:24px 0;border-top:1px solid #e0d6c8}
+.gitem h3{font-size:26px;color:var(--ox)}.gitem p{margin:6px 0 0;color:var(--mut)}
+.gfig{color:var(--ox);height:90px}.gfig svg{width:100%;height:100%;overflow:visible}
+.get .checkout{position:sticky;top:90px;box-shadow:0 30px 60px -30px rgba(49,14,20,.35)}
+.why{background:var(--ox);color:var(--cream);padding:110px 0}
+.why-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:70px;align-items:center}
+.why-arch{width:min(100%,380px)}
+.reason{padding:22px 0;border-top:1px solid #4a2128}.reason:first-of-type{margin-top:26px}
+.reason h3{font-size:25px}.reason p{margin:6px 0 0;color:#d8cbb6}
+.steps{background:var(--paper);padding:110px 0}
+.steps h2{color:var(--ox)}
+.weeklist{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:30px;position:relative}
+.weeklist li{border-top:3px solid #6b3a40;padding-top:18px}
+.weeklist b{display:block;font:400 26px Marcellus,serif;color:var(--ox)}
+.weeklist span{display:block;margin-top:6px;color:var(--mut)}
+.team{padding:110px 0}
+@media(max-width:860px){
+ .get,.why,.steps,.team{padding:70px 0}
+ .get-grid,.why-grid{grid-template-columns:1fr;gap:40px}
+ .gitem{grid-template-columns:72px 1fr;gap:18px}.gfig{height:64px}.gitem h3{font-size:22px}
+ .get .checkout{position:static}
+ .why-arch{width:min(70%,260px)}
+ .weeklist{grid-template-columns:1fr;gap:22px}
+}
 </style>
 </head>
 <body>
@@ -185,8 +215,8 @@ footer a{color:var(--cream)}
   <div class="wrap">
     <div>
       <h1>Your first 28 days of reformer Pilates for £197</h1>
-      <p class="lead">Two reformer classes a week, plus as many mat and barre classes as you like.</p>
-      <p class="lead">A coach checks in on you the whole way. We open on 2 January.</p>
+      <p class="lead">Feel stronger and calmer at Ulverston's new Pilates studio.</p>
+      <p class="lead">We open on 2 January.</p>
       <a class="btn" href="#claim">Get your 28 days for £197</a>
     </div>
     <div class="archbox">
@@ -196,37 +226,55 @@ footer a{color:var(--cream)}
   </div>
 </section>
 
-<div class="cardband"><div class="checkout hero-card" id="claim">
-  <h3>The 28 Day Intro</h3>
-  <p class="sub">Your 28 days start on 2 January, the day we open.</p>
-  <div class="stand">
-    <div class="opt"><b>2 reformer classes a week, for 4 weeks</b></div>
-    <div class="opt"><b>As many mat and barre classes as you like</b></div>
-    <div class="opt"><b>A coach who checks in on how you're getting on</b></div>
-    <div class="opt total"><b>All of that for 28 days</b><span>£197</span></div>
-    <button class="btn pay" type="button">Pay with Apple Pay or card</button>
-  </div>
-  <p class="unsure">Not sure about the price? <a href="#meeting">Book a meeting with Hannah</a> and she'll talk you through the other memberships.</p>
-  <p class="note">Preview only: the GrowHQ checkout goes here. You pay first, then add your details, then see a welcome message telling you how to book your first class.</p>
-</div></div>
-
-<section class="scene" id="scene" aria-label="Step inside KONCPT">
-  <div class="pin">
-    <div class="hole" id="hole"><img id="holeimg" src="img/plaster-room.jpg" alt="Inside the KONCPT studio: plaster walls and linen lamps"></div>
-    <div class="shade" id="shade"></div>
-    <div class="say" id="say">
-      <h2>Only six people in each class</h2>
-      <p>So your instructor can watch you and help you. Your first class is for beginners, and we'll show you how the reformer works before you start.</p>
-      <p class="cta"><a class="btn" href="#claim">Get your 28 days for £197</a></p>
+<section class="get" id="claim">
+  <div class="wrap get-grid">
+    <div>
+      <h2>Here's what you get</h2>
+      <div class="gitem"><div class="gfig draw"><svg aria-hidden="true"><use width="100%" height="100%" href="#fig-reformer"/></svg></div><div><h3>2 reformer classes a week</h3><p>8 classes on the reformer, a sliding bed with springs that makes your muscles work without heavy weights.</p></div></div>
+      <div class="gitem"><div class="gfig draw"><svg aria-hidden="true"><use width="100%" height="100%" href="#fig-stretch"/></svg></div><div><h3>As many mat and barre classes as you like</h3><p>Come as often as you want, on top of your reformer classes.</p></div></div>
+      <div class="gitem"><div class="gfig draw"><svg aria-hidden="true"><use width="100%" height="100%" href="#fig-chat"/></svg></div><div><h3>A coach who checks in on you</h3><p>They'll ask how you're getting on and help you keep going, so your 28 days don't fizzle out.</p></div></div>
     </div>
-    <div class="bed draw" id="bed"><svg aria-hidden="true"><use width="100%" height="100%" href="#fig-reformer"/></svg></div>
+    <div class="checkout">
+      <h3>The 28 Day Intro</h3>
+      <p class="sub">Starts on 2 January, the day we open.</p>
+      <div class="stand">
+        <div class="opt"><b>2 reformer classes a week, for 4 weeks</b></div>
+        <div class="opt"><b>As many mat and barre classes as you like</b></div>
+        <div class="opt"><b>A coach who checks in on how you're getting on</b></div>
+        <div class="opt total"><b>All of that for 28 days</b><span>£197</span></div>
+        <button class="btn pay" type="button">Pay with Apple Pay or card</button>
+      </div>
+      <p class="unsure">Not sure about the price? <a href="#meeting">Book a meeting with Hannah</a> and she'll talk you through the other memberships.</p>
+      <p class="note">Preview only: the GrowHQ checkout goes here. You pay first, then add your details, then see a welcome message telling you how to book your first class.</p>
+    </div>
   </div>
 </section>
 
-<section class="weeks" aria-label="Your first 28 days"><div class="wrap weeks-grid">
-<div class="stage draw"><div class="stage-arch"><div class="pose on" data-i="0"><svg aria-hidden="true"><use width="100%" height="100%" href="#fig-reformer"/></svg></div><div class="pose" data-i="1"><svg aria-hidden="true"><use width="100%" height="100%" href="#fig-chat"/></svg></div><div class="pose" data-i="2"><svg aria-hidden="true"><use width="100%" height="100%" href="#fig-stretch"/></svg></div><div class="pose" data-i="3"><svg aria-hidden="true"><use width="100%" height="100%" href="#fig-walk"/></svg></div></div></div>
-<div class="wks"><div class="wk" data-i="0"><div class="mini draw"><svg aria-hidden="true"><use width="100%" height="100%" href="#fig-reformer"/></svg></div><h2>Week 1: you learn how the reformer works</h2><p>A reformer is a sliding bed with springs. It makes your muscles work without heavy weights. Everyone in your first class is new too, so nobody's watching you.</p><p class="feel">You'll leave thinking, that wasn't scary at all.</p></div><div class="wk" data-i="1"><div class="mini draw"><svg aria-hidden="true"><use width="100%" height="100%" href="#fig-chat"/></svg></div><h2>Week 2: you start to know people</h2><p>You'll see the same faces at the same class times each week. Some will stay for a coffee afterwards.</p><p class="feel">You'll have someone to say hello to when you walk in.</p></div><div class="wk" data-i="2"><div class="mini draw"><svg aria-hidden="true"><use width="100%" height="100%" href="#fig-stretch"/></svg></div><h2>Week 3: you feel stronger</h2><p>Pilates works the deep muscles in your tummy and back. Standing up straight, carrying the shopping or lifting your kids starts to feel a bit easier. If you already train, your instructor makes the springs heavier so you keep being pushed.</p><p class="feel">And you won't feel wrecked the next day.</p></div><div class="wk" data-i="3"><div class="mini draw"><svg aria-hidden="true"><use width="100%" height="100%" href="#fig-walk"/></svg></div><h2>Week 4: you look forward to it</h2><p>A couple of classes a week that are just for you. Put your phone away and forget your to do list for a while.</p></div><p class="cta wk-cta"><a class="btn dark" href="#claim">Get your 28 days for £197</a></p></div></div></section>
+<section class="why">
+  <div class="wrap why-grid">
+    <div class="archbox why-arch"><div class="arch"><img src="img/plaster-room.jpg" alt="Inside the KONCPT studio: plaster walls and linen lamps"></div></div>
+    <div>
+      <h2>Why you'll love it here</h2>
+      <div class="reason"><h3>Your instructor can actually help you</h3><p>There are only six people in each class, so your instructor watches you and corrects you.</p></div>
+      <div class="reason"><h3>It works for you, whatever your level</h3><p>New to Pilates? Your first class is for beginners. Already train? Your instructor makes the springs heavier so you're pushed.</p></div>
+      <div class="reason"><h3>You'll know people by week two</h3><p>You'll see the same faces at the same times each week. Some stay for a coffee afterwards.</p></div>
+      <p class="cta"><a class="btn" href="#claim">Get your 28 days for £197</a></p>
+    </div>
+  </div>
+</section>
 
+<section class="steps">
+  <div class="wrap">
+    <h2>How your 28 days go</h2>
+    <ol class="weeklist">
+      <li><b>Week 1</b><span>You learn how the reformer works. Everyone's new, so nobody's watching you.</span></li>
+      <li><b>Week 2</b><span>You start to know people and the instructor knows your name.</span></li>
+      <li><b>Week 3</b><span>You feel stronger. Carrying the shopping or lifting your kids feels a bit easier.</span></li>
+      <li><b>Week 4</b><span>You look forward to it. An hour that's just for you.</span></li>
+    </ol>
+    <p class="cta"><a class="btn dark" href="#claim">Get your 28 days for £197</a></p>
+  </div>
+</section>
 
 <section class="team" aria-label="Meet your instructor">
   <div class="wrap">
@@ -237,18 +285,6 @@ footer a{color:var(--cream)}
       <p class="ph">Placeholder: Hannah's Pilates training and the other instructors, with photos and words from Hannah.</p>
       <p class="cta"><a class="btn dark" href="#claim">Get your 28 days for £197</a></p>
     </div>
-  </div>
-</section>
-<section class="words">
-  <div class="wrap">
-    <blockquote>A space to slow down. A space for women to connect. A space to simply feel good.</blockquote>
-    <cite>KONCPT, Ulverston</cite>
-    <p class="cta"><a class="btn dark" href="#claim">Get your 28 days for £197</a></p>
-  </div>
-  <div class="strip">
-    <span class="sa"><img src="img/bike-tote.jpg" alt="A bike with hydrangeas in the basket and the KONCPT tote"></span>
-    <span class="sa"><img src="img/coming-soon-drawing.jpg" style="object-position:37% 50%" alt="KONCPT's own drawing of a woman walking in with a coffee and a mat"></span>
-    <span class="sa"><img src="img/lamps.jpg" alt="Linen lamps going up inside the KONCPT studio" style="object-position:50% 20%"></span>
   </div>
 </section>
 
@@ -278,7 +314,7 @@ footer a{color:var(--cream)}
     </div>
     <div class="checkout">
       <h3>The 28 Day Intro</h3>
-      <p class="sub">Your 28 days start on 2 January, the day we open.</p>
+      <p class="sub">Starts on 2 January, the day we open.</p>
       <div class="stand">
         <div class="opt"><b>2 reformer classes a week, for 4 weeks</b></div>
         <div class="opt"><b>As many mat and barre classes as you like</b></div>
@@ -294,36 +330,7 @@ footer a{color:var(--cream)}
 <footer><div class="wrap"><span>KONCPT, Ulverston</span><span>Follow along on Instagram: <a href="https://www.instagram.com/bykoncpt/">@bykoncpt</a></span></div></footer>
 
 <script>
-{
-  const top=document.getElementById('top');
-  const scene=document.getElementById('scene'),hole=document.getElementById('hole'),img=document.getElementById('holeimg'),say=document.getElementById('say'),shade=document.getElementById('shade'),bed=document.getElementById('bed');
-  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
-  function frame(){
-    top.classList.toggle('solid',scrollY>40);
-    if(reduce){hole.style.clipPath='none';img.style.filter='none';return}
-    const r=scene.getBoundingClientRect(),total=r.height-innerHeight;
-    const p=clamp(-r.top/total,0,1);
-    const g=clamp(p/0.65,0,1),e=1-Math.pow(1-g,3);
-    const W=innerWidth,H=innerHeight;
-    const w0=Math.min(W*0.5,320),h0=w0*1.33;
-    const wt=Math.min(W-40,640),ht=H*0.86;const w=w0+(wt-w0)*e,h=h0+(ht-h0)*e;
-    const x=(W-w)/2,y=H-h-H*0.04*e;
-    const rad=Math.min(w/2,h);
-    hole.style.clipPath=`inset(${y}px ${W-x-w}px ${H-y-h}px ${x}px round ${rad}px ${rad}px 0 0)`;
-    img.style.filter=`brightness(${0.75+0.25*g})`;
-    img.style.transform=`scale(${1.15-0.15*e})`;
-    const t=clamp((p-0.55)/0.25,0,1);
-    say.style.opacity=t;say.style.transform=`translateY(${20*(1-t)}px)`;
-    shade.style.opacity=t;bed.style.opacity=t;
-  }
-
-  const poses=[...document.querySelectorAll('.pose')];
-  const io=new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting){const i=e.target.dataset.i;poses.forEach(p=>p.classList.toggle('on',p.dataset.i===i))}}},{rootMargin:'-45% 0px -45% 0px'});
-  document.querySelectorAll('.wk').forEach(w=>io.observe(w));
-  addEventListener('scroll',()=>requestAnimationFrame(frame),{passive:true});
-  addEventListener('resize',frame);frame();
-}
+{const top=document.getElementById('top');const f=()=>top.classList.toggle('solid',scrollY>40);addEventListener('scroll',f,{passive:true});f();}
 </script>
 <script>
 {
@@ -369,7 +376,7 @@ footer a{color:var(--cream)}
     });
     svg.innerHTML=out;
   }
-  const hosts=[...document.querySelectorAll('.archbox,.stage-arch,.wk .mini,.strip .sa,.tarch')];
+  const hosts=[...document.querySelectorAll('.arch,.tarch')];
   const all=()=>hosts.forEach((h,i)=>draw(h,101+i*37));
   all();addEventListener('load',all);
   let t;addEventListener('resize',()=>{clearTimeout(t);t=setTimeout(all,150)});
