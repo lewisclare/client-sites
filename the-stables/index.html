@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Stables Athletics Club | Coached classes in Rillington</title>
+<meta name="description" content="Coached group classes at 6am and 6pm in a barn in Rillington, near Malton. Small groups, proper coaching and normal people. Book a meeting with Tommy.">
+<link rel="icon" href="img/crest-black.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital@1&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+:root{
+  --black:#000;--coal:#111;--bone:#F5F5F3;--paper:#FFFFFF;--soft:#4D4D4D;--mist:#9A9A9A;
+  --timber:#FFFFFF;--line:#E3E3E3;
+  --display:"Libre Caslon Display",Georgia,serif;--dw:400;--accent:"Libre Caslon Text",Georgia,serif;--body:Inter,system-ui,sans-serif;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bone);color:var(--black);font:400 1.0625rem/1.7 var(--body);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:var(--dw);line-height:1;margin:0;text-wrap:balance;letter-spacing:-.015em}
+h1 .amber,h2 .amber{font-family:var(--accent);font-style:italic;font-weight:400}
+h2{font-size:clamp(2.5rem,5.4vw,4.4rem);line-height:1.04}
+p{margin:0 0 1em}
+.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;background:var(--black);color:var(--paper);font:600 .8rem/1 var(--body);letter-spacing:.16em;text-transform:uppercase;padding:1.35em 2.1em;border-radius:10px;text-decoration:none;border:0;cursor:pointer;transition:opacity .2s ease}
+.btn:hover{opacity:.82}
+.dark .btn,.top .btn,.form .btn{background:#fff;color:var(--black)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--mist);outline-offset:3px}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* header */
+.top{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:14px 28px;transition:background .3s ease}
+.top.solid{background:rgba(0,0,0,.94);backdrop-filter:blur(8px)}
+.top .brand .b{display:none}
+.top .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--bone);font:400 1.05rem/1 var(--display);letter-spacing:.2em;text-transform:uppercase}
+.top.solid .brand{color:var(--bone)}
+.top .brand img{width:38px}
+.top .btn{padding:1.1em 1.5em;font-size:.72rem}
+@media(max-width:560px){.top .brand span{display:none}.top .btn{font-size:.66rem;letter-spacing:.12em;padding:1em 1.2em}}
+
+/* hero */
+.hero{position:relative;color:var(--bone);background:#000 url(img/kit-wall-bw.jpg) center/cover}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.92) 0%,rgba(0,0,0,.78) 50%,rgba(0,0,0,.55) 100%)}
+.hero .stage{position:relative}
+.stage{min-height:100vh;display:grid;grid-template-columns:minmax(0,500px) minmax(0,440px);justify-content:center;align-items:center;gap:clamp(40px,6vw,88px);max-width:1200px;margin:0 auto;padding:110px 28px 64px}
+.hero h1{font-size:clamp(3.4rem,7.6vw,6.8rem);line-height:.98}
+.hero .sub{font-size:1.2rem;color:#cfcfcf;max-width:30ch;margin:26px 0 32px}
+.hero .where{font-size:.95rem;color:var(--mist);margin-top:22px}
+.herocrest{justify-self:center}.herocrest img{width:min(100%,360px);filter:drop-shadow(0 20px 40px rgba(0,0,0,.6))}
+@media(max-width:860px){
+  .stage{grid-template-columns:1fr;gap:28px;min-height:100svh;align-content:center;padding:96px 22px 40px}
+  .herocrest{justify-self:start;order:-1}.herocrest img{width:96px}
+  .hero h1{font-size:clamp(2.9rem,13vw,4.2rem)}
+  .hero .sub{margin:16px 0 20px;font-size:1.05rem}
+}
+
+/* why */
+.why{background:var(--paper);padding:120px 0}
+.why .intro{max-width:780px;margin-bottom:72px}
+.why .intro p{font-size:1.2rem;color:var(--soft);margin-top:20px}
+.reasons{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px 72px;align-items:start}
+.reason h3{font-size:clamp(1.9rem,3.4vw,2.7rem);margin-bottom:12px}
+.reason p{color:var(--soft);max-width:44ch}
+.cta{margin-top:64px}
+.coach{background:var(--bone);padding:120px 0}
+.coach .wrap{display:grid;grid-template-columns:minmax(0,440px) minmax(0,560px);justify-content:center;gap:clamp(40px,6vw,88px);align-items:center}
+.coach p{color:var(--soft);font-size:1.15rem;max-width:46ch;margin-top:20px}
+.ph{aspect-ratio:4/5;background:#e6e6e3;display:grid;place-items:center;color:var(--mist);font-size:.9rem;text-align:center;padding:20px}
+@media(max-width:860px){.coach .wrap{grid-template-columns:1fr}.coach{padding:84px 0}.coach .ph{max-width:440px}}
+.photo{border-radius:0;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.08)}
+.tall{aspect-ratio:3/4}
+.reasons .photo.a{grid-row:span 2}
+.reasons .offset{margin-top:80px}
+@media(max-width:760px){.reasons{grid-template-columns:1fr;gap:40px}.reasons .photo.a{grid-row:auto}.reasons .offset{margin-top:0}.why{padding:84px 0}}
+
+/* six */
+.six{background:var(--black);color:var(--bone);padding:120px 0;position:relative;overflow:hidden}
+.six .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end}
+.time{border-top:1px solid #333;padding-top:24px}
+.time .big{font:var(--dw) clamp(6rem,17vw,13rem)/.8 var(--display);display:block}
+.time .big small{font-size:.28em;margin-left:.12em;color:var(--timber);font-family:var(--accent);font-style:italic}
+.time p{font-size:1.15rem;color:var(--mist);margin-top:18px;max-width:30ch}
+.time b{color:var(--bone);font-weight:600}
+.six .lead{max-width:640px;margin-bottom:64px}
+.six .lead p{color:var(--mist);font-size:1.15rem;margin-top:18px}
+.strip{margin-top:84px;display:grid;grid-template-columns:1.25fr 1fr;gap:16px;max-width:900px}
+.strip .photo{aspect-ratio:4/5;box-shadow:none}
+.strip .photo:first-child{aspect-ratio:auto}
+@media(max-width:760px){.six .grid{grid-template-columns:1fr}.strip{grid-template-columns:1fr}.strip .photo:first-child{aspect-ratio:1/1}.six{padding:84px 0}}
+
+/* club */
+.club{background:var(--paper);padding:140px 0}
+.club .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:64px;align-items:center}
+.club p{color:var(--soft);font-size:1.15rem;max-width:46ch}
+.club h2{margin-bottom:24px}
+.dates{list-style:none;margin:36px 0 0;padding:0;border-top:1px solid var(--line)}
+.dates li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.dates .d{font:var(--dw) 1.5rem/1.1 var(--display);color:var(--black);white-space:nowrap}
+.dates b{display:block;font-weight:600;color:var(--black)}
+.dates span{color:var(--soft);font-size:.98rem}
+.clubimg{justify-self:center;width:min(100%,440px);aspect-ratio:4/5;border-radius:0;overflow:hidden}.clubimg img{width:100%;height:100%;object-fit:cover;object-position:center 35%;filter:grayscale(1) contrast(1.08)}
+@media(max-width:860px){.club .wrap{grid-template-columns:1fr}.clubimg{justify-self:start}.club{padding:96px 0}}
+
+/* book */
+.book{background:var(--paper);padding:120px 0}
+.book .wrap{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:72px;align-items:start}
+.book .left p{color:var(--soft);font-size:1.15rem;max-width:40ch;margin-top:20px}
+.find{margin-top:40px;padding-top:28px;border-top:1px solid var(--line)}
+.find h3{font-size:1.9rem;margin-bottom:10px}
+.find a{font-weight:600}
+.form{background:var(--black);color:var(--bone);border-radius:0;padding:44px 40px}
+.form h3{font-size:2.2rem;margin-bottom:8px}
+.form .hint{color:var(--mist);margin-bottom:26px}
+.form label{display:block;font-size:.92rem;font-weight:600;margin:0 0 6px}
+.form input,.form textarea{width:100%;font:400 16px/1.4 var(--body);padding:14px 16px;border-radius:6px;border:1px solid #333;background:var(--coal);color:var(--bone);margin-bottom:18px}
+.form textarea{min-height:110px;resize:vertical}
+.form .btn{width:100%;margin-top:6px}
+.form .alt{text-align:center;margin:18px 0 0;color:var(--mist);font-size:.95rem}
+.form .alt a{color:var(--bone)}
+.thanks{display:none;padding:20px 0}
+.thanks h3{color:var(--bone)}
+@media(max-width:860px){.book .wrap{grid-template-columns:1fr;gap:48px}.book{padding:84px 0}.form{padding:30px 22px}}
+
+/* footer */
+footer{background:var(--black);color:var(--mist);padding:64px 0 110px}
+footer .wrap{display:flex;gap:28px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+footer img{width:90px}
+footer a{color:var(--bone)}
+
+/* sticky book bar on phones */
+.bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:none;transform:translateY(130%);transition:transform .35s ease}
+.bar.show{transform:none}
+.bar .btn{width:100%;box-shadow:0 12px 30px rgba(0,0,0,.35)}
+@media(max-width:760px){.bar{display:block}}
+
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<header class="top" id="top">
+  <a class="brand" href="#"><img class="b" src="img/crest-black.png" alt="The Stables Athletics Club crest"><img class="w" src="img/crest-white.png" alt=""><span>The Stables</span></a>
+  <a class="btn" href="#book">Book a meeting with Tommy</a>
+</header>
+
+<section class="hero dark" id="hero">
+  <div class="stage">
+    <div class="copy">
+      <h1>The doors open <span class="amber">at 6.</span></h1>
+      <p class="sub">Coached classes in a barn in Rillington, at 6am and 6pm. Small groups, real coaching and normal people.</p>
+      <a class="btn" href="#book">Book a meeting with Tommy</a>
+      <p class="where">A few minutes from Malton, North Yorkshire</p>
+    </div>
+    <div class="herocrest"><img src="img/crest-white.png" alt="The Stables Athletics Club crest, established 2026"></div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <div class="intro reveal">
+      <h2>Why you'll love it here</h2>
+      <p>There's nothing else like it for miles around Malton. It's not a big gym where nobody knows your name. It's a small club in a barn, and someone's always got your back.</p>
+    </div>
+    <div class="reasons">
+      <div class="photo a tall reveal"><img src="img/class-overhead-press.jpg" alt="Members pressing dumbbells overhead in a class" ></div>
+      <div class="reason reveal">
+        <h3>You're coached every single time</h3>
+        <p>Tommy runs every class. He shows you each move, watches how you're doing and helps you get it right. You never have to work out what to do on your own.</p>
+      </div>
+      <div class="reason reveal">
+        <h3>Small groups, so you're not lost in a crowd</h3>
+        <p>Classes are small, so you get proper help and everyone learns your name. Most people come for the workout and stay for the people.</p>
+      </div>
+      <div class="reason offset reveal">
+        <h3>Right for beginners, and for the already fit</h3>
+        <p>New to training or coming back after a break? Every move can be made easier, so you start at the right level. Already fit? Tommy will push you further than you'd push yourself, and training next to people who work hard keeps you going.</p>
+      </div>
+      <div class="photo tall offset reveal"><img src="img/class-kettlebell-walk.jpg" alt="Two members carrying kettlebells across the barn" ></div>
+    </div>
+    <div class="cta reveal"><a class="btn" href="#book">Book a meeting with Tommy</a></div>
+  </div>
+</section>
+
+<section class="coach" id="coach">
+  <div class="wrap">
+    <div class="ph reveal" role="img" aria-label="Photo of Tommy coming soon">Photo of Tommy coming soon</div>
+    <div class="reveal">
+      <h2>Meet Tommy</h2>
+      <p>Tommy started The Stables in 2026 and coaches every class himself. He'll get to know you, what you want to change and what's held you back before.</p>
+      <p>Then he'll help you get there, whether that's feeling fitter for the kids, losing a bit of weight or lifting more than you ever have.</p>
+      <div class="cta" style="margin-top:36px"><a class="btn" href="#book">Book a meeting with Tommy</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="six dark" id="times">
+  <div class="wrap">
+    <div class="lead reveal">
+      <h2>Two classes a day. <span class="amber">Both at 6.</span></h2>
+      <p>One before work, one after. Pick the one that fits your day, and swap whenever you like.</p>
+    </div>
+    <div class="grid">
+      <div class="time reveal"><span class="big">6<small>am</small></span><p><b>Done before breakfast.</b> Train first, then get on with work, the school run and everything else, already feeling good.</p></div>
+      <div class="time reveal"><span class="big">6<small>pm</small></span><p><b>Done before tea.</b> Leave work at work. Come in, switch off, and go home with a clear head.</p></div>
+    </div>
+    <div class="strip">
+      <div class="photo reveal"><img src="img/barn-kit-bw.jpg" alt="Inside the barn with a running machine and rowing bike" ></div>
+      <div class="photo reveal"><img src="img/barn-bikes-colour.jpg" alt="Bikes lined up under the warm barn lights" ></div>
+    </div>
+    <div class="cta reveal"><a class="btn" href="#book">Book a meeting with Tommy</a></div>
+  </div>
+</section>
+
+<section class="club" id="club">
+  <div class="wrap">
+    <div class="reveal">
+      <h2>Not a gym. <span class="amber">A club.</span></h2>
+      <p>The Stables opened in 2026, and the first members are still here, wearing the hoodie with pride. Join now and you're one of the people who made it what it is.</p>
+      <ul class="dates">
+        <li><span class="d">11 December</span><div><b>Christmas drinks</b><span>For members, old and new.</span></div></li>
+        <li><span class="d">16 January</span><div><b>Open day</b><span>Anyone can come and have a look around. Bring a friend.</span></div></li>
+      </ul>
+      <div class="cta" style="margin-top:40px"><a class="btn" href="#book">Book a meeting with Tommy</a></div>
+    </div>
+    <div class="clubimg reveal"><img src="img/class-dumbbells.jpg" alt="Members training with dumbbells under the timber roof of the barn"></div>
+  </div>
+</section>
+
+<section class="book" id="book">
+  <div class="wrap">
+    <div class="left reveal">
+      <h2>Come and see the barn</h2>
+      <p>Book a quick meeting with Tommy. He'll show you around, ask what you'd like help with and find the class that suits you. There's no pressure to join.</p>
+      <div class="find">
+        <h3>Find us</h3>
+        <p>The Stables Athletics Club, Rillington, a few minutes' drive from Malton.<br><a href="https://www.google.com/maps/search/?api=1&query=The+Stables+Athletics+Club+Rillington" target="_blank" rel="noopener">Open in Google Maps</a></p>
+        <p>Follow along on <a href="https://www.instagram.com/thestablesathleticsclub/" target="_blank" rel="noopener">Instagram</a>.</p>
+      </div>
+    </div>
+    <div class="form reveal">
+      <form id="bookForm" novalidate>
+        <h3>Book a meeting with Tommy</h3>
+        <p class="hint">Leave your details and Tommy will be in touch to find a time.</p>
+        <label for="f-name">Your name</label>
+        <input id="f-name" name="name" autocomplete="name" required>
+        <label for="f-phone">Phone</label>
+        <input id="f-phone" name="phone" type="tel" autocomplete="tel" required>
+        <label for="f-email">Email</label>
+        <input id="f-email" name="email" type="email" autocomplete="email" required>
+        <label for="f-goal">What would you like help with?</label>
+        <textarea id="f-goal" name="goal" placeholder="For example, getting fitter, losing a bit of weight or getting back into a routine"></textarea>
+        <button class="btn" type="submit">Book a meeting with Tommy</button>
+        <p class="alt">New and keen to get started? <a href="https://www.wodboard.com/locations/1205/signup/1649296a90?purchasable=Plan-16509" target="_blank" rel="noopener">Start with 4 classes</a></p>
+      </form>
+      <div class="thanks" id="thanks"><h3>Thanks, that's with Tommy</h3><p>He'll be in touch soon to find a time that suits you.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img src="img/crest-white.png" alt="The Stables Athletics Club crest">
+    <p>The Stables Athletics Club, Rillington, North Yorkshire<br><a href="https://www.instagram.com/thestablesathleticsclub/" target="_blank" rel="noopener">@thestablesathleticsclub</a></p>
+  </div>
+</footer>
+
+<div class="bar" id="bar"><a class="btn" href="#book">Book a meeting with Tommy</a></div>
+
+<script>
+{
+  const hero=document.getElementById('hero'),top=document.getElementById('top'),bar=document.getElementById('bar'),book=document.getElementById('book');
+  let ticking=false;
+  const onScroll=()=>{
+    ticking=false;
+    const y=scrollY;
+    top.classList.toggle('solid',y>hero.offsetHeight-90);
+    const b=book.getBoundingClientRect();
+    bar.classList.toggle('show',y>innerHeight*.9&&b.top>innerHeight*.6);
+  };
+  addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
+  addEventListener('resize',onScroll);onScroll();
+
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+  // Preview only: the form isn't connected to a booking system yet.
+  const form=document.getElementById('bookForm');
+  form.addEventListener('submit',e=>{
+    e.preventDefault();
+    if(!form.checkValidity()){form.reportValidity();return}
+    form.style.display='none';document.getElementById('thanks').style.display='block';
+  });
+}
+</script>
+<style>/* GymGrow website chat: keep the chat button clear of the phone booking bar */
+@media (max-width:820px){iframe[title="Chat"][style*="width: 76px"]{bottom:calc(92px + env(safe-area-inset-bottom,0px))!important}}</style>
+<style>/* GymGrow website chat: no dark box round the chat button */
+iframe[title="Chat"]{color-scheme:dark!important}</style>
+<script src="https://revenueos.gymgrow.ai/embed.js" data-gymgrow-chat="the-stables-athletics-club" async></script>
+</body>
+</html>
