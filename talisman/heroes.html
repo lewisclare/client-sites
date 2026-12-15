@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Talisman Gym (Tyler): 3 heroes and 5 heading fonts</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Anton&family=Oswald:wght@600&family=Barlow+Condensed:wght@700&family=Big+Shoulders+Display:wght@800&family=Archivo:wght@400;600&display=swap">
+<style>
+body{margin:0;background:#EDEAE3;color:#0B0B0B;font:400 16px/1.5 Archivo,system-ui,sans-serif}
+.wrap{width:min(1500px,100% - 48px);margin:0 auto;padding:40px 0 80px}
+h1{font:600 28px/1.2 Archivo,sans-serif;margin:0 0 8px}
+h2{font:600 22px/1.2 Archivo,sans-serif;margin:56px 0 4px}
+p{margin:0 0 16px;max-width:60em}
+.opt{display:grid;grid-template-columns:auto auto 1fr;gap:24px;align-items:start;margin-top:24px;padding-top:24px;border-top:1px solid rgba(0,0,0,.15)}
+.frame{position:relative;overflow:hidden;border-radius:12px;background:#0B0B0B;box-shadow:0 1px 0 rgba(0,0,0,.1)}
+.frame iframe{border:0;transform-origin:0 0;position:absolute;top:0;left:0}
+.desk{width:576px;height:360px}.desk iframe{width:1440px;height:900px;transform:scale(.4)}
+.phone{width:234px;height:506px}.phone iframe{width:390px;height:844px;transform:scale(.6)}
+.note b{display:block;font-size:20px;margin-bottom:4px}
+.pick{display:inline-block;background:#0B0B0B;color:#F3F1EC;border-radius:6px;padding:2px 8px;font-size:13px;margin-left:8px}
+.fonts{display:grid;grid-template-columns:repeat(auto-fill,minmax(420px,1fr));gap:16px;margin-top:16px}
+.f{background:#0B0B0B;color:#F3F1EC;border-radius:12px;padding:28px}
+.f .h{font-size:64px;line-height:.95}
+.f .b{font-family:Archivo,sans-serif;color:rgba(243,241,236,.72);margin-top:12px;font-size:15px}
+.f small{display:block;margin-top:12px;font-size:12px;color:rgba(243,241,236,.6)}
+@media (max-width:1100px){.opt{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Talisman Gym (Tyler): which hero, which heading font?</h1>
+<p>All three use Talisman's own photo and the real headline. My pick is C (editorial), Tara to confirm. I'm building on C while you decide. Open any one full size: <a href="./?hero=a">A</a>, <a href="./?hero=b">B</a>, <a href="./?hero=c">C</a>.</p>
+
+<div class="opt">
+  <div class="frame desk"><iframe src="./?hero=c" title="Hero C desktop" loading="lazy"></iframe></div>
+  <div class="frame phone"><iframe src="./?hero=c" title="Hero C phone" loading="lazy"></iframe></div>
+  <div class="note"><b>C. Editorial <span class="pick">my pick</span></b>Black page like their gym, the photo stays bright and un-darkened, the words sit on black beside it. Closest to their Instagram look and keeps real members as the light on the page.</div>
+</div>
+<div class="opt">
+  <div class="frame desk"><iframe src="./?hero=b" title="Hero B desktop" loading="lazy"></iframe></div>
+  <div class="frame phone"><iframe src="./?hero=b" title="Hero B phone" loading="lazy"></iframe></div>
+  <div class="note"><b>B. Bold and loud</b>Full-screen photo with huge caps over a dark fade, like E1. Risk: their photos are already dark, so this can tip into "giant caps on a gloomy photo" (lesson 4.4).</div>
+</div>
+<div class="opt">
+  <div class="frame desk"><iframe src="./?hero=a" title="Hero A desktop" loading="lazy"></iframe></div>
+  <div class="frame phone"><iframe src="./?hero=a" title="Hero A phone" loading="lazy"></iframe></div>
+  <div class="note"><b>A. Calm and bright</b>Light chalk page, photo framed, black button. Friendliest for beginners, but the brand is black and white and this reads less like their gym.</div>
+</div>
+
+<h2>Heading font (with Archivo for body text)</h2>
+<p>All are free Google Fonts (SIL Open Font License). Bebas Neue is closest to the caps on their Instagram posts. My pick is Bebas Neue, Tara to confirm.</p>
+<div class="fonts">
+  <div class="f"><div class="h" style="font-family:'Bebas Neue'">Feel like yourself again</div><div class="b">Coached classes in Hertford from 5:45am.</div><small>1. Bebas Neue (matches their Instagram) · my pick</small></div>
+  <div class="f"><div class="h" style="font-family:Anton;font-size:56px">Feel like yourself again</div><div class="b">Coached classes in Hertford from 5:45am.</div><small>2. Anton</small></div>
+  <div class="f"><div class="h" style="font-family:Oswald;font-weight:600;text-transform:uppercase;font-size:54px">Feel like yourself again</div><div class="b">Coached classes in Hertford from 5:45am.</div><small>3. Oswald SemiBold</small></div>
+  <div class="f"><div class="h" style="font-family:'Barlow Condensed';font-weight:700;text-transform:uppercase;font-size:60px">Feel like yourself again</div><div class="b">Coached classes in Hertford from 5:45am.</div><small>4. Barlow Condensed Bold</small></div>
+  <div class="f"><div class="h" style="font-family:'Big Shoulders Display';font-weight:800;text-transform:uppercase;font-size:58px">Feel like yourself again</div><div class="b">Coached classes in Hertford from 5:45am.</div><small>5. Big Shoulders Display</small></div>
+</div>
+</div>
+</body>
+</html>
