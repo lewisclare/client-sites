@@ -89,6 +89,9 @@ a.txt:hover{text-decoration-color:var(--chalk)}
 .hero{min-height:100vh;min-height:100lvh;grid-template-rows:52vh auto;grid-template-rows:52lvh auto}
 .hero .ph{grid-column:1 / -1;grid-row:1;overflow:hidden}
 .hero .ph img{object-position:50% 45%}
+.hero .ph{position:relative}
+.hero .ph::after{content:"";position:absolute;left:0;right:0;top:0;height:120px;background:linear-gradient(rgba(11,11,11,.65),rgba(11,11,11,0))}
+@media (min-width:861px){.hero .ph::after{display:none}}
 .hero .copy{grid-row:2;padding:var(--s5) 0 var(--s7)}
 .hero .copy .lead{margin:var(--s4) 0 var(--s5)}
 .hero .cap{display:none}
