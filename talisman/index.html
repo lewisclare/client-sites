@@ -18,7 +18,7 @@
 <style>
 /* 1. DESIGN SYSTEM (DESIGN.md v1.2). Nothing below uses a value outside these. Phone first. */
 :root{
-  --ink:#0B0B0B; --coal:#151515; --chalk:#F3F1EC; --dim:rgba(243,241,236,.68); --line:rgba(243,241,236,.16); --wallword:rgba(243,241,236,.06);
+  --ink:#0B0B0B; --coal:#151515; --chalk:#F3F1EC; --dim:rgba(243,241,236,.68); --line:rgba(243,241,236,.16); --wallword:rgba(243,241,236,.04);
   --display:"Bebas Neue",Impact,sans-serif; --body:Archivo,system-ui,sans-serif;
   --t-small:.875rem; --t-body:1.0625rem; --t-lead:1.25rem; --t-h3:2.125rem; --t-h2:3.25rem; --t-hero:16vw;
   --s1:4px; --s2:8px; --s3:12px; --s4:16px; --s5:24px; --s6:32px; --s7:40px; --s8:64px; --s9:96px; --s10:160px;
@@ -117,7 +117,7 @@ a.txt:hover{text-decoration-color:var(--chalk)}
 
 /* 2b coach: photo 4:5 cols 1-5, text cols 7-11 */
 .coach-r .ph{aspect-ratio:4/5;overflow:hidden}
-.coach-r .ph img{object-position:50% 25%}
+.coach-r .ph img{object-position:50% 25%;transform:scale(1.08);transform-origin:75% 30%}
 .coach-r .txt-b{margin-top:var(--s6)}
 .coach-r h3,.fit h3,.cheer h3{margin-bottom:var(--s5)}
 blockquote{margin:var(--s6) 0 0;padding:0}
@@ -135,8 +135,9 @@ cite{display:block;font-style:normal;font-size:var(--t-small);color:var(--dim);m
 .cheer .panel{padding-top:var(--s6)}
 @media (min-width:861px){
   .cheer .ph{aspect-ratio:auto;height:85vh;min-height:560px;grid-row:1}
-  .cheer .ph img{object-position:60% 35%}
+  .cheer .ph img{object-position:60% 12%}
   .cheer .panel{grid-column:2 / 7;grid-row:2;margin-top:calc(-1 * var(--s8));background:var(--ink);padding:var(--s7) var(--s7) 0 0;position:relative;z-index:2}
+  .cheer .panel::before{content:"";position:absolute;top:0;bottom:0;right:100%;width:50vw;background:var(--ink)}
 }
 
 /* 2d already fit: text cols 1-4, photo 3:2 cols 6-12 */
@@ -156,7 +157,7 @@ cite{display:block;font-style:normal;font-size:var(--t-small);color:var(--dim);m
 .proof{padding-top:var(--sec)}
 .proof .rating{margin-top:var(--s4)}
 .proof .ph{aspect-ratio:3/2;overflow:hidden;margin-top:var(--blk)}
-.proof .ph img{object-position:35% 40%}
+.proof .ph img{object-position:0% 40%}
 .q-big{margin-top:var(--blk)}
 .q-big p{font-size:var(--t-lead);line-height:1.4}
 .q-small{display:grid;gap:var(--s6);margin-top:var(--s7)}
@@ -176,7 +177,7 @@ cite{display:block;font-style:normal;font-size:var(--t-small);color:var(--dim);m
 .week{padding-top:var(--sec)}
 .times{list-style:none;margin:var(--blk) 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:var(--s6) var(--s5)}
 .times li{border-top:1px solid var(--chalk);padding-top:var(--s4)}
-.times b{display:block;font:400 var(--t-h3)/.95 var(--display)}
+.times b{display:block;font:400 var(--t-h2)/.92 var(--display)}
 .times span{display:block;margin-top:var(--s2)}
 .days{list-style:none;margin:var(--blk) 0 0;padding:0;border-top:1px solid var(--line)}
 .days li{display:grid;gap:var(--s1);padding:var(--s4) 0;border-bottom:1px solid var(--line)}
@@ -193,7 +194,7 @@ cite{display:block;font-style:normal;font-size:var(--t-small);color:var(--dim);m
 
 /* 5 coaches: 1 large + 4 small, wall word cut at left */
 .coaches{padding:var(--sec) 0 0;overflow:hidden}
-.coaches .wallword{left:-9vw;top:calc(var(--sec) - .5em)}
+.coaches .wallword{left:-9vw;top:calc(var(--sec) - .3em)}
 .coaches h2{margin-bottom:var(--blk)}
 .coach .ph{aspect-ratio:4/5;overflow:hidden;background:var(--coal)}
 .coach .ph img{object-position:50% 30%}
@@ -205,7 +206,9 @@ cite{display:block;font-style:normal;font-size:var(--t-small);color:var(--dim);m
 .coming{display:grid;place-items:center;border:1px dashed var(--line);color:var(--dim)}
 @media (min-width:861px){
   .coaches h2{grid-column:2 / 7}
-  .lead-coach{grid-column:2 / 7;grid-row:2}
+  .lead-coach{grid-column:2 / 7;grid-row:2;display:flex;flex-direction:column}
+  .lead-coach .ph{aspect-ratio:auto;flex:1 1 auto;min-height:480px}
+  .lead-coach .ph img{object-position:50% 60%}
   .team{grid-column:8 / 14;grid-row:2;display:grid;grid-template-columns:1fr 1fr;gap:var(--s7) 24px;overflow:visible;margin:0;padding:0}
   .team .coach h3{margin-top:var(--s3)}
 }
@@ -238,7 +241,7 @@ cite{display:block;font-style:normal;font-size:var(--t-small);color:var(--dim);m
 }
 
 footer{padding:var(--s9) 0 120px;overflow:hidden}
-footer .sign{font:600 clamp(5.5rem,22.5vw,20.5rem)/.8 var(--body);letter-spacing:-.02em;color:var(--chalk);white-space:nowrap;margin:0 0 var(--s7) -.04em}
+footer .sign{font:600 clamp(5.5rem,24vw,21.5rem)/.8 var(--body);letter-spacing:-.02em;color:var(--chalk);white-space:nowrap;margin:0 0 var(--s7) -.04em}
 footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--s4);border-top:1px solid var(--line);padding-top:var(--s5)}
 @media (min-width:861px){footer{padding-bottom:var(--s8)}}
 </style>
