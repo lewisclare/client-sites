@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en-GB" class="h-c">
+<html lang="en-GB">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -7,414 +7,416 @@
 <meta name="theme-color" content="#0B0B0B">
 <title>Talisman Gym | Coached classes in Hertford</title>
 <meta name="description" content="Coached CrossFit, strength and HYROX classes at Dicker Mill, Hertford, from 5:45am. Book a meeting with a coach.">
-<script>(function(){var h=(new URLSearchParams(location.search).get('hero')||'c').toLowerCase();if(!/^[abc]$/.test(h))h='c';document.documentElement.className='h-'+h;})();</script>
+<meta property="og:title" content="Talisman Gym, Hertford">
+<meta property="og:description" content="Coached classes from 5:45am. Book a meeting with a coach.">
+<meta property="og:image" content="https://images.squarespace-cdn.com/content/v1/654d3c5492a21a6d668f3c6c/c801a461-6549-407b-8416-6f1cb62212b5/IMGL0897-min.jpg?format=1500w">
+<meta property="og:type" content="website">
+<link rel="icon" href="https://images.squarespace-cdn.com/content/v1/654d3c5492a21a6d668f3c6c/69ab9ef7-351c-4bc4-af69-e7b95d8214df/favicon.ico">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Archivo:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Archivo:wght@400;600&display=swap">
 <style>
-/* Design system: see DESIGN.md. Nothing below uses a value outside these. */
+/* 1. DESIGN SYSTEM (DESIGN.md v1.2). Nothing below uses a value outside these. Phone first. */
 :root{
-  --ink:#0B0B0B; --coal:#151515; --chalk:#F3F1EC; --dim:rgba(243,241,236,.72); --line:rgba(243,241,236,.14);
-  --btn:#F3F1EC; --btn-ink:#0B0B0B;
+  --ink:#0B0B0B; --coal:#151515; --chalk:#F3F1EC; --dim:rgba(243,241,236,.68); --line:rgba(243,241,236,.16); --wallword:rgba(243,241,236,.06);
   --display:"Bebas Neue",Impact,sans-serif; --body:Archivo,system-ui,sans-serif;
-  --r:12px;
-  --s1:8px; --s2:12px; --s3:16px; --s4:24px; --s5:32px; --s6:48px; --s7:64px; --s8:96px; --s9:128px; --s10:160px;
+  --t-small:.875rem; --t-body:1.0625rem; --t-lead:1.25rem; --t-h3:2.125rem; --t-h2:3.25rem; --t-hero:16vw;
+  --s1:4px; --s2:8px; --s3:12px; --s4:16px; --s5:24px; --s6:32px; --s7:40px; --s8:64px; --s9:96px; --s10:160px;
+  --sec:var(--s9); --blk:var(--s7);
+  --r-btn:6px; --r-img:0;
+  --photo:contrast(1.06) saturate(.85);
   --ease:cubic-bezier(.2,.7,.2,1);
+}
+@media (min-width:861px){
+  :root{--t-body:1.125rem; --t-lead:1.5rem; --t-h3:2.5rem; --t-h2:clamp(3.5rem,6.2vw,5.75rem); --t-hero:clamp(5rem,9.6vw,9.25rem); --sec:var(--s10); --blk:var(--s8)}
 }
 *{box-sizing:border-box}
 html{background:var(--ink);scroll-behavior:smooth}
-body{margin:0;background:var(--ink);color:var(--chalk);font:400 1.0625rem/1.6 var(--body);-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--ink);color:var(--chalk);font:400 var(--t-body)/1.6 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img{display:block;max-width:100%}
+.ph{background:var(--coal)}
+.ph img{width:100%;height:100%;object-fit:cover;filter:var(--photo);border-radius:var(--r-img)}
 a{color:inherit}
-h1,h2,h3{font-family:var(--display);font-weight:400;line-height:.92;margin:0;letter-spacing:.005em;text-wrap:balance}
-h2{font-size:clamp(3rem,6.4vw,6rem)}
-h3{font-size:clamp(2rem,3vw,2.6rem)}
-p{margin:0 0 var(--s3)}
-.wrap{width:min(1200px,100% - 48px);margin:0 auto}
+h1,h2,h3{font-family:var(--display);font-weight:400;margin:0;letter-spacing:.005em;text-wrap:balance}
+h1{font-size:var(--t-hero);line-height:.9}
+h2{font-size:var(--t-h2);line-height:.92}
+h3{font-size:var(--t-h3);line-height:.95}
+p{margin:0;max-width:34em;text-wrap:pretty}
+p + p{margin-top:var(--s4)}
 .dim{color:var(--dim)}
-.measure{max-width:34em}
+.lead{font-size:var(--t-lead);line-height:1.4}
+.small{font-size:var(--t-small);line-height:1.5}
+.ask{display:inline-block;font-size:var(--t-small);color:var(--ink);background:#E9E4D8;padding:2px 8px;border-radius:var(--r-btn)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--s2);background:var(--btn);color:var(--btn-ink);font:600 1.0625rem/1 var(--body);padding:20px 28px;border-radius:var(--r);text-decoration:none;transition:transform .3s var(--ease),background-color .3s var(--ease)}
+/* the grid: phone = 20px margins, one column. Desktop = 12 columns, 1280 max, 24 gutter. */
+.g{display:grid;grid-template-columns:20px minmax(0,1fr) 20px}
+.g > *{grid-column:2 / 3}
+.g > .full{grid-column:1 / -1}
+@media (min-width:861px){
+  .g{grid-template-columns:[full-start] minmax(16px,1fr) repeat(12,min(84.67px,calc((100% - 344px)/12))) minmax(16px,1fr) [full-end];column-gap:24px}
+  .g > *{grid-column:2 / 14}
+  .g > .full{grid-column:1 / -1}
+}
+section{position:relative}
+
+/* 2. GLOBAL PIECES */
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--chalk);color:var(--ink);font:600 var(--t-body)/1 var(--body);padding:20px 28px;border-radius:var(--r-btn);text-decoration:none;transition:transform .3s var(--ease),background-color .3s var(--ease)}
 .btn:hover{transform:translateY(-2px);background:#FFFFFF}
-.btn:focus-visible{outline:2px solid var(--chalk);outline-offset:4px}
-.cta{margin-top:var(--s6)}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--chalk);outline-offset:4px;border-radius:2px}
+.btn:focus-visible{outline:2px solid var(--chalk);outline-offset:4px;border-radius:var(--r-btn)}
+.go{margin-top:var(--s7)}
+a.txt{text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px;transition:text-decoration-color .3s var(--ease)}
+a.txt:hover{text-decoration-color:var(--chalk)}
 
-/* nav */
-.nav{position:absolute;inset:0 0 auto;z-index:20}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:88px}
-.nav .logo img{height:52px;width:52px}
-.nav .btn{padding:14px 20px;font-size:.9375rem}
-@media (max-width:640px){.nav .btn{display:none}.nav .logo img{height:44px;width:44px}}
+.nav{position:absolute;top:0;left:0;right:0;z-index:20}
+.nav .in{display:flex;align-items:center;justify-content:space-between;height:80px}
+.nav .logo img{width:44px;height:44px}
+.nav .btn{display:none}
+@media (min-width:861px){.nav .in{height:88px}.nav .logo img{width:52px;height:52px}.nav .btn{display:inline-flex;padding:14px 20px;font-size:var(--t-small)}}
 
-/* hero shared */
-.hero{position:relative;min-height:100vh;min-height:100lvh;display:none}
-.h-a .hero-a,.h-b .hero-b,.h-c .hero-c{display:flex}
-.hero h1{font-size:clamp(4.25rem,9vw,8.5rem)}
-.hero .lede{font-size:clamp(1.0625rem,1.4vw,1.25rem);max-width:30em;margin:var(--s4) 0 var(--s5)}
-.hero .cap{font-size:.8125rem;color:var(--dim);letter-spacing:.02em}
+.sticky{position:fixed;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:30;box-shadow:0 8px 24px rgba(0,0,0,.45);transition:transform .3s var(--ease),opacity .3s var(--ease)}
+.sticky.hide{transform:translateY(140%);opacity:0}
+@media (min-width:861px){.sticky{display:none}}
+
+/* the visual device: the wall letters */
+.wallword{position:absolute;z-index:0;font:600 clamp(9rem,36vw,34rem)/.8 var(--body);letter-spacing:-.02em;color:var(--wallword);white-space:nowrap;pointer-events:none;user-select:none}
+.above{position:relative;z-index:1}
+
+/* 3. SECTIONS */
+
+/* hero C: text cols 1-5 bottom, photo bleeds right from col 6 */
+.hero{min-height:100vh;min-height:100lvh;grid-template-rows:52vh auto;grid-template-rows:52lvh auto}
+.hero .ph{grid-column:1 / -1;grid-row:1;overflow:hidden}
+.hero .ph img{object-position:50% 45%}
+.hero .copy{grid-row:2;padding:var(--s5) 0 var(--s9)}
+.hero .copy .lead{margin:var(--s4) 0 var(--s5)}
+.hero .cap{display:none}
 .lights{animation:lights 1.4s var(--ease) both}
 .rise{animation:rise .7s var(--ease) .3s both}
-@keyframes lights{from{filter:brightness(.3);transform:scale(1.04)}to{filter:brightness(1);transform:scale(1)}}
+@keyframes lights{from{filter:brightness(.3) contrast(1.06) saturate(.85);transform:scale(1.04)}to{filter:brightness(1) contrast(1.06) saturate(.85);transform:scale(1)}}
 @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.lights,.rise{animation:none}}
-
-/* A: calm and bright */
-.hero-a{background:var(--chalk);color:var(--ink);align-items:stretch;padding:96px var(--s4) var(--s4)}
-.hero-a .in{display:grid;grid-template-columns:1fr 1.1fr;gap:var(--s6);width:min(1200px,100%);margin:0 auto;align-items:center}
-.hero-a .ph{border-radius:var(--r);overflow:hidden;height:100%;min-height:60vh}
-.hero-a .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
-.hero-a .btn{background:var(--ink);color:var(--chalk)}
-.hero-a .cap{color:rgba(11,11,11,.62)}
-.h-a .nav .btn{background:var(--ink);color:var(--chalk)}
-.h-a .nav .logo img{filter:invert(1)}
-@media (max-width:860px){
-  .hero-a{padding:88px var(--s4) var(--s4)}
-  .hero-a .in{grid-template-columns:1fr;gap:var(--s4);align-content:start}
-  .hero-a .ph{order:-1;min-height:0;height:42vh;height:42lvh}
-  .hero-a h1{font-size:17vw}
-  .hero-a .lede{margin:var(--s3) 0 var(--s4)}
+@media (min-width:861px){
+  .hero{grid-template-rows:1fr}
+  .hero .ph{grid-column:7 / -1;grid-row:1;height:100vh;height:100lvh}
+  .hero .copy{grid-column:2 / 7;grid-row:1;align-self:end;padding:0 0 var(--s8)}
+  .hero .copy .lead{margin:var(--s5) 0 var(--s7);max-width:20em}
+  .hero .cap{display:block;margin-top:var(--s6)}
 }
 
-/* B: bold and loud */
-.hero-b{align-items:flex-end;overflow:hidden}
-.hero-b .bg{position:absolute;inset:0}
-.hero-b .bg img{width:100%;height:100%;object-fit:cover;object-position:50% 35%}
-.hero-b::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(11,11,11,.92) 0%,rgba(11,11,11,.55) 38%,rgba(11,11,11,0) 64%)}
-.hero-b .copy{position:relative;z-index:2;padding-bottom:var(--s7)}
-.hero-b h1{font-size:clamp(5rem,13vw,12rem)}
-@media (max-width:640px){.hero-b h1{font-size:23vw}.hero-b .copy{padding-bottom:var(--s6)}}
-
-/* C: editorial (my pick) */
-.hero-c{display:none;align-items:stretch}
-.h-c .hero-c{display:grid;grid-template-columns:.9fr 1.1fr}
-.hero-c .copy{display:flex;flex-direction:column;justify-content:flex-end;padding:120px var(--s6) var(--s7) max(24px,calc((100vw - 1200px)/2))}
-.hero-c .ph{position:relative;overflow:hidden;margin:var(--s3) var(--s3) var(--s3) 0;border-radius:var(--r)}
-.hero-c .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
-.hero-c .cap{margin-top:var(--s5)}
-@media (max-width:860px){
-  .h-c .hero-c{grid-template-columns:1fr;grid-template-rows:minmax(42vh,1fr) auto}
-  .hero-c .ph{margin:var(--s2) var(--s2) 0;order:-1}
-  .hero-c .copy{padding:var(--s5) var(--s4) var(--s5);justify-content:flex-start}
-  .hero-c h1{font-size:16vw}
-  .hero-c .lede{margin:var(--s3) 0 var(--s4)}
-  .hero-c .cap{display:none}
+/* 2a intro: type only, wall word cut at right */
+.intro{padding:var(--sec) 0 calc(var(--blk) + 30vw);overflow:hidden}
+.intro .wallword{right:-6vw;bottom:-.18em}
+.intro .body{margin-top:var(--s5)}
+@media (min-width:861px){
+  .intro{padding-bottom:var(--s10)}
+  .intro h2{grid-column:2 / 9}
+  .intro .body{grid-column:10 / 14;align-self:end;margin:0}
 }
 
-/* reasons */
-.reasons{padding:var(--s10) 0 var(--s8)}
-.reasons > .wrap > h2{max-width:11ch;margin-bottom:var(--s8)}
-.row{display:grid;grid-template-columns:1.25fr .75fr;gap:var(--s7);align-items:end;margin-bottom:var(--s9)}
-.row.flip{grid-template-columns:.75fr 1.25fr}
-.row.flip .ph{order:2}
-.row .ph{border-radius:var(--r);overflow:hidden;aspect-ratio:3/2;background:var(--coal)}
-.row .ph img{width:100%;height:100%;object-fit:cover}
-.row h3{margin-bottom:var(--s3)}
-.row blockquote{margin:var(--s4) 0 0;padding:0;font-size:1.125rem}
-.row blockquote cite{display:block;font-style:normal;font-size:.875rem;color:var(--dim);margin-top:var(--s1)}
-.band{background:var(--coal);padding:var(--s6) 0}
-.band .wrap{display:grid;grid-template-columns:auto 1fr;gap:var(--s7);align-items:center}
-.band h3{font-size:clamp(2.4rem,4vw,3.6rem)}
-.times{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s6);margin:0;padding:0;list-style:none}
-.times b{display:block;font-family:var(--display);font-weight:400;font-size:2rem;line-height:1}
-.times span{font-size:.9375rem;color:var(--dim)}
-.tight{margin-bottom:0}
-@media (max-width:860px){
-  .reasons{padding:var(--s8) 0 var(--s7)}
-  .reasons > .wrap > h2{margin-bottom:var(--s6)}
-  .row,.row.flip{grid-template-columns:1fr;gap:var(--s4);margin-bottom:var(--s8)}
-  .row.flip .ph{order:0}
-  .band .wrap{grid-template-columns:1fr;gap:var(--s4)}
+/* 2b coach: photo 4:5 cols 1-5, text cols 7-11 */
+.coach-r .ph{aspect-ratio:4/5;overflow:hidden}
+.coach-r .ph img{object-position:50% 25%}
+.coach-r .txt-b{margin-top:var(--s6)}
+.coach-r h3,.fit h3,.cheer h3{margin-bottom:var(--s5)}
+blockquote{margin:var(--s6) 0 0;padding:0}
+blockquote p{font-size:var(--t-lead);line-height:1.4;color:var(--chalk)}
+cite{display:block;font-style:normal;font-size:var(--t-small);color:var(--dim);margin-top:var(--s3)}
+@media (min-width:861px){
+  .coach-r .ph{grid-column:2 / 7;grid-row:1}
+  .coach-r .txt-b{grid-column:8 / 13;grid-row:1;align-self:center;margin:0}
 }
 
-/* proof */
-.proof{position:relative}
-.proof .wall{position:relative;height:88vh;min-height:520px;overflow:hidden}
-.proof .wall img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
-.proof .wall::after{content:"";position:absolute;inset:auto 0 0;height:50%;background:linear-gradient(0deg,rgba(11,11,11,.9),rgba(11,11,11,0))}
-.proof .over{position:absolute;left:0;right:0;bottom:var(--s7);z-index:2}
-.proof .over h2{max-width:12ch}
-.proof .over p{margin-top:var(--s3)}
-.quotes{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:var(--s5);padding:var(--s8) 0 var(--s9)}
-.quote{border-top:1px solid var(--line);padding-top:var(--s4)}
-.quote:first-child p{font-size:1.5rem;line-height:1.35}
-.quote p{font-size:1.125rem}
-.quote .who{display:flex;gap:var(--s2);align-items:center;font-size:.875rem;color:var(--dim)}
-.quote .face{width:44px;height:44px;border-radius:var(--r);background:var(--coal);border:1px dashed var(--line);display:grid;place-items:center;font-size:.625rem;text-align:center;line-height:1.1}
-@media (max-width:860px){.quotes{grid-template-columns:1fr;gap:var(--s5);padding:var(--s7) 0 var(--s8)}.proof .wall{height:70vh}}
-
-/* week */
-.week{padding:var(--s9) 0;border-top:1px solid var(--line)}
-.week .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:var(--s7)}
-.days{margin:0;padding:0;list-style:none}
-.days li{display:grid;grid-template-columns:9em 1fr;gap:var(--s4);padding:var(--s3) 0;border-bottom:1px solid var(--line)}
-.days li b{font-weight:600}
-.ask{display:inline-block;font-size:.875rem;color:var(--btn-ink);background:#E9E4D8;padding:2px 8px;border-radius:4px}
-@media (max-width:860px){.week{padding:var(--s8) 0}.week .wrap{grid-template-columns:1fr;gap:var(--s5)}.days li{grid-template-columns:1fr;gap:4px}}
-
-/* coaches */
-.coaches{padding:var(--s9) 0 var(--s8);background:var(--coal)}
-.coaches h2{margin-bottom:var(--s6)}
-.team{display:grid;grid-template-columns:repeat(5,1fr);gap:var(--s3)}
-.coach .ph{aspect-ratio:4/5;border-radius:var(--r);overflow:hidden;background:var(--ink)}
-.coach .ph img{width:100%;height:100%;object-fit:cover}
-.coach .ph.coming{display:grid;place-items:center;border:1px dashed var(--line);color:var(--dim);font-size:.875rem}
-.coach h3{font-size:2rem;margin:var(--s3) 0 var(--s1)}
-.coach p{font-size:.9375rem;color:var(--dim)}
-@media (max-width:960px){
-  .team{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:var(--s3);margin-right:-24px;padding-right:24px;scrollbar-width:none}
-  .team::-webkit-scrollbar{display:none}
-  .coach{flex:0 0 72%;scroll-snap-align:start}
+/* 2c cheer: the full-bleed moment, panel overlaps the photo bottom */
+.cheer{margin-top:var(--sec)}
+.cheer .ph{aspect-ratio:4/5;overflow:hidden}
+.cheer .ph img{object-position:70% 40%}
+.cheer .panel{padding-top:var(--s6)}
+@media (min-width:861px){
+  .cheer .ph{aspect-ratio:auto;height:85vh;min-height:560px;grid-row:1}
+  .cheer .ph img{object-position:60% 35%}
+  .cheer .panel{grid-column:2 / 7;grid-row:2;margin-top:calc(-1 * var(--s8));background:var(--ink);padding:var(--s7) var(--s7) 0 0;position:relative;z-index:2}
 }
 
-/* questions */
-.faq{padding:var(--s8) 0}
-.faq .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:var(--s7)}
-.faq details{border-bottom:1px solid var(--line);padding:var(--s4) 0}
-.faq summary{cursor:pointer;font-weight:600;font-size:1.125rem;list-style:none;display:flex;justify-content:space-between;gap:var(--s3)}
+/* 2d already fit: text cols 1-4, photo 3:2 cols 6-12 */
+.fit{padding-top:var(--sec)}
+.fit .ph{aspect-ratio:3/2;overflow:hidden;margin:var(--s6) 0}
+.fit .ph img{object-position:50% 60%}
+.ways{list-style:none;margin:var(--s6) 0 0;padding:0;border-top:1px solid var(--line)}
+.ways li{display:flex;justify-content:space-between;gap:var(--s4);padding:var(--s3) 0;border-bottom:1px solid var(--line)}
+.ways b{font-weight:600}
+.ways span{color:var(--dim);text-align:right}
+@media (min-width:861px){
+  .fit .txt-b{grid-column:2 / 6;grid-row:1}
+  .fit .ph{grid-column:7 / 14;grid-row:1;margin:0;align-self:start}
+}
+
+/* 3 proof: one big quote + photo + two small quotes */
+.proof{padding-top:var(--sec)}
+.proof .rating{margin-top:var(--s4)}
+.proof .ph{aspect-ratio:3/2;overflow:hidden;margin-top:var(--blk)}
+.proof .ph img{object-position:35% 40%}
+.q-big{margin-top:var(--blk)}
+.q-big p{font-size:var(--t-lead);line-height:1.4}
+.q-small{display:grid;gap:var(--s6);margin-top:var(--s7)}
+.q-small blockquote{margin:0;padding-top:var(--s4);border-top:1px solid var(--line)}
+.q-small blockquote p{font-size:var(--t-body);line-height:1.6}
+.photo-note{margin-top:var(--s2)}
+@media (min-width:861px){
+  .proof h2{grid-column:2 / 10;grid-row:1}
+  .proof .rating{grid-column:2 / 10;grid-row:2}
+  .proof .q-big{grid-column:2 / 9;grid-row:3}
+  .proof .q-small{grid-column:2 / 9;grid-row:4;grid-template-columns:1fr 1fr;column-gap:24px}
+  .proof .ph{grid-column:10 / 14;grid-row:3 / 6;aspect-ratio:4/5;margin-top:var(--blk);align-self:start}
+  .proof .go{grid-column:2 / 9;grid-row:5}
+}
+
+/* 4 week: times on a row of floor lines */
+.week{padding-top:var(--sec)}
+.times{list-style:none;margin:var(--blk) 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:var(--s6) var(--s5)}
+.times li{border-top:1px solid var(--chalk);padding-top:var(--s4)}
+.times b{display:block;font:400 var(--t-h3)/.95 var(--display)}
+.times span{display:block;margin-top:var(--s2)}
+.days{list-style:none;margin:var(--blk) 0 0;padding:0;border-top:1px solid var(--line)}
+.days li{display:grid;gap:var(--s1);padding:var(--s4) 0;border-bottom:1px solid var(--line)}
+.days b{font-weight:600}
+.week .side{margin-top:var(--s6)}
+@media (min-width:861px){
+  .week h2{grid-column:2 / 8}
+  .times{grid-column:2 / 14;grid-template-columns:repeat(4,1fr);column-gap:24px}
+  .week .side{grid-column:2 / 6;margin-top:var(--blk)}
+  .days{grid-column:7 / 14;grid-row:3;margin-top:var(--blk)}
+  .days li{grid-template-columns:12em 1fr;gap:var(--s5)}
+  .week .side{grid-row:3}
+}
+
+/* 5 coaches: 1 large + 4 small, wall word cut at left */
+.coaches{padding:var(--sec) 0 0;overflow:hidden}
+.coaches .wallword{left:-9vw;top:calc(var(--sec) - .5em)}
+.coaches h2{margin-bottom:var(--blk)}
+.coach .ph{aspect-ratio:4/5;overflow:hidden;background:var(--coal)}
+.coach .ph img{object-position:50% 30%}
+.coach h3{margin:var(--s4) 0 var(--s2)}
+.lead-coach p{max-width:30em}
+.team{display:flex;gap:var(--s4);overflow-x:auto;scroll-snap-type:x mandatory;margin-top:var(--blk);margin-right:-20px;padding-right:20px;scrollbar-width:none}
+.team::-webkit-scrollbar{display:none}
+.team .coach{flex:0 0 68%;scroll-snap-align:start}
+.coming{display:grid;place-items:center;border:1px dashed var(--line);color:var(--dim)}
+@media (min-width:861px){
+  .coaches h2{grid-column:2 / 7}
+  .lead-coach{grid-column:2 / 7;grid-row:2}
+  .team{grid-column:8 / 14;grid-row:2;display:grid;grid-template-columns:1fr 1fr;gap:var(--s7) 24px;overflow:visible;margin:0;padding:0}
+  .team .coach h3{margin-top:var(--s3)}
+}
+
+/* 6 before you book */
+.faq{padding-top:var(--sec)}
+.faq .qs{margin-top:var(--s6);border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line);padding:var(--s5) 0}
+.faq summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:var(--s4)}
+.faq summary::-webkit-details-marker{display:none}
 .faq summary::after{content:"+";font-weight:400;transition:transform .3s var(--ease)}
 .faq details[open] summary::after{transform:rotate(45deg)}
-.faq details p{margin:var(--s2) 0 0;color:var(--dim)}
-@media (max-width:860px){.faq .wrap{grid-template-columns:1fr;gap:var(--s4)}}
+.faq details p{margin-top:var(--s3)}
+@media (min-width:861px){
+  .faq h2{grid-column:2 / 6}
+  .faq .qs{grid-column:7 / 14;margin-top:0}
+}
 
-/* book */
-.book{padding:var(--s10) 0 var(--s8);border-top:1px solid var(--line)}
-.book .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:var(--s7);align-items:start}
-.book h2{font-size:clamp(3.6rem,8vw,7.5rem)}
-.book .form{border-radius:var(--r);min-height:520px}
-.book .form [data-gymgrow-form]{overflow:hidden;border-radius:var(--r)}
-.visit{margin-top:var(--s6);font-size:.9375rem;color:var(--dim)}
-.visit b{color:var(--chalk);font-weight:600}
-@media (max-width:860px){.book{padding:var(--s8) 0 var(--s7)}.book .wrap{grid-template-columns:1fr;gap:var(--s5)}}
+/* 7 book */
+.book{padding:var(--sec) 0 var(--blk)}
+.book .line{margin-top:var(--s5)}
+.visit{margin-top:var(--s7)}
+.visit p{margin:0}
+.visit p + p{margin-top:var(--s4)}
+.visit b{font-weight:600;color:var(--chalk)}
+.form{margin-top:var(--s7);min-height:520px;border-radius:var(--r-btn);overflow:hidden}
+@media (min-width:861px){
+  .book .left{grid-column:2 / 7}
+  .form{grid-column:8 / 14;margin:0}
+}
 
-footer{padding:var(--s6) 0 120px;border-top:1px solid var(--line);font-size:.875rem;color:var(--dim)}
-footer .wrap{display:flex;justify-content:space-between;gap:var(--s4);flex-wrap:wrap;align-items:center}
-footer img{width:40px;height:40px}
-
-/* sticky phone button */
-.sticky{position:fixed;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:30;display:none;box-shadow:0 8px 24px rgba(0,0,0,.45);transition:transform .3s var(--ease),opacity .3s var(--ease)}
-.sticky.hide{transform:translateY(140%);opacity:0}
-@media (max-width:860px){.sticky{display:flex}}
+footer{padding:var(--s9) 0 120px;overflow:hidden}
+footer .sign{font:600 clamp(5.5rem,22.5vw,20.5rem)/.8 var(--body);letter-spacing:-.02em;color:var(--chalk);white-space:nowrap;margin:0 0 var(--s7) -.04em}
+footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--s4);border-top:1px solid var(--line);padding-top:var(--s5)}
+@media (min-width:861px){footer{padding-bottom:var(--s8)}}
 </style>
 </head>
 <body>
 
 <header class="nav">
-  <div class="wrap">
-    <a class="logo" href="#top" aria-label="Talisman Gym home"><img src="https://images.squarespace-cdn.com/content/v1/654d3c5492a21a6d668f3c6c/9b3ec8bf-246c-4b99-ab80-e2f9b871faf6/Talisman+Gym+Logo.png?format=300w" alt="Talisman Gym logo" width="52" height="52"></a>
+  <div class="g"><div class="in">
+    <a class="logo" href="#top" aria-label="Talisman Gym, back to the top"><img src="https://images.squarespace-cdn.com/content/v1/654d3c5492a21a6d668f3c6c/9b3ec8bf-246c-4b99-ab80-e2f9b871faf6/Talisman+Gym+Logo.png?format=300w" alt="Talisman Gym" width="52" height="52"></a>
     <a class="btn" href="#book">Book a meeting with a coach</a>
-  </div>
+  </div></div>
 </header>
 
 <main id="top">
 
-<!-- HERO A: calm and bright -->
-<section class="hero hero-a" aria-label="Welcome">
-  <div class="in">
-    <div class="copy rise">
-      <h1>Feel like yourself again</h1>
-      <p class="lede">Coached classes at Talisman Gym in Hertford from 5:45am. A coach runs every session, and the people next to you cheer you on.</p>
-      <a class="btn" href="#book">Book a meeting with a coach</a>
-    </div>
-    <div class="ph"><img class="lights" src="https://images.squarespace-cdn.com/content/v1/654d3c5492a21a6d668f3c6c/c801a461-6549-407b-8416-6f1cb62212b5/IMGL0897-min.jpg?format=1500w" alt="Talisman members together in the gym under the talisman wall" loading="lazy"></div>
-  </div>
-</section>
-
-<!-- HERO B: bold and loud -->
-<section class="hero hero-b" aria-label="Welcome">
-  <div class="bg"><img class="lights" src="https://images.squarespace-cdn.com/content/v1/654d3c5492a21a6d668f3c6c/c801a461-6549-407b-8416-6f1cb62212b5/IMGL0897-min.jpg?format=2500w" alt="Talisman members together in the gym under the talisman wall" loading="lazy"></div>
-  <div class="wrap copy rise">
-    <h1>Feel like yourself again</h1>
-    <p class="lede">Coached classes at Talisman Gym in Hertford from 5:45am. A coach runs every session, and the people next to you cheer you on.</p>
-    <a class="btn" href="#book">Book a meeting with a coach</a>
-  </div>
-</section>
-
-<!-- HERO C: editorial (my pick, Tara to confirm) -->
-<section class="hero hero-c" aria-label="Welcome">
+<!-- 1. Hero (C, editorial) -->
+<section class="hero g" aria-label="Welcome">
+  <div class="ph"><img class="lights" src="https://images.squarespace-cdn.com/content/v1/654d3c5492a21a6d668f3c6c/c801a461-6549-407b-8416-6f1cb62212b5/IMGL0897-min.jpg?format=2500w" alt="About a hundred Talisman members together in the gym under the giant talisman letters on the wall" fetchpriority="high"></div>
   <div class="copy rise">
     <h1>Feel like yourself again</h1>
-    <p class="lede">Coached classes at Talisman Gym in Hertford from 5:45am. A coach runs every session, and the people next to you cheer you on.</p>
-    <div><a class="btn" href="#book">Book a meeting with a coach</a></div>
-    <p class="cap">Talisman Gym, Dicker Mill, Hertford. Open since 2016.</p>
+    <p class="lead dim">Coached classes at Talisman Gym in Hertford from 5:45am. A coach runs every session, and the people next to you cheer you on.</p>
+    <a class="btn" href="#book">Book a meeting with a coach</a>
+    <p class="cap small dim">Talisman Gym, Dicker Mill, Hertford. Open since 2016.</p>
   </div>
-  <div class="ph"><img class="lights" src="https://images.squarespace-cdn.com/content/v1/654d3c5492a21a6d668f3c6c/c801a461-6549-407b-8416-6f1cb62212b5/IMGL0897-min.jpg?format=2500w" alt="Talisman members together in the gym under the talisman wall" fetchpriority="high"></div>
 </section>
 
-<!-- 2. Reasons to join -->
-<section class="reasons" id="why">
-  <div class="wrap">
-    <h2>You get your old self back here</h2>
+<!-- 2a. Reasons intro -->
+<section class="intro g" id="why">
+  <div class="wallword full" aria-hidden="true">talisman</div>
+  <h2 class="above">You get your old self back here</h2>
+  <p class="body dim above">Three things do it: a coach who knows you, people who notice when you're missing, and training that keeps moving you forward.</p>
+</section>
 
-    <div class="row">
-      <div class="ph"><img src="https://images.squarespace-cdn.com/content/v1/654d3c5492a21a6d668f3c6c/5861c4b6-10e7-49ad-a58f-a2f593e658c5/IMGL9505.jpg?format=1500w" alt="A Talisman coach watching a member squat" loading="lazy"></div>
-      <div>
-        <h3>A coach who knows what you can do today</h3>
-        <p class="dim measure">Every session has a coach in it. They learn your goals, what you're good at and what you find hard, then change the workout to fit you on the day.</p>
-        <blockquote>"Regardless of your ability, we don't avoid; we adapt."<cite>From coach Dan McCarthy's profile</cite></blockquote>
-      </div>
-    </div>
+<!-- 2b. Reason 1: coach -->
+<section class="coach-r g">
+  <div class="ph"><img src="https://images.squarespace-cdn.com/content/v1/654d3c5492a21a6d668f3c6c/a61e345b-7ab9-4656-85ac-9fa17df8ded0/IMGL0104-2.jpg?format=1500w" alt="A Talisman coach standing behind a member on the rowing machine, watching his stroke" loading="lazy"></div>
+  <div class="txt-b">
+    <h3>A coach who knows what you can do today</h3>
+    <p class="dim">Every session has a coach in it. They learn your goals, what you're good at and what you find hard, then change the workout to fit you on the day.</p>
+    <blockquote><p>"Regardless of your ability, we don't avoid; we adapt."</p><cite>Coach Dan McCarthy, from his profile</cite></blockquote>
   </div>
+</section>
 
-  <div class="band">
-    <div class="wrap">
-      <h3>It fits round your work</h3>
-      <ul class="times">
-        <li><b>5:45am</b><span>first class on weekdays</span></li>
-        <li><b>12:15pm</b><span>lunchtime class</span></li>
-        <li><b>8:30pm</b><span>last class finishes</span></li>
-        <li><b>Saturday</b><span>team workouts until 11am</span></li>
-      </ul>
-    </div>
+<!-- 2c. Reason 2: cheer (full-bleed moment) -->
+<section class="cheer g">
+  <div class="ph full"><img src="https://images.squarespace-cdn.com/content/v1/654d3c5492a21a6d668f3c6c/6c5d7f1f-57a0-4f66-aa3d-e9d71741131e/IMG_6874_For+Web_Talisman+Wars+June24.jpg?format=2500w" alt="A member pressing a dumbbell overhead at Talisman Wars while members watch from behind the barrier" loading="lazy"></div>
+  <div class="panel">
+    <h3>People who cheer for you</h3>
+    <p class="dim">You'll train next to people who encourage you and celebrate your wins with you. If you want a challenge, our own Talisman Wars competition has an Everyday level for people doing their first one.</p>
   </div>
+</section>
 
-  <div class="wrap" style="padding-top:var(--s9)">
-    <div class="row flip">
-      <div class="ph"><img src="https://images.squarespace-cdn.com/content/v1/654d3c5492a21a6d668f3c6c/1e01ee81-9069-4218-a8fa-3e94f3667b71/IMGL0499-2.jpg?format=1500w" alt="A Talisman member smiling as she lifts a barbell overhead" loading="lazy"></div>
-      <div>
-        <h3>People who cheer for you</h3>
-        <p class="dim measure">You'll train next to people who encourage you and celebrate your wins with you. If you want a challenge, our own Talisman Wars competition has an Everyday level for people doing their first one.</p>
-      </div>
-    </div>
-
-    <div class="row tight">
-      <div class="ph"><img src="https://images.squarespace-cdn.com/content/v1/654d3c5492a21a6d668f3c6c/3bc65a84-54b4-4030-b49d-adc890fb23c8/IMG_6739_For+Web_Talisman+Wars+June24.jpg?format=1500w" alt="A Talisman athlete training with dumbbells" loading="lazy"></div>
-      <div>
-        <h3>Already fit? You'll still be pushed</h3>
-        <p class="dim measure">Pick CrossFit, STRONG for barbell strength on Tuesdays and Thursdays, SWEAT for fitness on Mondays and Wednesdays, or HYROX race training on Thursdays. The workouts build week on week, so you can see what you've gained.</p>
-      </div>
-    </div>
-    <div class="cta"><a class="btn" href="#book">Book a meeting with a coach</a></div>
+<!-- 2d. Reason 3: already fit -->
+<section class="fit g">
+  <div class="txt-b">
+    <h3>Already fit? You'll still be pushed</h3>
+    <p class="dim">The workouts build week on week, so you can see what you've gained.</p>
+    <ul class="ways">
+      <li><b>CrossFit</b><span>group classes, all week</span></li>
+      <li><b>STRONG</b><span>barbell strength, Tue and Thu</span></li>
+      <li><b>SWEAT</b><span>fitness, Mon and Wed</span></li>
+      <li><b>HYROX</b><span>race training, Thu</span></li>
+    </ul>
+    <div class="go"><a class="btn" href="#book">Book a meeting with a coach</a></div>
   </div>
+  <div class="ph"><img src="https://images.squarespace-cdn.com/content/v1/654d3c5492a21a6d668f3c6c/3bc65a84-54b4-4030-b49d-adc890fb23c8/IMG_6739_For+Web_Talisman+Wars+June24.jpg?format=1500w" alt="A member lying face down on the gym floor with his dumbbells after a Talisman Wars workout" loading="lazy"></div>
 </section>
 
 <!-- 3. Proof -->
-<section class="proof" id="proof">
-  <div class="wall"><img src="https://images.squarespace-cdn.com/content/v1/654d3c5492a21a6d668f3c6c/ac64a51b-1424-42e5-b8a7-ba572acbbf82/TalismanMobileHomepage.jpg?format=2500w" alt="Talisman members watching a workout together" loading="lazy">
-    <div class="over">
-      <div class="wrap">
-        <h2>About 170 people in Hertford train here</h2>
-        <p class="dim">Rated 4.9 out of 5 from 39 Google reviews.</p>
-      </div>
-    </div>
+<section class="proof g" id="proof">
+  <h2>About 170 people in Hertford train here</h2>
+  <p class="rating dim">Rated 4.9 out of 5 from 39 Google reviews.</p>
+  <blockquote class="q-big"><p>"I'd never lifted a weight before I came to Talisman, and now I tell everyone to sign up!"</p><cite>Holly, 26, member <span class="ask">[ask owner: photo of Holly]</span></cite></blockquote>
+  <div class="q-small">
+    <blockquote><p>"Crossfit gives you an hour where you don't have to think about anything else."</p><cite>Liz, 45, member</cite></blockquote>
+    <blockquote><p>"CrossFit has impacted my life by making me more aware of my own health."</p><cite>David, 60, member</cite></blockquote>
   </div>
-  <div class="wrap">
-    <div class="quotes">
-      <div class="quote">
-        <p>"I'd never lifted a weight before I came to Talisman, and now I tell everyone to sign up!"</p>
-        <div class="who"><span class="face">photo coming</span>Holly, 26</div>
-      </div>
-      <div class="quote">
-        <p>"CrossFit gives you an hour where you don't have to think about anything else."</p>
-        <div class="who"><span class="face">photo coming</span>Liz, 45</div>
-      </div>
-      <div class="quote">
-        <p>"CrossFit has impacted my life by making me more aware of my own health."</p>
-        <div class="who"><span class="face">photo coming</span>David, 60</div>
-      </div>
-    </div>
-    <div class="cta" style="margin:0 0 var(--s9)"><a class="btn" href="#book">Book a meeting with a coach</a></div>
-  </div>
+  <div class="ph"><img src="https://images.squarespace-cdn.com/content/v1/654d3c5492a21a6d668f3c6c/ac64a51b-1424-42e5-b8a7-ba572acbbf82/TalismanMobileHomepage.jpg?format=1500w" alt="Talisman members standing together watching a workout" loading="lazy"></div>
+  <div class="go"><a class="btn" href="#book">Book a meeting with a coach</a></div>
 </section>
 
 <!-- 4. What a week looks like -->
-<section class="week" id="week">
-  <div class="wrap">
-    <div>
-      <h2>Train before work, at lunch or after</h2>
-      <p class="dim" style="margin-top:var(--s4)">Classes run all week. Between classes the gym is open for you to book and train on your own.</p>
-      <p><span class="ask">[ask owner: full class timetable, day by day]</span></p>
-    </div>
-    <div>
-      <ul class="days">
-        <li><b>Weekday mornings</b><span>Classes from 5:45am to 10:30am</span></li>
-        <li><b>Weekday lunch</b><span>Open gym, then a class at 12:15pm</span></li>
-        <li><b>Weekday evenings</b><span>Classes from 4:30pm to 8:30pm</span></li>
-        <li><b>Saturday</b><span>Team workouts from 7am until 11am, then open gym until 1pm</span></li>
-        <li><b>Sunday</b><span>Open 9am to 1pm <span class="ask">[ask owner: Sunday classes?]</span></span></li>
-      </ul>
-      <div class="cta"><a class="btn" href="#book">Book a meeting with a coach</a></div>
-    </div>
+<section class="week g" id="week">
+  <h2>Train before work, at lunch or after</h2>
+  <ul class="times">
+    <li><b>5:45am</b><span class="small dim">first class on weekdays</span></li>
+    <li><b>12:15pm</b><span class="small dim">lunchtime class</span></li>
+    <li><b>8:30pm</b><span class="small dim">last class finishes</span></li>
+    <li><b>11am</b><span class="small dim">weekend team workouts finish</span></li>
+  </ul>
+  <div class="side">
+    <p class="dim">Between classes the gym is open for you to book and train on your own.</p>
+    <p><span class="ask">[ask owner: full class timetable, day by day]</span></p>
+    <div class="go"><a class="btn" href="#book">Book a meeting with a coach</a></div>
+  </div>
+  <ul class="days">
+    <li><b>Weekday mornings</b><span class="dim">Classes from 5:45am to 10:30am</span></li>
+    <li><b>Weekday lunch</b><span class="dim">Open gym, then a class at 12:15pm</span></li>
+    <li><b>Weekday evenings</b><span class="dim">Classes from 4:30pm to 8:30pm</span></li>
+    <li><b>Saturday</b><span class="dim">Team workouts from 7am until 11am, then open gym until 1pm</span></li>
+    <li><b>Sunday</b><span class="dim">Open 9am to 1pm <span class="ask">[ask owner: Sunday classes?]</span></span></li>
+  </ul>
+</section>
+
+<!-- 5. Coaches -->
+<section class="coaches g" id="coaches">
+  <div class="wallword full" aria-hidden="true">talisman</div>
+  <h2 class="above">Your coaches</h2>
+  <article class="coach lead-coach above">
+    <div class="ph"><img src="https://images.squarespace-cdn.com/content/v1/654d3c5492a21a6d668f3c6c/d0a88a06-21b5-4608-ad8a-c60abb46e307/DSC02913.jpg?format=1500w" alt="Tyler Hatherly, arms folded, in front of the gym's black wall" loading="lazy"></div>
+    <h3>Tyler</h3>
+    <p class="dim">Tyler opened Talisman in June 2016 to give as many people as possible the tools to live better. He's been a personal trainer since 2014 and holds CrossFit Level 2. Away from the gym you'll find him at the pool with his two girls or watching Arsenal.</p>
+  </article>
+  <div class="team above">
+    <article class="coach">
+      <div class="ph"><img src="https://images.squarespace-cdn.com/content/v1/654d3c5492a21a6d668f3c6c/047e7781-0f95-49d5-94a8-286f0c68cda0/DSC02564.jpg?format=750w" alt="Danny Reed, arms folded, smiling" loading="lazy"></div>
+      <h3>Danny</h3>
+      <p class="small dim">A member here for 5 years before he qualified as a coach in 2025. His favourite part is the people.</p>
+    </article>
+    <article class="coach">
+      <div class="ph"><img src="https://images.squarespace-cdn.com/content/v1/654d3c5492a21a6d668f3c6c/848c9652-23c9-4b7d-ae9d-1974d250b340/DSC02921.jpg?format=750w" alt="Dan McCarthy smiling in a Talisman top" loading="lazy"></div>
+      <h3>Dan</h3>
+      <p class="small dim">Played rugby for 7 years and coached strength in professional football.</p>
+    </article>
+    <article class="coach">
+      <div class="ph"><img src="https://images.squarespace-cdn.com/content/v1/654d3c5492a21a6d668f3c6c/20981d81-323a-46c7-8715-c571b85339e0/DSC02901.jpg?format=750w" alt="David Shirley, arms folded, smiling" loading="lazy"></div>
+      <h3>David</h3>
+      <p class="small dim">A member since 2018. Teaches at a school in the week and coaches the weekend workouts.</p>
+    </article>
+    <article class="coach">
+      <div class="ph coming small">photo coming</div>
+      <h3>Emily</h3>
+      <p class="small dim">Coaches the STRONG and SWEAT classes. <span class="ask">[ask owner: Emily's photo and one line]</span></p>
+    </article>
+  </div>
+  <div class="go"><a class="btn" href="#book">Book a meeting with a coach</a></div>
+</section>
+
+<!-- 6. Before you book -->
+<section class="faq g" id="questions">
+  <h2>Before you book</h2>
+  <div class="qs">
+    <details>
+      <summary>I haven't trained in years. Will I keep up?</summary>
+      <p class="dim">Your coach finds a starting point for you in every exercise and changes the weights and moves to fit you. Holly had never lifted a weight before she joined.</p>
+    </details>
+    <details>
+      <summary>What happens in the meeting?</summary>
+      <p class="dim">It's a free 30-minute sit-down chat with a coach at the gym about what you want to get out of training. It isn't a workout.</p>
+    </details>
+    <details>
+      <summary>How much is it?</summary>
+      <p class="dim">Your coach will go through the memberships in the meeting. <span class="ask">[ask owner: show prices here after the January price change?]</span></p>
+    </details>
   </div>
 </section>
 
-<!-- 5. Meet the coaches -->
-<section class="coaches" id="coaches">
-  <div class="wrap">
-    <h2>Your coaches</h2>
-    <div class="team">
-      <article class="coach">
-        <div class="ph"><img src="https://images.squarespace-cdn.com/content/v1/654d3c5492a21a6d668f3c6c/d0a88a06-21b5-4608-ad8a-c60abb46e307/DSC02913.jpg?format=750w" alt="Tyler Hatherly" loading="lazy"></div>
-        <h3>Tyler</h3>
-        <p>Opened Talisman in June 2016. Personal trainer since 2014, CrossFit Level 2.</p>
-      </article>
-      <article class="coach">
-        <div class="ph"><img src="https://images.squarespace-cdn.com/content/v1/654d3c5492a21a6d668f3c6c/047e7781-0f95-49d5-94a8-286f0c68cda0/DSC02564.jpg?format=750w" alt="Danny Reed" loading="lazy"></div>
-        <h3>Danny</h3>
-        <p>Trained here as a member for 5 years before he became a coach. His favourite part is the people.</p>
-      </article>
-      <article class="coach">
-        <div class="ph"><img src="https://images.squarespace-cdn.com/content/v1/654d3c5492a21a6d668f3c6c/848c9652-23c9-4b7d-ae9d-1974d250b340/DSC02921.jpg?format=750w" alt="Dan McCarthy" loading="lazy"></div>
-        <h3>Dan</h3>
-        <p>Played rugby for 7 years and worked as a strength coach in professional football.</p>
-      </article>
-      <article class="coach">
-        <div class="ph"><img src="https://images.squarespace-cdn.com/content/v1/654d3c5492a21a6d668f3c6c/20981d81-323a-46c7-8715-c571b85339e0/DSC02901.jpg?format=750w" alt="David Shirley" loading="lazy"></div>
-        <h3>David</h3>
-        <p>A member since 2018, now he writes the workouts and coaches at weekends.</p>
-      </article>
-      <article class="coach">
-        <div class="ph coming">photo coming</div>
-        <h3>Emily</h3>
-        <p>Coaches the STRONG and SWEAT classes. <span class="ask">[ask owner: Emily's photo and one line]</span></p>
-      </article>
-    </div>
-    <div class="cta"><a class="btn" href="#book">Book a meeting with a coach</a></div>
-  </div>
-</section>
-
-<!-- Questions people ask before they book -->
-<section class="faq" id="questions">
-  <div class="wrap">
-    <h2>Before you book</h2>
-    <div>
-      <details>
-        <summary>I haven't trained in years. Will I keep up?</summary>
-        <p>Your coach finds a starting point for you in every exercise and changes the weights and moves to fit you. Holly had never lifted a weight before she joined.</p>
-      </details>
-      <details>
-        <summary>What happens in the meeting?</summary>
-        <p>It's a free 30-minute sit-down chat with a coach at the gym about what you want to get out of training. It isn't a workout.</p>
-      </details>
-      <details>
-        <summary>How much is it?</summary>
-        <p>Your coach will go through the memberships in the meeting. <span class="ask">[ask owner: show prices here after the January price change?]</span></p>
-      </details>
+<!-- 7. Book -->
+<section class="book g" id="book">
+  <div class="left">
+    <h2>See you at the gym</h2>
+    <p class="line lead dim">Pick a time for a free 30-minute chat with a coach. We'll talk about your goals and show you round.</p>
+    <div class="visit small dim">
+      <p><b>Talisman Gym</b><br>Unit 16a, Dicker Mill, Hertford SG13 7AA<br><a class="txt" href="https://www.google.com/maps/search/?api=1&amp;query=Talisman+Gym+Dicker+Mill+Hertford">Open in Google Maps</a></p>
+      <p><b>Open</b><br>Monday to Friday 5:45am to 8:30pm<br>Saturday 7am to 1pm<br>Sunday 9am to 1pm</p>
+      <p><a class="txt" href="tel:+447955444790">07955 444790</a><br><a class="txt" href="mailto:info@talismangym.com">info@talismangym.com</a></p>
     </div>
   </div>
-</section>
-
-<!-- 6. Booking form -->
-<section class="book" id="book">
-  <div class="wrap">
-    <div>
-      <h2>See you at the gym</h2>
-      <p class="dim" style="margin-top:var(--s4)">Pick a time for a free 30-minute chat with a coach. We'll talk about your goals and show you round.</p>
-      <div class="visit">
-        <p><b>Talisman Gym</b><br>Unit 16a, Dicker Mill, Hertford SG13 7AA</p>
-        <p><b>Open</b><br>Monday to Friday 5:45am to 8:30pm<br>Saturday 7am to 1pm<br>Sunday 9am to 1pm</p>
-        <p><a href="tel:+447955444790">07955 444790</a> · <a href="mailto:info@talismangym.com">info@talismangym.com</a></p>
-      </div>
-    </div>
-    <div class="form"><div data-gymgrow-form="crossfit-talisman-discovery-meeting"></div></div>
-  </div>
+  <div class="form"><div data-gymgrow-form="crossfit-talisman-discovery-meeting"></div></div>
 </section>
 
 </main>
 
-<footer>
-  <div class="wrap">
-    <img src="https://images.squarespace-cdn.com/content/v1/654d3c5492a21a6d668f3c6c/9b3ec8bf-246c-4b99-ab80-e2f9b871faf6/Talisman+Gym+Logo.png?format=300w" alt="Talisman Gym logo" width="40" height="40" loading="lazy">
-    <span>Talisman Gym, Hertford · <a href="https://www.instagram.com/talisman.gym/">Instagram</a></span>
+<footer class="g">
+  <div class="sign" aria-hidden="true">talisman</div>
+  <div class="row small dim">
+    <span>Talisman Gym, Unit 16a, Dicker Mill, Hertford SG13 7AA</span>
+    <span><a class="txt" href="https://www.instagram.com/talisman.gym/">Instagram</a></span>
   </div>
 </footer>
 
@@ -422,12 +424,11 @@ footer img{width:40px;height:40px}
 
 <script>
 (function(){
-  var s=document.getElementById('sticky'),b=document.getElementById('book'),h=document.querySelector('.h-a .hero-a,.h-b .hero-b,.h-c .hero-c');
-  if(!('IntersectionObserver' in window))return;
+  var s=document.getElementById('sticky'),b=document.getElementById('book'),h=document.querySelector('.hero');
+  if(!('IntersectionObserver' in window)){s.classList.remove('hide');return}
   var inHero=true,inBook=false;function upd(){s.classList.toggle('hide',inHero||inBook)}
   new IntersectionObserver(function(e){inBook=e[0].isIntersecting;upd()},{threshold:.15}).observe(b);
-  if(h)new IntersectionObserver(function(e){inHero=e[0].isIntersecting;upd()},{threshold:.35}).observe(h);
-  upd();
+  new IntersectionObserver(function(e){inHero=e[0].isIntersecting;upd()},{threshold:.35}).observe(h);
 })();
 </script>
 <script src="https://revenueos.gymgrow.ai/embed.js" data-gymgrow-chat="talisman-gym" async></script>
