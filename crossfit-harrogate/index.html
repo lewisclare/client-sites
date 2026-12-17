@@ -16,7 +16,7 @@
   --chalk:#F4F2EE; --paper:#FBFAF8; --ink:#141414; --soft:#55524D; --line:#DEDAD3;
   --night:#121212; --night2:#1C1B1A; --fog:#B9B4AC;
   --plum:#8E4585; --plum-dark:#6F3367; --plum-soft:#EFE3ED;
-  --head:'Archivo',Inter,system-ui,sans-serif; --head-w:800; --head-stretch:88%; --head-track:-0.025em; --head-scale:1;
+  --head:'Inter',system-ui,sans-serif; --head-w:800; --head-stretch:100%; --head-track:-0.035em; --head-scale:1;
   --body:'Inter',system-ui,-apple-system,sans-serif;
 }
 html[data-font=a]{--head:'Inter',system-ui,sans-serif;--head-w:800;--head-stretch:100%;--head-track:-0.035em;--head-scale:1}
@@ -398,7 +398,7 @@ footer .est{margin-top:16px;max-width:30ch}
   if('abcde'.includes(f)&&f) document.documentElement.dataset.font=f;
   if(q.has('fonts')){
     const opts=[['a','Inter (his current font)'],['b','Archivo'],['c','Barlow Condensed'],['d','Schibsted Grotesk'],['e','Familjen Grotesk']];
-    const cur=document.documentElement.dataset.font||'b';
+    const cur=document.documentElement.dataset.font||'a';
     const p=document.createElement('div');p.className='fontpick';
     p.innerHTML='<b>Heading font</b>'+opts.map(([k,n])=>`<button type="button" data-k="${k}" class="${k===cur?'on':''}">${k.toUpperCase()}. ${n}</button>`).join('')+'<small>Review only. Hidden on the link for Ryan.</small>';
     p.onclick=e=>{const k=e.target.dataset.k;if(!k)return;document.documentElement.dataset.font=k;p.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.k===k))};
