@@ -151,6 +151,7 @@ p{margin:0}
 .book li{display:flex;gap:14px;font-size:17px;color:#F6EAF4}
 .book li b{color:#fff;font-weight:600;min-width:70px}
 .formbox [data-gymgrow-form]{overflow:hidden;border-radius:12px}.formbox [data-gymgrow-form] iframe{margin-top:-70px}
+.fallback{padding:clamp(18px,3vw,36px)}.fallback p{color:var(--soft);margin:12px 0 28px}
 .formbox{background:#fff;color:var(--ink);border-radius:22px;padding:clamp(14px,2vw,22px);min-height:640px}
 @media(max-width:860px){.book .grid{grid-template-columns:1fr}}
 
@@ -340,6 +341,7 @@ footer .est{margin-top:16px;max-width:30ch}
       </div>
       <div class="formbox rv">
         <div data-gymgrow-form="crossfit-harrogate-discovery-meeting"></div>
+        <div class="fallback" id="fallback" hidden><h3>Pick a time that suits you</h3><p>Choose a day and time, and one of our coaches will meet you.</p><a class="btn" href="https://revenueos.gymgrow.ai/f/crossfit-harrogate-discovery-meeting?direct=1" target="_blank" rel="noopener">Open the booking calendar</a></div>
       </div>
     </div>
   </div>
@@ -385,6 +387,7 @@ footer .est{margin-top:16px;max-width:30ch}
   const upd=()=>st.classList.toggle('show',scrollY>innerHeight*.8&&!bookVis);
   addEventListener('scroll',upd,{passive:true});
 
+  setTimeout(()=>{const box=document.querySelector('[data-gymgrow-form]');if(!box.querySelector('iframe')){document.getElementById('fallback').hidden=false;document.querySelector('.formbox').style.minHeight='0'}},5000);
   const v=document.querySelector('video');
   const play=()=>v&&v.play().catch(()=>{});
   play();addEventListener('touchstart',play,{once:true,passive:true});addEventListener('scroll',play,{once:true,passive:true});
