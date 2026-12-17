@@ -9,3 +9,4 @@ One folder per client site or landing page, served as static files by Vercel.
 - koncpt/ : KONCPT (Hannah Travis, Summit Training), reformer Pilates in Ulverston. Launch landing page with direct checkout (GrowHQ embed to come). Images from their Instagram @bykoncpt.
 - crossfit-esher/ : CrossFit Esher (Lizzie Fisher, Imber Court, Esher). One page homepage; photos and logo load from their current Wix site for now (copy them before Wix is cancelled).
 - style-lab/lululemon-x-bootybox/ : style experiment (not a client site), the Lululemon gym template crossed with BootyBox, using BootyBox's real photos and facts. noindex. Hero A and Hero B via ?hero=b.
+- crossfit-harrogate/ : CrossFit Harrogate (Ryan Tansley, Hornbeam Park). One page pitch homepage (Dec 2026), noindex. Photos from our old Gym-Grow/cf-harrogate site. ?fonts=1 shows a heading font picker for review.
