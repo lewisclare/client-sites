@@ -10,4 +10,4 @@ One folder per client site or landing page, served as static files by Vercel.
 - crossfit-esher/ : CrossFit Esher (Lizzie Fisher, Imber Court, Esher). One page homepage; photos and logo load from their current Wix site for now (copy them before Wix is cancelled).
 - style-lab/lululemon-x-bootybox/ : style experiment (not a client site), the Lululemon gym template crossed with BootyBox, using BootyBox's real photos and facts. noindex. Hero A and Hero B via ?hero=b.
 - crossfit-harrogate/ : CrossFit Harrogate (Ryan Tansley, Hornbeam Park). One page pitch homepage (Dec 2026), noindex. Photos from our old Gym-Grow/cf-harrogate site. ?fonts=1 shows a heading font picker for review.
-- u-gym/ : U-GYM (Henry Armer, The Roxy, Ulverston). £28 for 28 days offer landing page for sell by chat (Dec 2026), noindex. Stand-in details form until a RevenueOS offer form exists; no logo or photos yet.
+- u-gym/ : U-GYM (Henry Armer, The Roxy, Ulverston). £28 for 28 days offer landing page for sell by chat (Dec 2026), noindex. Stand-in details form until a RevenueOS offer form exists. Logo from their ClubRight page; no photos yet.

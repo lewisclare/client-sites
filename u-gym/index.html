@@ -6,20 +6,20 @@
 <title>28 days at U-GYM for £28 | Ulverston gym, open 24/7</title>
 <meta name="description" content="Try U-GYM in Ulverston for 28 days for £28. Open 24/7, two floors of kit, and people who'll help you get going.">
 <meta name="robots" content="noindex,nofollow">
-<meta name="theme-color" content="#0E0E0F">
+<meta name="theme-color" content="#242223">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --ink:#0E0E0F;      /* main dark */
-  --iron:#18181A;     /* raised dark */
-  --line:#2A2A2D;
+  --ink:#242223;      /* charcoal from the U-GYM logo */
+  --iron:#2E2C2D;     /* raised dark */
+  --line:#3A3839;
   --chalk:#F4F1EA;    /* light sections */
   --paper:#FBF9F4;
   --fog:#A9A6A0;
-  --red:#E0322B;      /* one accent: swap for U-GYM's logo colour */
-  --red-dk:#B9241E;
+  --red:#4BB83B;      /* U-GYM logo green (one accent) */
+  --red-dk:#3FA131;
   --head:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -35,7 +35,7 @@ h1 b,h2 b{color:var(--red);font-weight:900}
 p.lead{font-size:clamp(18px,1.6vw,21px);color:#D9D5CD;max-width:34ch}
 
 /* buttons: rounded rectangle, solid brand colour, no pill */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:60px;padding:0 30px;border:0;border-radius:16px;background:var(--red);color:#fff;font:700 17px/1 Inter,sans-serif;text-decoration:none;cursor:pointer;transition:background .2s ease,transform .2s ease}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:60px;padding:0 30px;border:0;border-radius:16px;background:var(--red);color:#121212;font:700 17px/1 Inter,sans-serif;text-decoration:none;cursor:pointer;transition:background .2s ease,transform .2s ease}
 .btn:hover{background:var(--red-dk)}
 .btn svg{width:18px;height:18px;transition:transform .2s ease}
 .btn:hover svg{transform:translateX(4px)}
@@ -45,15 +45,15 @@ p.lead{font-size:clamp(18px,1.6vw,21px);color:#D9D5CD;max-width:34ch}
 /* top bar */
 .top{position:absolute;inset:0 0 auto;z-index:5;padding:22px 0}
 .top .wrap{display:flex;align-items:center;justify-content:space-between}
-.logo{font-family:var(--head);font-weight:900;font-size:30px;letter-spacing:.02em;text-decoration:none}
-.logo span{color:var(--red)}
+.logo{display:block;line-height:0}
+.logo img{height:54px;width:auto}
 .top .small{font-weight:600;font-size:15px;text-decoration:none;border-bottom:2px solid var(--red);padding-bottom:2px}
 
 /* hero */
 .hero{position:relative;min-height:100vh;min-height:100lvh;display:flex;align-items:center;overflow:hidden;padding:110px 0 70px}
 .hero .ph{position:absolute;inset:0;z-index:0}
 .hero .ph .slot{position:absolute;inset:0}
-.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,14,15,.96) 0%,rgba(14,14,15,.82) 45%,rgba(14,14,15,.35) 100%)}
+.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(36,34,35,.96) 0%,rgba(36,34,35,.82) 45%,rgba(36,34,35,.35) 100%)}
 .hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:end}
 .hero h1{margin-bottom:26px}
 .hero .lead{margin-bottom:34px}
@@ -68,7 +68,7 @@ p.lead{font-size:clamp(18px,1.6vw,21px);color:#D9D5CD;max-width:34ch}
 .clock .sub{margin-top:4px;font-size:15px;color:var(--fog)}
 
 /* photo slots until U-GYM's own photos land */
-.slot{background:repeating-linear-gradient(135deg,#1d1d20 0 14px,#212125 14px 28px);display:flex;align-items:flex-end;justify-content:flex-start}
+.slot{background:repeating-linear-gradient(135deg,#2A2829 0 14px,#2E2C2D 14px 28px);display:flex;align-items:flex-end;justify-content:flex-start}
 .slot::before{content:attr(data-label);margin:14px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#77746F;background:rgba(14,14,15,.7);padding:6px 10px;border-radius:8px}
 .slot.light{background:repeating-linear-gradient(135deg,#E9E5DC 0 14px,#E3DED4 14px 28px)}
 .slot.light::before{color:#8B877F;background:rgba(251,249,244,.8)}
@@ -101,7 +101,7 @@ section{padding:clamp(84px,11vw,140px) 0}
 .days{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin-top:8px}
 .days span{aspect-ratio:1;border-radius:10px;background:#E4DFD5;display:flex;align-items:flex-end;justify-content:flex-start;padding:7px;font:700 13px Inter,sans-serif;color:#9A958C;transition:background .35s ease,color .35s ease}
 .days span.on{background:var(--ink);color:var(--chalk)}
-.days span.on:last-child{background:var(--red);color:#fff}
+.days span.on:last-child{background:var(--red);color:#121212}
 .days-cap{margin-top:16px;font-size:15px;color:#6A665F}
 
 /* why */
@@ -117,7 +117,7 @@ section{padding:clamp(84px,11vw,140px) 0}
 .quotes{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:20px}
 .quote{border-radius:22px;padding:34px;display:flex;flex-direction:column;justify-content:space-between;min-height:280px}
 .quote:nth-child(1){background:var(--ink);color:var(--chalk)}
-.quote:nth-child(2){background:var(--red);color:#fff}
+.quote:nth-child(2){background:var(--red);color:#121212}
 .quote:nth-child(3){background:#fff;color:var(--ink)}
 .quote blockquote{font-family:var(--head);font-weight:800;text-transform:uppercase;font-size:clamp(28px,2.6vw,38px);line-height:1}
 .quote cite{font-style:normal;font-weight:600;font-size:15px;margin-top:26px;opacity:.8}
@@ -147,7 +147,7 @@ details p{margin-top:12px;max-width:58ch}
 .close .card{background:var(--iron);color:var(--chalk);border:1px solid var(--line)}
 .close .card p{color:#BDB9B1}
 .close label{color:#D6D2CA}
-.close input{background:#0F0F10;border-color:#34343A;color:var(--chalk)}
+.close input{background:#1E1C1D;border-color:#454344;color:var(--chalk)}
 .close input:focus{border-color:var(--chalk)}
 .close .fine{color:#8D8982}
 .close .thanks{background:#232326}
@@ -170,7 +170,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   .clock .now{font-size:52px}
   .clock .say{font-size:16px}
   .hero .lead{margin-bottom:26px}
-  .hero .ph::after{background:linear-gradient(180deg,rgba(14,14,15,.5) 0%,rgba(14,14,15,.9) 50%,rgba(14,14,15,.98) 100%)}
+  .hero .ph::after{background:linear-gradient(180deg,rgba(36,34,35,.5) 0%,rgba(36,34,35,.9) 50%,rgba(36,34,35,.98) 100%)}
   .claim{margin-top:0;padding-top:28px}
   .card{grid-template-columns:1fr;gap:26px;padding:28px 22px}
   .get .grid,.faq .grid{grid-template-columns:1fr;gap:40px}
@@ -198,7 +198,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
 <header class="top">
   <div class="wrap">
-    <a class="logo" href="#top" aria-label="U-GYM">U<span>-</span>GYM</a>
+    <a class="logo" href="#top"><img src="img/logo.jpg" alt="U-GYM Ulverston" width="152" height="54"></a>
     <a class="small js-claim" href="#claim">Get 28 days for £28</a>
   </div>
 </header>
