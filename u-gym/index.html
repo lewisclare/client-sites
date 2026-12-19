@@ -9,7 +9,7 @@
 <meta name="theme-color" content="#242223">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
   --ink:#242223;      /* charcoal from the U-GYM logo */
@@ -20,7 +20,7 @@
   --fog:#A9A6A0;
   --red:#4BB83B;      /* U-GYM logo green (one accent) */
   --red-dk:#3FA131;
-  --head:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif;
+  --head:"Exo 2","Arial Narrow",sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{background:var(--ink);scroll-behavior:smooth;-webkit-text-size-adjust:100%}
@@ -28,9 +28,9 @@ body{font-family:Inter,system-ui,-apple-system,sans-serif;color:var(--chalk);bac
 img{display:block;max-width:100%}
 a{color:inherit}
 .wrap{width:min(1120px,100% - 48px);margin:0 auto}
-h1,h2{font-family:var(--head);font-weight:800;line-height:.95;letter-spacing:.005em;text-transform:uppercase}
-h1{font-size:clamp(54px,8.2vw,118px)}
-h2{font-size:clamp(42px,6.4vw,84px)}
+h1,h2{font-family:var(--head);font-weight:800;line-height:1;letter-spacing:-.005em;text-transform:uppercase}
+h1{font-size:clamp(44px,6.6vw,96px)}
+h2{font-size:clamp(34px,5vw,66px)}
 h1 b,h2 b{color:var(--red);font-weight:900}
 p.lead{font-size:clamp(18px,1.6vw,21px);color:#D9D5CD;max-width:34ch}
 
@@ -60,7 +60,7 @@ p.lead{font-size:clamp(18px,1.6vw,21px);color:#D9D5CD;max-width:34ch}
 
 /* the clock: the one big idea, U-GYM never shuts */
 .clock{border-left:3px solid var(--red);padding:6px 0 6px 22px}
-.clock .now{font-family:var(--head);font-weight:800;font-size:clamp(64px,7.5vw,112px);line-height:.9;letter-spacing:.01em;font-variant-numeric:tabular-nums}
+.clock .now{font-family:var(--head);font-weight:800;font-size:clamp(56px,6.2vw,92px);line-height:.95;letter-spacing:.01em;font-variant-numeric:tabular-nums}
 .clock .now i{font-style:normal;animation:blink 1s steps(1) infinite}
 @keyframes blink{50%{opacity:.15}}
 .clock .say{margin-top:12px;font-size:18px;font-weight:600}
@@ -76,7 +76,7 @@ p.lead{font-size:clamp(18px,1.6vw,21px);color:#D9D5CD;max-width:34ch}
 /* details card, sits across the hero edge */
 .claim{position:relative;z-index:3;margin-top:-90px}
 .card{background:var(--paper);color:var(--ink);border-radius:24px;padding:38px;box-shadow:0 30px 80px -30px rgba(0,0,0,.65);display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
-.card h2{font-size:clamp(36px,4vw,54px)}
+.card h2{font-size:clamp(30px,3.4vw,46px)}
 .card h2 b{color:var(--red)}
 .card p{color:#4A4844;margin-top:12px;max-width:36ch}
 form{display:grid;gap:12px}
@@ -119,7 +119,7 @@ section{padding:clamp(84px,11vw,140px) 0}
 .quote:nth-child(1){background:var(--ink);color:var(--chalk)}
 .quote:nth-child(2){background:var(--red);color:#121212}
 .quote:nth-child(3){background:#fff;color:var(--ink)}
-.quote blockquote{font-family:var(--head);font-weight:800;text-transform:uppercase;font-size:clamp(28px,2.6vw,38px);line-height:1}
+.quote blockquote{font-family:var(--head);font-weight:800;text-transform:uppercase;font-size:clamp(22px,2vw,30px);line-height:1.1}
 .quote cite{font-style:normal;font-weight:600;font-size:15px;margin-top:26px;opacity:.8}
 .proof .btn{margin-top:48px}
 
@@ -167,7 +167,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 @media (max-width:900px){
   .hero{align-items:flex-end;padding:96px 0 48px}
   .hero .wrap{grid-template-columns:1fr;gap:30px}
-  .clock .now{font-size:52px}
+  .clock .now{font-size:46px}
   .clock .say{font-size:16px}
   .hero .lead{margin-bottom:26px}
   .hero .ph::after{background:linear-gradient(180deg,rgba(36,34,35,.5) 0%,rgba(36,34,35,.9) 50%,rgba(36,34,35,.98) 100%)}
@@ -204,7 +204,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 </header>
 
 <section class="hero" id="top" style="padding-bottom:150px">
-  <div class="ph"><div class="slot" data-label="Photo: real members training at U-GYM"></div></div>
+  <!-- hero photo goes here once U-GYM sends real member photos -->
   <div class="wrap">
     <div>
       <h1>28 days at U&#8209;GYM <b>for&nbsp;£28</b>.</h1>
@@ -214,7 +214,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     </div>
     <div class="clock" aria-live="off">
       <div class="now" id="now">6<i>:</i>00</div>
-      <p class="say">That's the time in Ulverston. <b>U&#8209;GYM is open.</b></p>
+      <p class="say">That's the time in Ulverston. <b>U&#8209;GYM is&nbsp;open.</b></p>
       <p class="sub">Day or night, every day of the week.</p>
     </div>
   </div>
@@ -225,18 +225,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     <div class="card rv">
       <div>
         <h2>Start your <b>28 days</b> this week.</h2>
-        <p>Leave your name and number. We'll message you on WhatsApp in a few minutes to get you set up.</p>
+        <p>Pop your name in and send us a quick WhatsApp. We'll reply in minutes and get you set up.</p>
       </div>
       <div>
-        <!-- STAND-IN FORM. Nothing is sent yet. Swap for the RevenueOS offer form embed once it exists:
-             <div data-gymgrow-form="SLUG"></div><script src="https://revenueos.gymgrow.ai/embed.js" async></script> -->
+        <!-- Sell by chat: the form opens WhatsApp to U-GYM's GrowHQ WhatsApp number, where the AI chat sells the offer.
+             Swap for a GrowHQ checkout (hq.gymgrow.ai/join/u-gym?plan=...) once a £28 plan exists. -->
         <form class="js-form" novalidate>
           <div><label for="n1">Your first name</label><input id="n1" name="name" autocomplete="given-name" required></div>
-          <div><label for="p1">Your mobile</label><input id="p1" name="phone" type="tel" inputmode="tel" autocomplete="tel" required></div>
           <button class="btn" type="submit">Get my 28 days for £28</button>
-          <p class="fine">£28 for 28 days. We'll explain everything on WhatsApp before you pay.</p>
+          <p class="fine">WhatsApp opens with your message ready. Tap send and we'll reply in minutes, answer your questions and get you started.</p>
         </form>
-        <p class="thanks">Thanks! We'll message you on WhatsApp in the next few minutes.</p>
+        <p class="thanks">Thanks! If WhatsApp didn't open, message us on WhatsApp at 07576 543970.</p>
       </div>
     </div>
   </div>
@@ -311,7 +310,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     <div class="rv">
       <details><summary>I haven't trained in ages. Is this for me?</summary><p>Yes. Lots of people start with us after a long break. A coach shows you round and sets you up with a plan, so you'll know what to do from your first visit.</p></details>
       <details><summary>I already train. Will it be enough for me?</summary><p>Yes. There are two floors of kit, plenty of free weights and people who take their training seriously.</p></details>
-      <details><summary>How do I get started?</summary><p>Leave your name and number above. We'll message you on WhatsApp in a few minutes, answer any questions and get you booked in.</p></details>
+      <details><summary>How do I get started?</summary><p>Pop your name in above and send us the WhatsApp message. We'll reply in minutes, answer any questions and get you started.</p></details>
       <details><summary>What happens after 28 days?</summary><p>You choose. If you love it, we'll talk you through staying on. If not, there's nothing else to pay.</p></details>
       <details><summary>Where are you?</summary><p>U-GYM, The Roxy, Brogden Street, Ulverston, LA12 7AH.</p></details>
     </div>
@@ -323,16 +322,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     <div class="card rv">
       <div>
         <h2>28 days at U&#8209;GYM <b>for&nbsp;£28</b>.</h2>
-        <p>Leave your name and number. We'll message you on WhatsApp in a few minutes to get you set up.</p>
+        <p>Pop your name in and send us a quick WhatsApp. We'll reply in minutes and get you set up.</p>
       </div>
       <div>
         <form class="js-form" novalidate>
           <div><label for="n2">Your first name</label><input id="n2" name="name" autocomplete="given-name" required></div>
-          <div><label for="p2">Your mobile</label><input id="p2" name="phone" type="tel" inputmode="tel" autocomplete="tel" required></div>
           <button class="btn" type="submit">Get my 28 days for £28</button>
-          <p class="fine">£28 for 28 days. We'll explain everything on WhatsApp before you pay.</p>
+          <p class="fine">WhatsApp opens with your message ready. Tap send and we'll reply in minutes, answer your questions and get you started.</p>
         </form>
-        <p class="thanks">Thanks! We'll message you on WhatsApp in the next few minutes.</p>
+        <p class="thanks">Thanks! If WhatsApp didn't open, message us on WhatsApp at 07576 543970.</p>
       </div>
     </div>
   </div>
@@ -402,11 +400,15 @@ document.querySelectorAll('.js-claim').forEach(function(a){
   });
 });
 
-// stand-in submit (nothing is sent until the real form is wired)
+// form opens WhatsApp with a ready message to U-GYM's sell by chat number
+var WA='447576543970';
 document.querySelectorAll('.js-form').forEach(function(f){
   f.addEventListener('submit',function(e){
     e.preventDefault();
-    if(!f.name.value.trim()||!f.phone.value.trim()){(f.name.value.trim()?f.phone:f.name).focus();return;}
+    var n=f.name.value.trim();
+    if(!n){f.name.focus();return;}
+    var msg='Hi U-GYM, I\'m '+n+' and I\'d like the 28 days for £28 please.';
+    window.location.href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
     f.style.display='none';f.nextElementSibling.style.display='block';
   });
 });
