@@ -11,3 +11,6 @@ One folder per client site or landing page, served as static files by Vercel.
 - style-lab/lululemon-x-bootybox/ : style experiment (not a client site), the Lululemon gym template crossed with BootyBox, using BootyBox's real photos and facts. noindex. Hero A and Hero B via ?hero=b.
 - crossfit-harrogate/ : CrossFit Harrogate (Ryan Tansley, Hornbeam Park). One page pitch homepage (Dec 2026), noindex. Photos from our old Gym-Grow/cf-harrogate site. ?fonts=1 shows a heading font picker for review.
 - u-gym/ : U-GYM (Henry Armer, The Roxy, Ulverston). £28 for 28 days offer landing page for sell by chat (Dec 2026), noindex. Exo 2 headings, logo charcoal and green. The form opens WhatsApp to U-GYM's GrowHQ WhatsApp number (sell by chat); swap for a GrowHQ checkout once a £28 plan exists. No photos yet.
+- keep-fit-studios/ : Keep Fit Studios (Kayleigh, Glasgow). November 2026 pitch build, Next.js static export (basePath /keep-fit-studios), source bundle in project files client-site-audit/. noindex, placeholder photos.
+- summit-training/ : Summit Training (Ulverston). November 2026 pitch build, same setup. noindex, placeholder photos.
+- crossfit-wadebridge/ : CrossFit Wadebridge Four Kings. November 2026 pitch build, same setup. noindex, placeholder photos.
