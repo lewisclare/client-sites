@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Panic Gym | CrossFit and coached classes in Melton Mowbray</title>
+<meta name="description" content="Coached group classes in Melton Mowbray for beginners and fit people alike. Start with a 28 day Intro Course. Book a meeting with a coach.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#111111">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--black:#111111;--coal:#1b1b1b;--chalk:#F3F1EC;--paper:#FBFAF7;--ink:#151515;--soft:#5b5c5e;--line:#dedad2;--sage:#A8C4B3;--sage-d:#4F7A62;--lilac:#C8B7DE;--display:"Barlow Condensed",Impact,sans-serif;--body:Inter,system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--black);scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--chalk);color:var(--ink);font:17px/1.6 var(--body);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1;letter-spacing:.005em;margin:0}
+h2{font-size:clamp(44px,6.4vw,84px)}
+h3{font-size:clamp(34px,4.2vw,56px)}
+p{margin:0}
+.btn{display:inline-block;background:var(--sage);color:var(--black);font:600 17px/1 var(--body);padding:18px 26px;border-radius:16px;text-decoration:none;transition:transform .2s,background .2s}
+.btn:hover{background:#b9d2c3;transform:translateY(-1px)}
+.btn.dark{background:var(--black);color:var(--chalk)}
+.btn.dark:hover{background:#2a2a2a}
+.lead{font-size:clamp(18px,1.6vw,21px);color:var(--soft);max-width:46ch}
+
+/* HERO */
+.hero{position:relative;min-height:100vh;min-height:100lvh;color:var(--chalk);display:flex;flex-direction:column;background:var(--black)}
+.hero picture,.hero .bg{position:absolute;inset:0}
+.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(17,17,17,.45) 0%,rgba(17,17,17,0) 22%,rgba(17,17,17,0) 42%,rgba(17,17,17,.72) 66%,rgba(17,17,17,.92) 100%)}
+.top{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.top img{height:44px;width:auto}
+.top .btn{padding:13px 18px;font-size:15px}
+.hero .copy{position:relative;z-index:2;margin-top:auto;padding-bottom:clamp(40px,7vh,80px)}
+.hero h1{font-size:clamp(58px,9.5vw,132px);line-height:.94}
+.hero h1 span{color:var(--sage)}
+.pulse{display:block;width:min(640px,100%);height:34px;margin:22px 0 20px;overflow:visible}
+.pulse path{fill:none;stroke:var(--sage);stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.hero p{font-size:clamp(18px,1.7vw,21px);color:#e4e2dd;max-width:44ch;margin-bottom:28px}
+.draw path{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1s .3s cubic-bezier(.6,.1,.3,1) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+
+/* REASONS with the pulse spine */
+.reasons{position:relative;padding:clamp(80px,11vw,150px) 0 clamp(60px,8vw,110px)}
+.reasons .intro{margin-bottom:clamp(50px,7vw,90px);padding-left:var(--gut)}
+.reasons .intro .lead{margin-top:18px}
+.spine{position:absolute;top:0;left:max(20px,calc((100% - 1200px)/2));width:60px;height:100%;pointer-events:none;overflow:visible}
+.spine path{fill:none;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.spine .ghost{stroke:#dcd8cf}
+.spine .live{stroke:var(--sage-d)}
+.reasons{--gut:clamp(44px,7vw,96px)}
+.beat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,80px);align-items:center;padding-left:var(--gut);margin-bottom:clamp(80px,10vw,140px)}
+.beat:nth-of-type(even) .ph{order:2}
+.beat .ph{border-radius:20px;overflow:hidden;aspect-ratio:4/5;background:#ddd}
+.beat .ph img{width:100%;height:100%;object-fit:cover}
+.beat.wide .ph{aspect-ratio:4/3}
+.beat .txt p{margin-top:18px;max-width:44ch;font-size:clamp(17px,1.4vw,19px);color:#3b3c3e}
+.beat blockquote{margin:26px 0 0;padding:0 0 0 20px;border-left:3px solid var(--sage);font-size:18px;color:var(--ink);max-width:44ch}
+.beat blockquote cite{display:block;font-style:normal;color:var(--soft);font-size:15px;margin-top:8px}
+.beat .btn{margin-top:30px}
+
+/* INTRO COURSE */
+.course{background:var(--black);color:var(--chalk);padding:clamp(80px,10vw,140px) 0;position:relative;overflow:hidden}
+.course .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end}
+.course .lead{color:#bdbcb8}
+.weeks{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(50px,7vw,90px)}
+.weeks svg{position:absolute;left:0;right:0;top:0;width:100%;height:60px;overflow:visible}
+.weeks svg path{fill:none;stroke:var(--sage);stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.week{padding:90px 24px 0 0}
+.week b{display:block;font:700 clamp(30px,3vw,40px)/1 var(--display);color:var(--sage);margin-bottom:10px}
+.week span{color:#cfcdc8;font-size:16px;display:block;max-width:26ch}
+.course .foot{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;margin-top:clamp(50px,6vw,80px);padding-top:32px;border-top:1px solid #333}
+.course .foot p{color:#bdbcb8;max-width:52ch}
+
+/* PROOF */
+.proof{position:relative;color:var(--chalk);min-height:88vh;display:flex;align-items:flex-end;background:var(--black)}
+.proof .bg{position:absolute;inset:0}
+.proof .bg img{width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+.proof .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(17,17,17,.1) 20%,rgba(17,17,17,.86) 75%)}
+.proof .wrap{position:relative;padding:120px 0 clamp(50px,7vw,90px)}
+.quotes{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:20px;scrollbar-width:none;margin-top:26px}
+.quotes::-webkit-scrollbar{display:none}
+.q{flex:0 0 min(640px,100%);scroll-snap-align:start}
+.q p{font:600 clamp(30px,3.6vw,48px)/1.05 var(--display)}
+.q span{display:block;margin-top:14px;color:#cfcdc8;font-size:15px}
+.proof .ctl{display:flex;gap:10px;align-items:center;margin-top:30px;flex-wrap:wrap}
+.proof .ctl button{width:48px;height:48px;border-radius:14px;border:1px solid #6a6a6a;background:transparent;color:var(--chalk);font-size:20px;cursor:pointer}
+.proof .ctl small{color:#cfcdc8;margin-left:8px;font-size:14px}
+.proof .ctl .btn{margin-left:auto}
+
+/* TIMETABLE */
+.week-tt{padding:clamp(80px,10vw,140px) 0}
+.tt-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end;margin-bottom:44px}
+.tt{width:100%;border-collapse:collapse;font-size:16px}
+.tt th{font:700 22px/1 var(--display);text-align:left;padding:18px 14px 18px 0;width:150px;vertical-align:top}
+.tt td{padding:18px 0;border-top:1px solid var(--line);color:#333}
+.tt tr:first-child td,.tt tr:first-child th{border-top:0}
+.tt th{border-top:1px solid var(--line)}
+.tt td em{font-style:normal;color:var(--sage-d);font-weight:600}
+.classes{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px;margin-top:50px;padding-top:30px;border-top:2px solid var(--ink)}
+.classes b{display:block;font:700 24px/1 var(--display);margin-bottom:6px}
+.classes span{color:var(--soft);font-size:15px}
+.week-tt .btn{margin-top:44px}
+
+/* COACHES */
+.coaches{background:var(--paper);padding:clamp(80px,10vw,140px) 0}
+.coaches .grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(30px,6vw,90px);align-items:center}
+.coaches .ph{border-radius:20px;overflow:hidden;aspect-ratio:4/5}
+.coaches .ph img{width:100%;height:100%;object-fit:cover}
+.coaches ul{list-style:none;margin:34px 0 0;padding:0}
+.coaches li{display:flex;justify-content:space-between;gap:20px;padding:16px 0;border-top:1px solid var(--line)}
+.coaches li b{font:700 26px/1.1 var(--display)}
+.coaches li span{color:var(--soft);font-size:15px;text-align:right;max-width:30ch}
+.coaches .btn{margin-top:34px}
+
+/* BOOK */
+.book{background:var(--black);color:var(--chalk);padding:clamp(80px,10vw,140px) 0}
+.book .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(30px,6vw,90px);align-items:start}
+.book .lead{color:#bdbcb8;margin-top:20px}
+.book ol{list-style:none;margin:36px 0 0;padding:0;counter-reset:s}
+.book li{counter-increment:s;position:relative;padding:18px 0 18px 48px;border-top:1px solid #2e2e2e}
+.book li::before{content:counter(s);position:absolute;left:0;top:14px;font:700 32px/1 var(--display);color:var(--sage)}
+.book li b{display:block}
+.book li span{color:#bdbcb8;font-size:16px}
+.where{margin-top:30px;padding:22px;border-radius:16px;background:var(--coal);font-size:16px;color:#d9d7d2}
+.where b{color:var(--chalk)}
+.where a{text-decoration-color:var(--sage);text-underline-offset:4px}
+.form{background:var(--chalk);color:var(--ink);border-radius:20px;padding:clamp(18px,3vw,36px);min-height:520px;position:sticky;top:24px}
+.form [data-gymgrow-form]{overflow:hidden;border-radius:12px}
+
+footer{background:var(--black);color:#a9a7a2;padding:20px 0 120px;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;padding-top:50px;border-top:1px solid #2a2a2a}
+footer img{height:54px;width:auto;margin-bottom:16px}
+footer h4{color:var(--chalk);font:600 16px var(--body);margin:0 0 10px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+footer a{text-decoration:none}footer a:hover{color:var(--chalk)}
+
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;display:none;transform:translateY(140%);transition:transform .35s}
+.sticky.show{transform:none}
+.sticky .btn{display:block;text-align:center;box-shadow:0 10px 24px rgba(0,0,0,.3)}
+
+.up{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1)}
+.up.in{opacity:1;transform:none}
+
+@media(max-width:860px){
+  .top .btn{display:none}
+  .hero .bg img{object-position:50% 18%}
+  .hero .bg::after{background:linear-gradient(180deg,rgba(17,17,17,.45) 0%,rgba(17,17,17,0) 16%,rgba(17,17,17,.15) 30%,rgba(17,17,17,.78) 48%,rgba(17,17,17,.94) 70%)}
+  .top img{height:38px}
+  .reasons{--gut:34px}
+  .spine{left:8px;width:40px}
+  .beat{grid-template-columns:1fr;gap:26px}
+  .beat:nth-of-type(even) .ph{order:0}
+  .beat .ph{aspect-ratio:4/5}
+  .beat.wide .ph{aspect-ratio:4/3}
+  .course .head,.tt-head,.coaches .grid,.book .grid{grid-template-columns:1fr}
+  .weeks{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:10px}
+  .weeks svg{display:none}
+  .week{padding:24px 16px 0 0;border-top:2px solid var(--sage)}
+  .classes{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tt th{width:auto;display:block;padding:18px 0 4px;border:0}
+  .tt tr{display:block;border-top:1px solid var(--line)}
+  .tt tr:first-child{border-top:0}
+  .tt td{display:block;border:0;padding:0 0 16px}
+  .proof .ctl .btn{margin-left:0}
+  .form{position:static}
+  footer .wrap{grid-template-columns:1fr}
+  .sticky{display:block}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.draw path{stroke-dashoffset:0}.up{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header class="hero" id="top">
+  <div class="bg"><img src="img/group-photo.jpg" alt="About eighty Panic Gym members together on the gym floor, smiling" fetchpriority="high"></div>
+  <div class="wrap top">
+    <a href="#top" aria-label="The Panic Gym, home"><img src="img/logo-pulse-white.png" alt="Panic"></a>
+    <a class="btn" href="#book">Book a meeting with a coach</a>
+  </div>
+  <div class="wrap copy">
+    <h1>Don't panic.<br>You'll <span>fit right in.</span></h1>
+    <svg class="pulse draw" viewBox="0 0 640 34" aria-hidden="true"><path pathLength="1" d="M0 22 H230 L250 3 L272 32 L286 22 H640"/></svg>
+    <p>New to training or ready for a push, you'll find coaches who know your name and a whole room cheering you on, right here in Melton Mowbray.</p>
+    <a class="btn" href="#book">Book a meeting with a coach</a>
+  </div>
+</header>
+
+<main>
+<section class="reasons" id="why">
+  <svg class="spine" aria-hidden="true"><path class="ghost"/><path class="live"/></svg>
+  <div class="wrap">
+    <div class="intro up">
+      <h2>Why you'll love it here</h2>
+      <p class="lead">Coaching people in Melton Mowbray for over 11 years. Here's what you get when you join.</p>
+    </div>
+
+    <article class="beat up">
+      <div class="ph"><img src="img/coach-briefing.jpg" alt="A Panic coach explaining the session to the class" loading="lazy" style="object-position:50% 20%"></div>
+      <div class="txt">
+        <h3>Coaches who know your name</h3>
+        <p>Every class has a coach watching how you move. They tell you what to change, what to try next and when you're ready for more weight. You'll never be left guessing.</p>
+        <a class="btn" href="#book">Book a meeting with a coach</a>
+      </div>
+    </article>
+
+    <article class="beat up">
+      <div class="ph"><img src="img/kettlebell-mo.jpg" alt="A member pressing a kettlebell overhead" loading="lazy"></div>
+      <div class="txt">
+        <h3>Train for life, not the mirror</h3>
+        <p>You'll get stronger and fitter for the things you do every day: carrying the shopping, playing with the kids, staying active as you get older. Looking better is a nice side effect.</p>
+        <blockquote>"I've never felt pressured, only encouraged, even with bad knees."<cite>Mo, member for four years</cite></blockquote>
+        <a class="btn" href="#book">Book a meeting with a coach</a>
+      </div>
+    </article>
+
+    <article class="beat wide up">
+      <div class="ph"><img src="img/cheering.jpg" alt="Members sitting on the floor cheering someone on" loading="lazy"></div>
+      <div class="txt">
+        <h3>You won't do it on your own</h3>
+        <p>You'll make friends, have a laugh and train next to people who notice when you're missing. That's why our members keep turning up, and why they get results.</p>
+        <a class="btn" href="#book">Book a meeting with a coach</a>
+      </div>
+    </article>
+
+    <article class="beat up">
+      <div class="ph"><img src="img/snatch.jpg" alt="A member lifting a barbell overhead" loading="lazy" style="object-position:50% 15%"></div>
+      <div class="txt">
+        <h3>Already fit? We'll push you further</h3>
+        <p>Heavier lifts, gymnastics skills and our Friday Compete session. Your coach will set you goals and help you hit them, so you keep getting better.</p>
+        <a class="btn" href="#book">Book a meeting with a coach</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="course" id="intro">
+  <div class="wrap">
+    <div class="head up">
+      <h2>Your first 28 days</h2>
+      <p class="lead">New to us? You'll start with our Intro Course: a small group of people at your level, two coached sessions a week for four weeks. We cap each group at 18, so you get proper coaching.</p>
+    </div>
+    <div class="weeks up">
+      <svg viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path class="beatline" d="M0 30 H60 L80 6 L100 54 L112 30 H360 L380 6 L400 54 L412 30 H660 L680 6 L700 54 L712 30 H960 L980 6 L1000 54 L1012 30 H1200"/></svg>
+      <div class="week"><b>Week 1</b><span>Meet your group and learn the basic moves, slowly and properly.</span></div>
+      <div class="week"><b>Week 2</b><span>Add a little weight and pace. Your coach shows you how to scale anything.</span></div>
+      <div class="week"><b>Week 3</b><span>Your fitness and confidence start to show. You'll notice the difference.</span></div>
+      <div class="week"><b>Week 4</b><span>Ready for classes, with friends you already know and a plan for what's next.</span></div>
+    </div>
+    <div class="foot up">
+      <p>It starts with a chat. Book a meeting with a coach, tell us your goals, and we'll find the right intake for you.</p>
+      <a class="btn" href="#book">Book a meeting with a coach</a>
+    </div>
+  </div>
+</section>
+
+<section class="proof" id="reviews">
+  <div class="bg"><img src="img/front-squat.jpg" alt="Members squatting during a class" loading="lazy"></div>
+  <div class="wrap">
+    <h2 class="up">What members say</h2>
+    <div class="quotes" id="quotes" tabindex="0" aria-label="Google reviews">
+      <div class="q"><p>"Great coaches help you improve and you always get support from everyone."</p><span>Nicolette, trains 4 times a week · Google review</span></div>
+      <div class="q"><p>"She caters to everyone's needs and abilities and gives excellent direction."</p><span>Stuart, about coach Alice · Google review</span></div>
+      <div class="q"><p>"It's definitely been the best gym experience I've ever had."</p><span>Ollie · Google review</span></div>
+      <div class="q"><p>"Amazing first class this morning. The coach helped me all the way through."</p><span>Richard · Google review</span></div>
+      <div class="q"><p>"Fantastic gym. Friendly coaches and members."</p><span>Jessica · Google review</span></div>
+    </div>
+    <div class="ctl">
+      <button type="button" id="qprev" aria-label="Previous review">←</button>
+      <button type="button" id="qnext" aria-label="Next review">→</button>
+      <small>Rated 5.0 on Google</small>
+      <a class="btn" href="#book">Book a meeting with a coach</a>
+    </div>
+  </div>
+</section>
+
+<section class="week-tt" id="timetable">
+  <div class="wrap">
+    <div class="tt-head up">
+      <h2>Your week at Panic</h2>
+      <p class="lead">Early mornings, lunchtimes and evenings, plus weekend sessions. Every class is coached.</p>
+    </div>
+    <table class="tt up">
+      <tr><th>Monday</th><td>6am Metcon · 7am Metcon · 9.30am Metcon · 12pm Sweat · 5pm Metcon · 6pm Sweat · 7pm Metcon</td></tr>
+      <tr><th>Tuesday</th><td>6am Metcon · 7am Metcon · 9.30am Metcon · 12pm Move · 5pm Sweat · 6pm Metcon · <em>7pm Intro Course</em></td></tr>
+      <tr><th>Wednesday</th><td>6am Metcon · 7am Metcon · 9.30am Metcon · 12pm Sweat · 5pm Metcon · 6pm Sweat · 7pm Metcon</td></tr>
+      <tr><th>Thursday</th><td>6am Metcon · 7am Metcon · 9.30am Metcon · 12pm Move · 5pm Sweat · 6pm Gymnastics · 7pm Metcon</td></tr>
+      <tr><th>Friday</th><td>6am Metcon · 7am Metcon · 9.30am Metcon · 12pm Sweat · 5pm Metcon · 6pm Compete</td></tr>
+      <tr><th>Saturday</th><td>8.30am Sweat · 9.15am Sweat · 10am Metcon</td></tr>
+      <tr><th>Sunday</th><td><em>8.30am Intro Course</em> · 9.30am Metcon</td></tr>
+    </table>
+    <div class="classes up">
+      <div><b>Metcon</b><span>Strength and fitness in one hour. Our main class.</span></div>
+      <div><b>Sweat</b><span>Fast paced cardio and conditioning, no heavy lifting.</span></div>
+      <div><b>Move</b><span>Mobility and stretching, so you feel better and move freely.</span></div>
+      <div><b>Gymnastics</b><span>Pull ups, handstands and bodyweight skills, step by step.</span></div>
+      <div><b>Compete</b><span>For members who want to test themselves and train harder.</span></div>
+    </div>
+    <a class="btn dark up" href="#book">Book a meeting with a coach</a>
+  </div>
+</section>
+
+<section class="coaches" id="coaches">
+  <div class="wrap grid">
+    <div class="ph up"><img src="img/playsport-main.jpg" alt="A coached deadlift class at Panic" loading="lazy" style="object-position:62% 50%"></div>
+    <div class="up">
+      <h2>Meet your coaches</h2>
+      <p class="lead" style="margin-top:18px">Full time coaches with thousands of hours on the gym floor. You'll see the same friendly faces every week.</p>
+      <ul>
+        <li><b>Lewis Wardle</b><span>Owner. Opened Panic in 2016 and still coaches.</span></li>
+        <li><b>Steph Buxton</b><span>Runs the gym day to day, classes and personal training.</span></li>
+        <li><b>Tom Bendle</b><span>Strength and conditioning, sport science degree.</span></li>
+        <li><b>Dan McGill</b><span>Evening and weekend classes, big on technique.</span></li>
+        <li><b>Ally Nix</b><span>Nutrition coach, one to one.</span></li>
+      </ul>
+      <a class="btn dark" href="#book">Book a meeting with a coach</a>
+    </div>
+  </div>
+</section>
+
+<section class="book" id="book">
+  <div class="wrap grid">
+    <div class="up">
+      <h2>Book a meeting with a coach</h2>
+      <p class="lead">A relaxed 30 minute chat at the gym. It's not a workout, so come as you are.</p>
+      <ol>
+        <li><b>Pick a time</b><span>It takes a minute.</span></li>
+        <li><b>Have a chat with a coach</b><span>Tell us your goals, your week and any injuries.</span></li>
+        <li><b>Start with people at your level</b><span>Join the next Intro Course, or go straight into classes if you're already training.</span></li>
+      </ol>
+      <div class="where"><b>The Panic Gym, Unit 24 to 26 Pate Road, Leicester Road Industrial Estate, Melton Mowbray LE13 0RG</b><br><a href="https://www.google.com/maps/search/?api=1&query=The+Panic+Gym+Pate+Road+Melton+Mowbray" target="_blank" rel="noopener">Open in Google Maps</a></div>
+    </div>
+    <div class="form up">
+      <div data-gymgrow-form="free-consultation"></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <img src="img/logo-pulse-white.png" alt="Panic">
+      <p>Don't panic. You'll fit right in.</p>
+    </div>
+    <div>
+      <h4>Find us</h4>
+      <ul>
+        <li>Unit 24 to 26 Pate Road, Melton Mowbray LE13 0RG</li>
+        <li><a href="tel:07944214971">07944 214971</a></li>
+        <li><a href="https://www.instagram.com/thepanicgym/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/thepanicgym" target="_blank" rel="noopener">Facebook</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Opening hours</h4>
+      <ul>
+        <li>Monday to Friday: 6am to 8pm</li>
+        <li>Saturday: 8.30am to 1pm</li>
+        <li>Sunday: 8.30am to 12.30pm</li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky"><a class="btn" href="#book">Book a meeting with a coach</a></div>
+
+<script src="https://revenueos.gymgrow.ai/embed.js" data-gymgrow-chat="the-panic-gym" async></script>
+<script>
+{
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Fade sections in once
+  const ups = document.querySelectorAll('.up');
+  if (!reduce && 'IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
+    ups.forEach(el => io.observe(el));
+  } else ups.forEach(el => el.classList.add('in'));
+
+  // The pulse: one line down the reasons, with a heartbeat beside each heading, drawn as you scroll
+  const sec = document.getElementById('why'), spine = sec.querySelector('.spine'), ghost = spine.querySelector('.ghost'), live = spine.querySelector('.live');
+  const build = () => {
+    const top = sec.getBoundingClientRect().top + scrollY, x = 20, w = 18;
+    let d = `M${x} 0`;
+    sec.querySelectorAll('.beat h3').forEach(h => {
+      const y = h.getBoundingClientRect().top + scrollY - top + h.offsetHeight / 2;
+      d += ` V${y - 14} L${x + w} ${y - 4} L${x - w * .7} ${y + 14} L${x} ${y + 24}`;
+    });
+    d += ` V${sec.offsetHeight}`;
+    spine.setAttribute('height', sec.offsetHeight);
+    ghost.setAttribute('d', d); live.setAttribute('d', d);
+    const len = live.getTotalLength();
+    live.style.strokeDasharray = len; live.dataset.len = len;
+    tick();
+  };
+  const tick = () => {
+    const len = +live.dataset.len || 0, r = sec.getBoundingClientRect();
+    const p = reduce ? 1 : Math.min(1, Math.max(0, (innerHeight * .6 - r.top) / r.height));
+    live.style.strokeDashoffset = len * (1 - p);
+  };
+  addEventListener('scroll', tick, { passive: true });
+  addEventListener('resize', build);
+  addEventListener('load', build);
+  if (document.fonts) document.fonts.ready.then(build);
+  build();
+
+  // Reviews: arrows and keys
+  const q = document.getElementById('quotes');
+  const step = dir => q.scrollBy({ left: dir * q.clientWidth * .9, behavior: 'smooth' });
+  document.getElementById('qprev').onclick = () => step(-1);
+  document.getElementById('qnext').onclick = () => step(1);
+  q.addEventListener('keydown', e => { if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1); });
+
+  // Sticky booking button on phones: after the hero, hidden at the form
+  const sticky = document.getElementById('sticky'), hero = document.querySelector('.hero'), book = document.getElementById('book');
+  let pastHero = false, atBook = false;
+  const upd = () => sticky.classList.toggle('show', pastHero && !atBook);
+  new IntersectionObserver(([e]) => { pastHero = !e.isIntersecting; upd(); }).observe(hero);
+  new IntersectionObserver(([e]) => { atBook = e.isIntersecting; upd(); }).observe(book);
+}
+</script>
+</body>
+</html>

@@ -8,6 +8,7 @@ One folder per client site or landing page, served as static files by Vercel.
 - crossfit-crawley/ : CrossFit Crawley (Sean Louw, Tilgate Forest). One page homepage; photos load from their current Wodify site for now.
 - koncpt/ : KONCPT (Hannah Travis, Summit Training), reformer Pilates in Ulverston. Launch landing page with direct checkout (GrowHQ embed to come). Images from their Instagram @bykoncpt.
 - crossfit-esher/ : CrossFit Esher (Lizzie Fisher, Imber Court, Esher). One page homepage; photos and logo load from their current Wix site for now (copy them before Wix is cancelled).
+- panic-gym/ : The Panic Gym (Lewis Wardle, Melton Mowbray). One page homepage, "the pulse" idea, Barlow Condensed. Photos copied from panicgym.com (Wix) and their PlaySport listing. noindex until Tara says go.
 - style-lab/lululemon-x-bootybox/ : style experiment (not a client site), the Lululemon gym template crossed with BootyBox, using BootyBox's real photos and facts. noindex. Hero A and Hero B via ?hero=b.
 - crossfit-harrogate/ : CrossFit Harrogate (Ryan Tansley, Hornbeam Park). One page pitch homepage (Dec 2026), noindex. Photos from our old Gym-Grow/cf-harrogate site. ?fonts=1 shows a heading font picker for review.
 - u-gym/ : U-GYM (Henry Armer, The Roxy, Ulverston). £28 for 28 days offer landing page for sell by chat (Dec 2026), noindex. Exo 2 headings, logo charcoal and green. The form opens WhatsApp to U-GYM's GrowHQ WhatsApp number (sell by chat); swap for a GrowHQ checkout once a £28 plan exists. No photos yet.
