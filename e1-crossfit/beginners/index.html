@@ -54,6 +54,9 @@ details p{margin:12px 0 0;color:var(--soft);max-width:62ch}
 .close{text-align:center}.close h2{margin-bottom:18px}.close .pay{align-items:center}.close .terms{margin:0 auto}
 .close .price{font-size:20px;margin:0 0 30px;opacity:.85}
 footer{padding:40px max(6vw,22px) 120px;font-size:13px;color:var(--soft);text-align:center}
+.hero-bg{max-width:none;position:relative;background:linear-gradient(90deg,rgba(0,0,0,.82) 0%,rgba(0,0,0,.62) 42%,rgba(0,0,0,.12) 75%),var(--hbg) var(--hpos)/cover no-repeat;color:#fff;padding-left:max(6vw,22px);padding-right:max(6vw,22px)}
+.hero-bg>div{max-width:640px}.hero-bg .line,.hero-bg .pays,.hero-bg .terms,.hero-bg .unsure{color:rgba(255,255,255,.85)}.hero-bg .unsure a{color:#fff}
+.photo{height:min(70vh,640px);overflow:hidden}.photo img{width:100%;height:100%;object-fit:cover;display:block}
 .stick{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:9;transform:translateY(150%);transition:transform .3s ease;display:none}
 .stick.on{transform:none}.stick .btn{width:100%;box-shadow:0 12px 30px -10px rgba(0,0,0,.45)}
 @media (max-width:820px){
@@ -62,6 +65,8 @@ footer{padding:40px max(6vw,22px) 120px;font-size:13px;color:var(--soft);text-al
  .whys{grid-template-columns:1fr}.gets li{grid-template-columns:1fr;gap:4px}
  .owner{grid-template-columns:1fr}.btn{width:100%}.pay{align-items:stretch}
  .stick{display:block}
+ .hero-bg{background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,.55) 40%,rgba(0,0,0,.9) 100%),var(--hbg) var(--hpos)/cover no-repeat;align-content:end}
+ .photo{height:46vh}
  .top .small{display:none}
  iframe[title="Chat"][style*="width: 76px"]{bottom:calc(92px + env(safe-area-inset-bottom,0px))!important}
 }
@@ -71,7 +76,7 @@ iframe[title="Chat"]{color-scheme:dark!important}
 <body>
 <header class="top"><a class="brand" href="#">E1 CrossFit</a><a class="small" href="https://revenueos.gymgrow.ai/buy/e1-crossfit/go?plan=3550ca05-86a4-453b-ba0e-eaf566f3ea11&amp;color=FF43B4&amp;font=Roboto%20Condensed">Start for £192</a></header>
 <main>
-<section class="hero" id="top">
+<section class="hero hero-bg" style="--hbg:url(img/hero.jpg);--hpos:center 40%" id="top">
  <div>
   <h1>4 weeks of CrossFit for <em>£192</em>.</h1>
   <p class="line">Learn every move with a coach beside you, at your pace, from your very first class.</p>
@@ -89,6 +94,7 @@ iframe[title="Chat"]{color-scheme:dark!important}
  <ul class="gets"><li><b>Unlimited classes for 4 weeks</b><span>Come as often as you like. The more you come, the faster it clicks.</span></li><li><b>A coach with you every class</b><span>Someone shows you each move and watches your form, so you never have to guess.</span></li><li><b>Every workout fitted to you</b><span>Lighter, shorter or slower when you need it. You&#x27;ll still train next to everyone else.</span></li><li><b>One payment, nothing to sign</b><span>Pay once and you&#x27;re in. No contract.</span></li></ul>
  <a class="btn" href="https://revenueos.gymgrow.ai/buy/e1-crossfit/go?plan=3550ca05-86a4-453b-ba0e-eaf566f3ea11&amp;color=FF43B4&amp;font=Roboto%20Condensed">Start my 4 weeks</a>
 </div></section>
+<section class="photo"><img src="img/about.jpg" alt="A coach leading a packed class at E1 CrossFit" style="object-position:center 45%" loading="lazy"></section>
 <section class="band"><div class="wrap">
  <h2>Why you'll <em>love</em> it.</h2>
  <div class="whys"><div class="why"><h3>You&#x27;ll stop guessing</h3><p>No more wandering round a gym wondering what to do. Turn up and the plan is ready.</p></div><div class="why"><h3>You&#x27;ll have people to train with</h3><p>Classes are better than training alone. Someone notices when you&#x27;re not there.</p></div><div class="why"><h3>You&#x27;ll feel the change</h3><p>Lifting more, moving better, getting less out of breath. You&#x27;ll notice it within weeks.</p></div></div>
