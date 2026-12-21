@@ -1,0 +1,14 @@
+{
+  "rewrites": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "crossfitesher.co.uk" }],
+      "destination": "/crossfit-esher/:path*"
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.crossfitesher.co.uk" }],
+      "destination": "/crossfit-esher/:path*"
+    }
+  ]
+}
