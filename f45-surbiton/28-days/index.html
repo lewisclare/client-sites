@@ -46,7 +46,9 @@ blockquote{margin:0 0 40px;font-family:'Barlow Condensed',Impact,sans-serif;font
 blockquote cite{display:block;font:600 15px/1.4 Inter,system-ui,sans-serif;font-style:normal;margin-top:14px;opacity:.7}
 .owner{display:grid;grid-template-columns:auto 1fr;gap:clamp(24px,4vw,48px);align-items:center}
 .face{width:clamp(120px,16vw,190px);aspect-ratio:1;border-radius:50%;object-fit:cover}
-.face.ph{display:grid;place-items:center;background:var(--accent);color:var(--btnink);font-family:'Barlow Condensed',Impact,sans-serif;font-size:48px;font-weight:800}
+.face.ph{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;text-align:center;padding:14px;background:var(--accent);color:var(--btnink);border:3px dashed currentColor;outline:6px solid var(--accent)}
+.face.ph span{font-family:'Barlow Condensed',Impact,sans-serif;font-size:clamp(34px,4vw,48px);font-weight:800;line-height:1}
+.face.ph small{font:700 13px/1.2 Inter,system-ui,sans-serif;text-transform:uppercase;letter-spacing:.06em;max-width:11ch}
 .owner h2{margin-bottom:16px}.owner p{margin:0 0 26px;color:var(--soft);max-width:52ch}
 details{border-top:1px solid var(--line);padding:22px 0}details:last-of-type{border-bottom:1px solid var(--line);margin-bottom:44px}
 summary{cursor:pointer;font-weight:700;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:20px}
@@ -103,7 +105,7 @@ iframe[title="Chat"]{color-scheme:dark!important}
 </div></section>
 
 <section class="band alt"><div class="wrap narrow owner">
- <div class="face ph" aria-hidden="true">FK</div>
+ <div class="face ph"><span>FK</span><small>Coach photo needed</small></div>
  <div><h2>Your <em>Surbiton</em> coaches.</h2><p>Flo and the team will welcome you in your first class and make sure every session suits you.</p><a class="btn" href="https://revenueos.gymgrow.ai/buy/f45-training-surbiton/go?plan=PLAN_ID_FROM_GROW_HQ&amp;color=E2231A&amp;font=Barlow%20Condensed">Start my 28 days</a></div>
 </div></section>
 <section class="band"><div class="wrap narrow">
