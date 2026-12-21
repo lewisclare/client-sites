@@ -63,6 +63,30 @@ p{margin:0}
 .beat blockquote cite{display:block;font-style:normal;color:var(--soft);font-size:15px;margin-top:8px}
 .beat .btn{margin-top:30px}
 
+/* PATHS */
+.paths{background:var(--paper);padding:clamp(80px,10vw,140px) 0}
+.paths .grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,80px);align-items:start}
+.paths .lead{margin-top:18px}
+.picks{display:grid;gap:12px;margin-top:36px}
+.pick{display:flex;justify-content:space-between;align-items:center;gap:16px;width:100%;text-align:left;font:700 clamp(28px,3vw,40px)/1 var(--display);color:var(--ink);background:transparent;border:1.5px solid var(--line);border-radius:16px;padding:22px 24px;cursor:pointer;transition:background .2s,border-color .2s}
+.pick small{display:block;font:500 15px/1.4 var(--body);color:var(--soft);margin-top:8px}
+.pick i{font-style:normal;font:600 22px/1 var(--body);opacity:.35;transition:opacity .2s,transform .2s}
+.pick:hover{border-color:var(--sage-d)}
+.pick[aria-selected="true"]{background:var(--black);border-color:var(--black);color:var(--chalk)}
+.pick[aria-selected="true"] small{color:#bdbcb8}
+.pick[aria-selected="true"] i{opacity:1;color:var(--sage);transform:translateX(4px)}
+.panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,3vw,40px);align-items:center}
+.panel[hidden]{display:none}
+.panel .ph{border-radius:20px;overflow:hidden;aspect-ratio:4/5;background:#ddd}
+.panel .ph img{width:100%;height:100%;object-fit:cover}
+.panel h3{font-size:clamp(34px,3.6vw,48px)}
+.panel p{margin-top:16px;color:var(--soft)}
+.panel ul{list-style:none;padding:0;margin:22px 0 28px;display:grid;gap:12px}
+.panel li{padding-left:22px;position:relative}
+.panel li::before{content:"";position:absolute;left:0;top:.62em;width:10px;height:2px;background:var(--sage-d)}
+.panel.show{animation:panelin .45s ease}
+@keyframes panelin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
 /* INTRO COURSE */
 .course{background:var(--black);color:var(--chalk);padding:clamp(80px,10vw,140px) 0;position:relative;overflow:hidden}
 .course .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end}
@@ -157,6 +181,8 @@ footer a{text-decoration:none}footer a:hover{color:var(--chalk)}
   .beat:nth-of-type(even) .ph{order:0}
   .beat .ph{aspect-ratio:4/5}
   .beat.wide .ph{aspect-ratio:4/3}
+  .paths .grid,.panel{grid-template-columns:1fr}
+  .panel .ph{aspect-ratio:4/3}
   .course .head,.tt-head,.coaches .grid,.book .grid{grid-template-columns:1fr}
   .weeks{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:10px}
   .weeks svg{display:none}
@@ -235,6 +261,47 @@ footer a{text-decoration:none}footer a:hover{color:var(--chalk)}
         <a class="btn" href="#book">Book a meeting with a coach</a>
       </div>
     </article>
+  </div>
+</section>
+
+<section class="paths" id="paths">
+  <div class="wrap grid">
+    <div class="up">
+      <h2>What are you looking for?</h2>
+      <p class="lead">Pick the one that sounds like you. Either way, it starts with a chat with a coach.</p>
+      <div class="picks" role="tablist" aria-label="What are you looking for?">
+        <button class="pick" type="button" role="tab" id="t-group" aria-controls="p-group" aria-selected="true" data-path="group"><span>Group classes<small>Coached classes with people at your level</small></span><i aria-hidden="true">&rarr;</i></button>
+        <button class="pick" type="button" role="tab" id="t-pt" aria-controls="p-pt" aria-selected="false" data-path="pt"><span>1-1 personal training<small>A coach just for you</small></span><i aria-hidden="true">&rarr;</i></button>
+      </div>
+    </div>
+    <div>
+      <div class="panel show" id="p-group" role="tabpanel" aria-labelledby="t-group">
+        <div class="ph"><img src="img/bikes.jpg" alt="Members on the bikes together in a class" loading="lazy" style="object-position:6% 50%"></div>
+        <div>
+          <h3>Train with people who cheer you on</h3>
+          <p>Your coach shows you how to make every session fit you, so you get fitter and stronger week by week, with friends around you.</p>
+          <ul>
+            <li>New to training? Start with our 28 day Intro Course, in a small group at your level.</li>
+            <li>Already training? Go straight into classes and we'll push you further.</li>
+            <li>Classes every day, from Metcon and Sweat to Move and Gymnastics.</li>
+          </ul>
+          <a class="btn" href="#book" data-path="group">Book a meeting with a coach</a>
+        </div>
+      </div>
+      <div class="panel" id="p-pt" role="tabpanel" aria-labelledby="t-pt" hidden>
+        <div class="ph"><img src="img/member-smile.jpg" alt="A smiling member on the gym floor" loading="lazy" style="object-position:50% 25%"></div>
+        <div>
+          <h3>A plan and a coach that's all yours</h3>
+          <p>Got a big goal, or want every minute built around you? Your coach plans each session around what you want to achieve and stays by your side the whole way.</p>
+          <ul>
+            <li>A plan built around your goals, your week and any injuries.</li>
+            <li>Have it on its own, or on top of group classes.</li>
+            <li>Want help with food too? Ally, our nutrition coach, works 1-1 with you.</li>
+          </ul>
+          <a class="btn" href="#book" data-path="pt">Book a meeting with a coach</a>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -330,7 +397,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--chalk)}
       <ol>
         <li><b>Pick a time</b><span>It takes a minute.</span></li>
         <li><b>Have a chat with a coach</b><span>Tell us your goals, your week and any injuries.</span></li>
-        <li><b>Start with people at your level</b><span>Join the next Intro Course, or go straight into classes if you're already training.</span></li>
+        <li id="step3"><b>Start with people at your level</b><span>Join the next Intro Course, or go straight into classes if you're already training.</span></li>
       </ol>
       <div class="where"><b>The Panic Gym, Unit 24 to 26 Pate Road, Leicester Road Industrial Estate, Melton Mowbray LE13 0RG</b><br><a href="https://www.google.com/maps/search/?api=1&query=The+Panic+Gym+Pate+Road+Melton+Mowbray" target="_blank" rel="noopener">Open in Google Maps</a></div>
     </div>
@@ -421,6 +488,19 @@ footer a{text-decoration:none}footer a:hover{color:var(--chalk)}
   new IntersectionObserver(([e]) => { pastHero = !e.isIntersecting; upd(); }).observe(hero);
   new IntersectionObserver(([e]) => { atBook = e.isIntersecting; upd(); }).observe(book);
 }
+</script>
+<script>
+(function(){
+  var step={group:['Start with people at your level',"Join the next Intro Course, or go straight into classes if you're already training."],
+            pt:['Start your 1-1 sessions','Your coach builds your plan around you.']};
+  function pick(k){
+    document.querySelectorAll('.pick').forEach(function(b){var on=b.dataset.path===k;b.setAttribute('aria-selected',on);});
+    document.querySelectorAll('.panel').forEach(function(p){var on=p.id==='p-'+k;p.hidden=!on;p.classList.toggle('show',on);});
+    var li=document.getElementById('step3'); if(li){li.querySelector('b').textContent=step[k][0];li.querySelector('span').textContent=step[k][1];}
+  }
+  document.querySelectorAll('.pick').forEach(function(b){b.addEventListener('click',function(){pick(b.dataset.path);if(innerWidth<760){document.getElementById('p-'+b.dataset.path).scrollIntoView({behavior:'smooth',block:'start'})}})});
+  document.querySelectorAll('.panel .btn').forEach(function(a){a.addEventListener('click',function(){pick(a.dataset.path)})});
+})();
 </script>
 </body>
 </html>
