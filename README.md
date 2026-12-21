@@ -17,3 +17,4 @@ One folder per client site or landing page, served as static files by Vercel.
 - keep-fit-studios/ : Keep Fit Studios (Kayleigh, Glasgow). November 2026 pitch build, Next.js static export (basePath /keep-fit-studios), source bundle in project files client-site-audit/. noindex, placeholder photos.
 - summit-training/ : Summit Training (Ulverston). November 2026 pitch build, same setup. noindex, placeholder photos.
 - crossfit-wadebridge/ : CrossFit Wadebridge Four Kings. November 2026 pitch build, same setup. noindex, placeholder photos.
+- gym-1971/ : Gym 1971 (Martin Flanagan, South Wimbledon). Homepage v4, noindex, from project files gym-1971/site-v4.
