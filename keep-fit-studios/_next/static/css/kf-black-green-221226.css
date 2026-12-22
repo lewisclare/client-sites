@@ -22,3 +22,11 @@ header:not(.bg-cream\/95) a.text-plum,header:not(.bg-cream\/95) svg.text-plum{co
 header:not(.bg-cream\/95) .text-ink\/75{color:rgba(255,255,255,.8)}
 header:not(.bg-cream\/95) .hover\:text-berry:hover{color:#5dc441}
 header:not(.bg-cream\/95) a .text-berry{color:#5dc441}
+
+/* Real photos from Keep Fit's Instagram (22/12/2026) */
+.kfp,#top>section:first-child .aspect-\[4\/5\]>div,#train article:nth-child(1) .img-wipe>div,#train article:nth-child(2) .img-wipe>div,#train article:nth-child(4) .img-wipe>div{background-size:cover;background-repeat:no-repeat}
+#top>section:first-child .aspect-\[4\/5\]>div{background-image:url(/keep-fit-studios/img/hero-boxing.jpg);background-position:42% center}
+#train article:nth-child(1) .img-wipe>div{background-image:url(/keep-fit-studios/img/group.jpg);background-position:center bottom}
+#train article:nth-child(2) .img-wipe>div{background-image:url(/keep-fit-studios/img/strength.jpg);background-position:center top}
+#train article:nth-child(4) .img-wipe>div{background-image:url(/keep-fit-studios/img/boxing.jpg);background-position:center top}
+#top>section:first-child .aspect-\[4\/5\]>div>*,#train article:nth-child(1) .img-wipe>div>*,#train article:nth-child(2) .img-wipe>div>*,#train article:nth-child(4) .img-wipe>div>*{display:none}
