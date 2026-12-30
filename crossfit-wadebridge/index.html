@@ -55,12 +55,12 @@ p{margin:0}
 
 /* hero */
 .hero{position:relative;min-height:100vh;min-height:100lvh;color:#fff;display:flex;align-items:flex-end;background:var(--night)}
-.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 30%}
+.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 35%}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 40%,rgba(0,0,0,.72) 100%)}
 .hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:clamp(48px,9vh,96px)}
 .hero h1{max-width:11ch}
 .hero p{font-size:clamp(18px,1.6vw,21px);max-width:34ch;margin:22px 0 34px;color:#EDEAE5}
-@media(max-width:700px){.hero>img{object-position:40% 50%}}
+@media(max-width:700px){.hero picture img{object-position:55% 70%}}
 
 /* mission */
 .mission{background:var(--chalk);padding:clamp(96px,14vw,170px) 0 0;overflow:hidden}
@@ -146,15 +146,17 @@ p{margin:0}
 .coach p{font-size:16px;color:var(--soft);margin-top:10px}
 
 /* book */
-.book{background:var(--plum);color:#fff;padding:clamp(96px,12vw,150px) 0}
+.book{background:#121417;color:#fff;padding:clamp(96px,12vw,150px) 0}
 .book .grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(36px,6vw,90px);align-items:start}
-.book p.lead{font-size:19px;margin-top:22px;color:#FFF1F2;max-width:34ch}
+.book p.lead{font-size:19px;margin-top:22px;color:#D9D6D2;max-width:34ch}
 .book ul{list-style:none;padding:0;margin:36px 0 0;display:grid;gap:14px}
-.book li{display:flex;gap:14px;font-size:17px;color:#FFF1F2}
+.book li{display:flex;gap:14px;font-size:17px;color:#D9D6D2}
 .book li b{color:#fff;font-weight:600;min-width:70px}
+.book li span{overflow-wrap:anywhere}
 .formbox [data-gymgrow-form]{overflow:hidden;border-radius:12px}.formbox [data-gymgrow-form] iframe{margin-top:-70px}
 .fallback{padding:clamp(18px,3vw,36px)}.fallback p{color:var(--soft);margin:12px 0 28px}
-.formbox{background:#fff;color:var(--ink);border-radius:22px;padding:clamp(14px,2vw,22px);min-height:640px}
+.formbox{background:#121417;color:#fff;border-radius:16px;padding:8px 4px;min-height:640px}
+.fallback p{color:var(--fog)}
 @media(max-width:860px){.book .grid{grid-template-columns:1fr}}
 
 footer{background:var(--night);color:var(--fog);padding:64px 0 120px;font-size:15px}
@@ -177,6 +179,14 @@ footer .est{margin-top:16px;max-width:30ch}
 .rv.on{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.suits i{transform:none;opacity:1;transition:none}html{scroll-behavior:auto}}
 
+
+/* readable text on big screens (Tara 21/12) */
+.hero p{font-size:clamp(19px,1.7vw,24px)}
+.mission .side p,.reasons .intro p,.reason p,.week .head p,.coaches .head p,.book p.lead{font-size:clamp(19px,1.55vw,23px);max-width:40ch}
+.proof .more p{font-size:clamp(19px,1.5vw,22px)}
+.classes p{font-size:clamp(17px,1.3vw,20px)}
+.coach p,.book li{font-size:clamp(16px,1.2vw,18px)}
+
 /* font picker (review only, remove before sharing) */
 .fontpick{position:fixed;top:84px;right:14px;z-index:60;background:#fff;color:var(--ink);border-radius:16px;padding:14px;box-shadow:0 12px 40px rgba(0,0,0,.25);font:14px/1.3 var(--body);width:210px}
 .fontpick b{display:block;margin-bottom:8px}
@@ -198,7 +208,7 @@ footer .est{margin-top:16px;max-width:30ch}
 </header>
 
 <section class="hero" id="top">
-  <img src="https://irp.cdn-website.com/7653a370/dms3rep/multi/opt/alisa-smile-group-HiiT-image-3-1920w.jpg" alt="Members sit on the floor smiling after a workout while their coach checks in" fetchpriority="high">
+  <picture><source media="(min-width:701px)" srcset="https://irp.cdn-website.com/7653a370/dms3rep/multi/opt/emily+image+4-1920w.jpg"><img src="https://irp.cdn-website.com/7653a370/dms3rep/multi/opt/alisa-smile-group-HiiT-image-3-1920w.jpg" alt="Members smiling and cheering together after a class" fetchpriority="high"></picture>
   <div class="wrap">
     <h1>The best hour of your day.</h1>
     <p>Coached CrossFit and fitness classes in Wadebridge. A coach shows you what to do in every session, whether it's your first class or you're chasing a new PB.</p>
@@ -210,8 +220,8 @@ footer .est{margin-top:16px;max-width:30ch}
   <div class="wrap">
     <div class="grid">
       <div class="rv">
-        <blockquote>"An hour where you can <em>switch off</em>, de-stress and give yourself an hour to yourself."</blockquote>
-        <div class="who"><img src="https://irp.cdn-website.com/7653a370/dms3rep/multi/opt/emily+squat+-+me+coaching+-+PT+image+3-640w.jpg" alt="Jono Whitehead coaching a squat"><span><b>Jono Whitehead</b>, owner and head coach</span></div>
+        <blockquote>"One of the best hours of your day. A time when you can <em>switch off</em> and give yourself an hour to yourself."</blockquote>
+        <div class="who"><span><b>The Four Kings coaches</b></span></div>
       </div>
       <div class="side rv">
         <p>That's what you get here. Work, kids and life stay outside the door. For one hour someone else does the planning, and all you have to do is turn up.</p>
@@ -220,10 +230,10 @@ footer .est{margin-top:16px;max-width:30ch}
     </div>
   </div>
   <div class="suits" aria-label="What Four Kings is about">
-    <div><i aria-hidden="true">♠</i><b>Coaching</b><span>A coach with you every session</span></div>
-    <div><i aria-hidden="true">♦</i><b>Community</b><span>People who notice when you're missing</span></div>
-    <div><i aria-hidden="true">♣</i><b>Fitness</b><span>Stronger, fitter, moving better</span></div>
-    <div><i aria-hidden="true">♥</i><b>Fun</b><span>The bit that keeps you coming back</span></div>
+    <div><i aria-hidden="true">♠︎</i><b>Coaching</b><span>A coach with you every session</span></div>
+    <div><i aria-hidden="true">♦︎</i><b>Community</b><span>People who notice when you're missing</span></div>
+    <div><i aria-hidden="true">♣︎</i><b>Fitness</b><span>Stronger, fitter, moving better</span></div>
+    <div><i aria-hidden="true">♥︎</i><b>Fun</b><span>The bit that keeps you coming back</span></div>
   </div>
 </section>
 
@@ -237,7 +247,7 @@ footer .est{margin-top:16px;max-width:30ch}
     <div class="reason rv">
       <div class="pic"><img src="https://irp.cdn-website.com/7653a370/dms3rep/multi/opt/me+-+coaching+-+Image+2+middle-1920w.jpg" alt="Jono coaches a member through a lift while the class looks on" loading="lazy" style="object-position:55% 50%"></div>
       <div>
-        <span class="n">♠ Coaching</span>
+        <span class="n">♠︎ Coaching</span>
         <h3>A coach plans every session and shows you how.</h3>
         <p>Walk in and the workout's on the board. Your coach shows you each move, watches how you do it and helps you get it right. Jono is a former CrossFit Games athlete, and he'll still happily spend ten minutes on your squat.</p>
         <div class="cta-row"><a class="btn" href="#book">Book a meeting with a coach</a></div>
@@ -245,9 +255,9 @@ footer .est{margin-top:16px;max-width:30ch}
     </div>
 
     <div class="reason rv">
-      <div class="pic"><img src="https://irp.cdn-website.com/7653a370/dms3rep/multi/opt/me+and+others+-+image+1+1-1920w.JPG" alt="A class gathers round to hear the coach explain the workout" loading="lazy" style="object-position:50% 40%"></div>
+      <div class="pic"><img src="https://irp.cdn-website.com/7653a370/dms3rep/multi/opt/cal+profile+image+4-2880w.jpg" alt="Members and coaches chat together on the gym floor" loading="lazy" style="object-position:50% 45%"></div>
       <div>
-        <span class="n">♦ Community</span>
+        <span class="n">♦︎ Community</span>
         <h3>People here notice when you're missing.</h3>
         <p>You'll train next to the same faces each week, cheer each other through the last minute and grab a coffee in the chill out area after class. Members say it best: the people are "all extremely friendly".</p>
         <div class="cta-row"><a class="btn" href="#book">Book a meeting with a coach</a></div>
@@ -257,7 +267,7 @@ footer .est{margin-top:16px;max-width:30ch}
     <div class="reason rv">
       <div class="pic"><img src="https://irp.cdn-website.com/7653a370/dms3rep/multi/opt/Cardio+charlie+row+-+smiling-1920w.jpg" alt="A member smiles on the rower as his coach watches" loading="lazy" style="object-position:50% 50%"></div>
       <div>
-        <span class="n">♣ Fitness</span>
+        <span class="n">♣︎ Fitness</span>
         <h3>Same workout, your version of it.</h3>
         <p>Brand new or chasing a new PB, every workout can be scaled. Got an old injury or a niggle? Your coach adapts it so you keep training and keep getting better. You'll always get a proper push, never a session that breaks you.</p>
         <div class="cta-row"><a class="btn" href="#book">Book a meeting with a coach</a></div>
@@ -265,11 +275,11 @@ footer .est{margin-top:16px;max-width:30ch}
     </div>
 
     <div class="reason rv">
-      <div class="pic tall"><img src="https://irp.cdn-website.com/7653a370/dms3rep/multi/opt/emily+image+4-1920w.jpg" alt="A member throws her arms up and cheers with the class" loading="lazy" style="object-position:62% 40%"></div>
+      <div class="pic tall"><img src="https://irp.cdn-website.com/7653a370/dms3rep/multi/opt/alisa-smile-group-HiiT-image-3-1920w.jpg" alt="Two members laugh on the floor after a workout" loading="lazy" style="object-position:55% 80%"></div>
       <div>
-        <span class="n">♥ Fun</span>
+        <span class="n">♥︎ Fun</span>
         <h3>You'll actually look forward to it.</h3>
-        <p>Music on, mates around you and a coach who knows your name. Our whole aim is to help you move better and live better, and to have fun doing it. That's why people come back.</p>
+        <p>Friends around you and a coach who knows your name. Our whole aim is to help you move better and live better, and to have fun doing it. That's why people come back.</p>
         <div class="cta-row"><a class="btn" href="#book">Book a meeting with a coach</a></div>
       </div>
     </div>
@@ -386,7 +396,7 @@ footer .est{margin-top:16px;max-width:30ch}
   const I='https://irp.cdn-website.com/7653a370/dms3rep/multi/opt/';
   const coaches=[
     ['me+and+laura-640w.jpg','50% 30%','Jono Whitehead','Owner and head coach','Founded Four Kings in 2019. Former CrossFit Games athlete and a CrossFit Level 3 coach.'],
-    ['cal+-+image+4-640w.jpg','50% 25%','Calum Richards','Coach','Members say he's great at adapting every workout to suit all abilities.'],
+    ['cal+-+image+4-640w.jpg','50% 25%','Calum Richards','Coach',"Members say he's great at adapting every workout to suit all abilities."],
     ['emily+squat+-+me+coaching+-+PT+image+3-640w.jpg','35% 40%','Emily Pryce-Boese','Coach','Bio coming soon.'],
     ['Alisa+-+Profile+-+image+4-640w.jpg','40% 30%','Alisa','Coach','Bio coming soon.']
   ];
