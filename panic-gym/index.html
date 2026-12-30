@@ -33,7 +33,7 @@ p{margin:0}
 .hero .bg img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
 .hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(17,17,17,.45) 0%,rgba(17,17,17,0) 22%,rgba(17,17,17,0) 42%,rgba(17,17,17,.72) 66%,rgba(17,17,17,.92) 100%)}
 .top{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:22px 0}
-.top img{height:44px;width:auto}
+.top img{height:34px;width:auto}
 .top .btn{padding:13px 18px;font-size:15px}
 .hero .copy{position:relative;z-index:2;margin-top:auto;padding-bottom:clamp(40px,7vh,80px)}
 .hero h1{font-size:clamp(58px,9.5vw,132px);line-height:.94}
@@ -132,13 +132,14 @@ p{margin:0}
 
 /* COACHES */
 .coaches{background:var(--paper);padding:clamp(80px,10vw,140px) 0}
-.coaches .grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(30px,6vw,90px);align-items:center}
-.coaches .ph{border-radius:20px;overflow:hidden;aspect-ratio:4/5}
-.coaches .ph img{width:100%;height:100%;object-fit:cover}
-.coaches ul{list-style:none;margin:34px 0 0;padding:0}
-.coaches li{display:flex;justify-content:space-between;gap:20px;padding:16px 0;border-top:1px solid var(--line)}
-.coaches li b{font:700 26px/1.1 var(--display)}
-.coaches li span{color:var(--soft);font-size:15px;text-align:right;max-width:30ch}
+.coaches .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:end;margin-bottom:clamp(36px,5vw,60px)}
+.team{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(14px,1.6vw,22px)}
+.team figure{margin:0}
+.team .ph{border-radius:18px;overflow:hidden;aspect-ratio:3/4;background:#ddd}
+.team img{width:100%;height:100%;object-fit:cover}
+.team figcaption{padding-top:14px}
+.team b{display:block;font:700 26px/1.05 var(--display)}
+.team span{display:block;margin-top:6px;color:var(--soft);font-size:15px;line-height:1.45}
 .coaches .btn{margin-top:34px}
 
 /* BOOK */
@@ -160,7 +161,7 @@ p{margin:0}
 
 footer{background:var(--black);color:#a9a7a2;padding:20px 0 120px;font-size:15px}
 footer .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;padding-top:50px;border-top:1px solid #2a2a2a}
-footer img{height:54px;width:auto;margin-bottom:16px}
+footer img{height:42px;width:auto;margin-bottom:18px}
 footer h4{color:var(--chalk);font:600 16px var(--body);margin:0 0 10px}
 footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
 footer a{text-decoration:none}footer a:hover{color:var(--chalk)}
@@ -176,7 +177,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--chalk)}
   .top .btn{display:none}
   .hero .bg img{object-position:50% 18%}
   .hero .bg::after{background:linear-gradient(180deg,rgba(17,17,17,.45) 0%,rgba(17,17,17,0) 16%,rgba(17,17,17,.15) 30%,rgba(17,17,17,.78) 48%,rgba(17,17,17,.94) 70%)}
-  .top img{height:38px}
+  .top img{height:30px}
   .reasons{--gut:34px}
   .spine{left:8px;width:40px}
   .beat{grid-template-columns:1fr;gap:26px}
@@ -185,7 +186,10 @@ footer a{text-decoration:none}footer a:hover{color:var(--chalk)}
   .beat.wide .ph{aspect-ratio:4/3}
   .paths .grid,.panel{grid-template-columns:1fr}
   .panel .ph{aspect-ratio:4/3}
-  .course .head,.tt-head,.coaches .grid,.book .grid{grid-template-columns:1fr}
+  .course .head,.tt-head,.coaches .head,.book .grid{grid-template-columns:1fr}
+  .team{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}
+  .team .lead-coach{grid-column:1/-1}
+  .team .lead-coach .ph{aspect-ratio:3/2}
   .weeks{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:10px}
   .weeks svg{display:none}
   .week{padding:24px 16px 0 0;border-top:2px solid var(--sage)}
@@ -207,7 +211,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--chalk)}
 <header class="hero" id="top">
   <div class="bg"><img src="img/group-photo.jpg" alt="About eighty Panic Gym members together on the gym floor, smiling" fetchpriority="high"></div>
   <div class="wrap top">
-    <a href="#top" aria-label="The Panic Gym, home"><img src="img/logo-pulse-white.png" alt="Panic"></a>
+    <a href="#top" aria-label="The Panic Gym, home"><img src="img/logo-white.png" alt="Panic"></a>
     <a class="btn" href="#book">Book a meeting with a coach</a>
   </div>
   <div class="wrap copy">
@@ -256,7 +260,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--chalk)}
     </article>
 
     <article class="beat up">
-      <div class="ph"><img src="img/snatch.jpg" alt="A member lifting a barbell overhead" loading="lazy" style="object-position:50% 15%"></div>
+      <div class="ph"><img src="img/rope-climb.jpg" alt="A member climbing the rope, looking up" loading="lazy" style="object-position:50% 30%"></div>
       <div class="txt">
         <h3>Already fit? We'll push you further</h3>
         <p>Heavier lifts, gymnastics skills and our Friday Compete session. Your coach will set you goals and help you hit them, so you keep getting better.</p>
@@ -328,7 +332,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--chalk)}
 </section>
 
 <section class="proof" id="reviews">
-  <div class="bg"><img src="img/front-squat.jpg" alt="Members squatting during a class" loading="lazy"></div>
+  <div class="bg"><img src="img/pull-up.jpg" alt="A member doing a pull up on the rig" loading="lazy"></div>
   <div class="wrap">
     <h2 class="up">What members say</h2>
     <div class="quotes" id="quotes" tabindex="0" aria-label="Google reviews">
@@ -374,20 +378,19 @@ footer a{text-decoration:none}footer a:hover{color:var(--chalk)}
 </section>
 
 <section class="coaches" id="coaches">
-  <div class="wrap grid">
-    <div class="ph up"><img src="img/playsport-main.jpg" alt="A coached deadlift class at Panic" loading="lazy" style="object-position:62% 50%"></div>
-    <div class="up">
+  <div class="wrap">
+    <div class="head up">
       <h2>Meet your coaches</h2>
-      <p class="lead" style="margin-top:18px">Full time coaches with thousands of hours on the gym floor. You'll see the same friendly faces every week.</p>
-      <ul>
-        <li><b>Lewis Wardle</b><span>Owner. Opened Panic in 2016 and still coaches.</span></li>
-        <li><b>Steph Buxton</b><span>Runs the gym day to day, classes and personal training.</span></li>
-        <li><b>Tom Bendle</b><span>Strength and conditioning, sport science degree.</span></li>
-        <li><b>Dan McGill</b><span>Evening and weekend classes, big on technique.</span></li>
-        <li><b>Ally Nix</b><span>Nutrition coach, one to one.</span></li>
-      </ul>
-      <a class="btn dark" href="#book">Book a meeting with a coach</a>
+      <p class="lead">Full time coaches with thousands of hours on the gym floor. You'll see the same friendly faces every week.</p>
     </div>
+    <div class="team">
+      <figure class="up lead-coach"><div class="ph"><img src="img/coach-lewis.jpg" alt="Lewis Wardle coaching a lift" loading="lazy" style="object-position:45% 30%"></div><figcaption><b>Lewis Wardle</b><span>Owner. Opened Panic in 2016 and still coaches.</span></figcaption></figure>
+      <figure class="up"><div class="ph"><img src="img/coach-steph.jpg" alt="Steph Buxton smiling on the gym floor" loading="lazy" style="object-position:50% 25%"></div><figcaption><b>Steph Buxton</b><span>Runs the gym day to day, classes and personal training.</span></figcaption></figure>
+      <figure class="up"><div class="ph"><img src="img/coach-tom.jpg" alt="Tom Bendle coaching a class" loading="lazy" style="object-position:50% 35%"></div><figcaption><b>Tom Bendle</b><span>Strength and conditioning, sport science degree.</span></figcaption></figure>
+      <figure class="up"><div class="ph"><img src="img/coach-dan.jpg" alt="Dan McGill on the pull up bar" loading="lazy" style="object-position:50% 20%"></div><figcaption><b>Dan McGill</b><span>Evening and weekend classes, big on technique.</span></figcaption></figure>
+      <figure class="up"><div class="ph"><img src="img/coach-ally.jpg" alt="Ally Nix walking on her hands" loading="lazy" style="object-position:50% 50%"></div><figcaption><b>Ally Nix</b><span>Nutrition coach, one to one.</span></figcaption></figure>
+    </div>
+    <a class="btn dark up" href="#book">Book a meeting with a coach</a>
   </div>
 </section>
 
@@ -414,7 +417,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--chalk)}
 <footer>
   <div class="wrap">
     <div>
-      <img src="img/logo-pulse-white.png" alt="Panic">
+      <img src="img/logo-white.png" alt="Panic">
       <p>Don't panic. You'll fit right in.</p>
     </div>
     <div>
