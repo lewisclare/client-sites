@@ -132,7 +132,7 @@ p{margin:0}
 .coaches{background:var(--paper);padding:clamp(96px,12vw,150px) 0 clamp(80px,10vw,130px)}
 .coaches .head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:48px}
 .coaches .head p{font-size:18px;color:var(--soft);max-width:38ch;margin-top:18px}
-.arrows{display:flex;gap:10px}
+.arrows{display:flex;gap:10px;flex-shrink:0}
 .arrows button{width:52px;height:52px;border-radius:14px;border:1px solid var(--line);background:#fff;cursor:pointer;display:grid;place-items:center}
 .arrows button:hover{border-color:var(--ink)}
 .arrows svg{width:20px;height:20px}
@@ -142,6 +142,8 @@ p{margin:0}
 .coach .ph{aspect-ratio:3/4;border-radius:20px;overflow:hidden;background:#2a2826}
 .coach .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;transition:transform .6s}
 .coach:hover .ph img{transform:scale(1.03)}
+.coach .soon{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#1C1B1A;color:var(--fog);font-size:15px}
+.coach .soon img{width:55%;height:auto;opacity:.85}
 .coach h3{margin-top:20px;font-size:calc(26px*var(--head-scale))}
 .coach .role{font-size:15px;font-weight:600;color:var(--plum);margin-top:4px}
 .coach p{font-size:16px;color:var(--soft);margin-top:10px}
@@ -170,7 +172,7 @@ footer .est{margin-top:16px;max-width:30ch}
 @media(max-width:760px){footer .grid{grid-template-columns:1fr 1fr}footer .grid>div:first-child{grid-column:1/-1}}
 
 /* sticky phone bar */
-.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;display:none;transform:translateY(130%);transition:transform .35s}
+.sticky{position:fixed;left:12px;right:178px;bottom:12px;z-index:50;display:none;transform:translateY(130%);transition:transform .35s}
 .sticky.show{transform:none}
 .sticky .btn{width:100%;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.28)}
 @media(max-width:860px){.sticky{display:block}}
@@ -390,19 +392,19 @@ footer .est{margin-top:16px;max-width:30ch}
   </div>
 </footer>
 
-<div class="sticky" id="sticky"><a class="btn" href="#book">Book a meeting with a coach</a></div>
+<div class="sticky" id="sticky"><a class="btn" href="#book">Book a meeting</a></div>
 
 <script>
 {
   const I='https://irp.cdn-website.com/7653a370/dms3rep/multi/opt/';
   const coaches=[
-    ['me+and+laura-640w.jpg','50% 30%','Jono Whitehead','Owner and head coach','Founded Four Kings in 2019. Former CrossFit Games athlete and a CrossFit Level 3 coach.'],
-    ['cal+-+image+4-640w.jpg','50% 25%','Calum Richards','Coach',"Members say he's great at adapting every workout to suit all abilities."],
-    ['emily+squat+-+me+coaching+-+PT+image+3-640w.jpg','35% 40%','Emily Pryce-Boese','Coach','Bio coming soon.'],
-    ['Alisa+-+Profile+-+image+4-640w.jpg','40% 30%','Alisa','Coach','Bio coming soon.']
+    ['','','Jono Whitehead','Owner and head coach','Founded Four Kings in 2019. Former CrossFit Games athlete and a CrossFit Level 3 coach.'],
+    ['cal+-+image+4-1920w.jpg','50% 25%','Calum Richards','Coach',"Members say he's great at adapting every workout to suit all abilities."],
+    ['emily+squat+-+me+coaching+-+PT+image+3-1920w.jpg','30% 45%','Emily Pryce-Boese','Coach','Bio coming soon.'],
+    ['Alisa+-+Profile+-+image+4-1920w.jpg','40% 30%','Alisa','Coach','Bio coming soon.']
   ];
   const t=document.getElementById('track');
-  t.innerHTML=coaches.map(([f,pos,n,r,b])=>`<article class="coach"><div class="ph"><img src="${I+f}" alt="${n}" loading="lazy" style="object-position:${pos}"></div><h3>${n}</h3><div class="role">${r}</div><p>${b}</p></article>`).join('');
+  t.innerHTML=coaches.map(([f,pos,n,r,b])=>`<article class="coach"><div class="ph">${f?`<img src="${I+f}" alt="${n}" loading="lazy" style="object-position:${pos}">`:`<div class="soon"><img src="${I}four-kings-1000-white-logo-602w.png" alt=""><span>Photo coming</span></div>`}</div><h3>${n}</h3><div class="role">${r}</div><p>${b}</p></article>`).join('');
   const step=()=>t.querySelector('.coach').offsetWidth+22;
   document.getElementById('prev').onclick=()=>t.scrollBy({left:-step(),behavior:'smooth'});
   document.getElementById('next').onclick=()=>t.scrollBy({left:step(),behavior:'smooth'});
