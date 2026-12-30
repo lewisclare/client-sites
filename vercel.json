@@ -39,6 +39,16 @@
         }
       ],
       "destination": "/panic-gym/:path*"
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "bftgreenwichfaqs.gymgrow.ai"
+        }
+      ],
+      "destination": "/bft-greenwich-faqs/:path*"
     }
   ]
 }
